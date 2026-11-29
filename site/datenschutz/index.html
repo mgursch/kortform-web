@@ -37,7 +37,7 @@
 
   <main class="wrap legal">
     <h1>Datenschutzerklärung</h1>
-    <p class="updated">Stand: 17. November 2026</p>
+    <p class="updated">Stand: 29. November 2026</p>
 
     <details class="toc">
       <summary>Inhalt</summary>
@@ -90,8 +90,8 @@
       bringen. Die App arbeitet im Kern lokal auf deinem Gerät. Dein Profil, dein Verlauf, deine Spiele, die Spieler*innen,
       denen du folgst, und deine Einstellungen werden nur auf deinem Gerät gespeichert. Du brauchst
       <strong>kein Nutzerkonto bei uns</strong>. Nur wenn du freiwillig eine <strong>Kort-ID</strong> anlegst, um als
-      Mannschaftsführer*in eine Liga in Kortform zu führen (allein oder mit weiteren Mannschaftsführenden), speichern wir dafür
-      Daten auf einem Server (Abschnitt 19). Ohne Kort-ID
+      Mannschaftsführer*in eine Liga in Kortform zu führen (allein oder mit weiteren Mannschaftsführenden) oder private Notizen zu Spieler*innen
+      zu speichern, speichern wir dafür Daten auf einem Server (Abschnitt 19). Ohne Kort-ID
       landen nur zwei Dinge aus der App auf einem Server von uns: die Push-Registrierung jeder Installation (Abschnitt 11) und,
       wenn deine Mannschaft die Verfügbarkeit über Kortform abstimmt, die Suche nach deinen Mannschaften und deine Antworten
       (Abschnitt 20). Öffnest du einen Einladungslink auf <code>liga.kortform.at</code>,
@@ -157,6 +157,8 @@
       <li>die Verfügbarkeits-Saisons deiner Mannschaften (Abschnitt 20) als Kopie zum Lesen ohne Verbindung: Mannschaft, Spieltage mit Adressen,
         Namen der Mannschaftsliste, die Antworten der Mannschaft, deine eigenen Antworten mit Kommentar und Verlauf sowie ein Vermerk,
         welche Spieltage du an deinen Kalender übergeben hast (diese Daten liegen, bis auf den Kalender-Vermerk, zugleich auf unserem Server, siehe Abschnitt 20);</li>
+      <li>mit angemeldeter Kort-ID deine privaten Notizen zu Spieler*innen (Personenschlüssel der notierten Person, Name, Datum, Text; Abschnitt 19) als Kopie
+        auch auf dem Gerät; sie liegen zugleich auf unserem Server. Ohne Kort-ID gibt es keine Notizen;</li>
       <li>eine Datei für die Widgets (siehe unten).</li>
     </ul>
     <p>
@@ -174,7 +176,8 @@
       Ligadaten des ÖTV und der Landesverbände. Diese Daten gehen nicht an uns; ohne Kort-ID gibt es keinen Kortform-Server, an den
       sie übertragen würden. Ausnahmen: dein eigener Personenschlüssel (deine Lizenznummer bzw. ÖTV-Spieler-ID) für die Push-Registrierung
       (Abschnitt 11) und für die Suche nach deinen Mannschaften (Abschnitt 20) sowie, bei Mannschaftsführenden mit Kort-ID, die Namen
-      und Personenschlüssel der eigenen Mannschaftsliste für die Verfügbarkeit (Abschnitt 20). Wenn du deinen Verlauf als CSV-Datei exportierst, übergibt die App die Datei an das
+      und Personenschlüssel der eigenen Mannschaftsliste für die Verfügbarkeit (Abschnitt 20) und, mit Kort-ID, die Personenschlüssel der Spieler*innen,
+      zu denen du Notizen schreibst (Abschnitt 19). Wenn du deinen Verlauf als CSV-Datei exportierst, übergibt die App die Datei an das
       System-Teilen-Menü; wohin du sie sendest, entscheidest du.
     </p>
     <p>
@@ -452,6 +455,8 @@
         oder Apple, Auslöser, Fehlercode), Abmelden, Löschen der Kort-ID, Erzeugen, erneutes Teilen, Zurückziehen, Öffnen (Status) und
         Annehmen einer Einladung, Entfernen einer Person aus der Mannschaftsführung, Verlassen einer Liga, Laden der Ligen deiner
         Kort-ID (Anzahl) sowie der Hinweis, dass eine Mannschaft schon eine Mannschaftsführung hat, und ein Tipp auf „Schreib uns“ darin.</li>
+      <li><strong>Notizen:</strong> Speichern und Löschen einer Notiz (einzeln oder alle zu einer Person), nie Text, Person oder Personenschlüssel;
+        beim Beginn einer Anmeldung außerdem, dass sie aus den Notizen heraus gestartet wurde.</li>
       <li><strong>Verfügbarkeit:</strong> deine eigene Antwort (Ja, Vielleicht oder Nein, wo du sie gegeben hast, ob sie eine frühere
         ersetzt und ob ein Kommentar dabei ist, nie der Kommentar selbst), „Passt noch“, eine nicht gespeicherte Antwort (Fehlercode),
         das Öffnen eines Links der Mannschaft (Ergebnis und ob die App dich erkannt hat oder du dich ausgewählt hast), die Übergabe
@@ -845,7 +850,7 @@
       die Werbe-Einwilligung bei Google bleibt bestehen) und einen gespeicherten
       ÖTV-Login samt Sitzung. Die Widget-Datei wird dabei zurückgesetzt. Auch die Deinstallation der App löscht die lokalen Daten (zu
       Geräte-Backups siehe Abschnitt 12). Bist du mit einer Kort-ID angemeldet, löscht „Alle Daten löschen“ zuerst
-      deine Kort-ID auf unserem Server (Abschnitt 19) und danach die Daten auf dem Gerät. Das geht nur mit Internetverbindung;
+      deine Kort-ID auf unserem Server (Abschnitt 19, samt deinen Notizen zu Spieler*innen) und danach die Daten auf dem Gerät. Das geht nur mit Internetverbindung;
       ohne Verbindung wird nichts gelöscht. Ohne Kort-ID wirkt die Funktion auf deinem Gerät und löscht zusätzlich die Push-Registrierung auf unserem Server (Abschnitt 11).
       Die auf dem Gerät gespeicherten Verfügbarkeits-Saisons und geplante Erinnerungen werden dabei entfernt; deine Antworten zur Verfügbarkeit
       auf unserem Server bleiben bestehen, weil sie zur Saison deiner Mannschaft gehören (Abschnitt 20). Daten, die bereits bei Diensten
@@ -854,7 +859,8 @@
     <p>
       <strong>Kort-ID:</strong> Deine Kort-ID und die damit geteilten Ligen löschst du in der App unter Profil → Kort-ID →
       „Kort-ID löschen“ oder auf <a href="/kort-id/loeschen/">kortform.at/kort-id/loeschen/</a> (Einzelheiten in Abschnitt 19).
-      Die Löschung auf unserem Server erfolgt sofort; zu Protokolldaten des Dienstleisters siehe Abschnitt 19.
+      Einzelne Notizen oder alle Notizen zu einer Person löschst du in der App bei der jeweiligen Spieler*in; auf dem Server bleibt dann ein Löschvermerk
+      (Personenschlüssel, Datum und Zeitpunkte, ohne Text), bis du deine Kort-ID löschst. Mit der Kort-ID werden alle Notizen gelöscht. Die Löschung auf unserem Server erfolgt sofort; zu Protokolldaten des Dienstleisters siehe Abschnitt 19.
     </p>
     <p>
       <strong>Bei Dienstleistern:</strong> Abgesehen von der optionalen Kort-ID (Abschnitt 19) führen wir keine Nutzerkonten, auch keine
@@ -909,7 +915,7 @@
     <h2 id="kort-id">19. Kort-ID und geteilte Ligen (optional)</h2>
     <p>
       Die Kort-ID ist freiwillig und nur nötig, wenn du als Mannschaftsführer*in eine Liga in Kortform führen, also importieren und allein oder gemeinsam mit weiteren Mannschaftsführenden planen
-      möchtest. Ohne Kort-ID nutzt du Kortform wie bisher lokal (zu Push-Registrierung und Verfügbarkeit siehe Abschnitte 11 und 20). Dieser Abschnitt gilt nur, wenn du eine
+      möchtest, oder wenn du private Notizen zu Spieler*innen speichern möchtest. Ohne Kort-ID nutzt du Kortform wie bisher lokal (zu Push-Registrierung und Verfügbarkeit siehe Abschnitte 11 und 20). Dieser Abschnitt gilt nur, wenn du eine
       Kort-ID anlegst oder dich damit anmeldest.
     </p>
     <p><strong>Zweck:</strong> Du führst deine Liga in Kortform, allein oder gemeinsam mit weiteren Mannschaftsführenden; auch wer allein
@@ -931,6 +937,10 @@
         die von der Mannschaftsführung eingegebenen Adressen (Heimanlage, Adresse je Spieltag), die Aufstellungen je Begegnung samt
         Schaltern und Gegner*innen sowie manuell nachnominierte Spieler*innen (Name und die dafür nötigen Angaben);</li>
       <li>zu jeder Liga die Verfügbarkeits-Saison: Spielplan und Mannschaftsliste deiner Mannschaft samt Antworten (Abschnitt 20);</li>
+      <li>deine <strong>Notizen zu Spieler*innen</strong>: Zu jeder Person, die du in der App öffnest, kannst du private, datierte Freitext-Notizen
+        schreiben (höchstens 2000 Zeichen je Notiz). Auf dem Server werden je Notiz der Personenschlüssel der notierten Person (ÖTV-Lizenznummer
+        bzw. <code>nu:</code> und ÖTV-Spieler-ID), das Datum, der Zeitpunkt des Anlegens und dein Text gespeichert, bei einer gelöschten Notiz stattdessen ein
+        Löschvermerk ohne Text (Personenschlüssel, Datum, Zeitpunkte des Anlegens und Löschens); der Name der Person bleibt nur auf deinem Gerät. Die Notizen sind mit deiner Kort-ID verknüpft;</li>
       <li>für die Meldung geänderter Verfügbarkeiten je Liga, bis wohin du die Antworten gesehen hast und wann du zuletzt benachrichtigt
         wurdest (Abschnitt 11);</li>
       <li>Zeitpunkte: Beitritt zur Liga und letzte Aktivität; Einladungen (der Einladungslink wird nur als Prüfwert
@@ -949,6 +959,16 @@
       du dabei bist, wann du zuletzt aktiv warst und die geteilten Inhalte der Liga. Sie sehen außerdem, wer die Liga importiert hat und wer Aufstellungen, Einstellungen und
       nachnominierte Spieler*innen zuletzt gespeichert hat. Wer einen Einladungslink hat, sieht ohne Anmeldung den Anzeigenamen
       der einladenden Person, die Mannschaft (samt Alias) und die Liga. Deine E-Mail-Adresse sieht niemand sonst.
+    </p>
+    <p>
+      <strong>Notizen zu Spieler*innen:</strong> Zweck ist, dass du dir Beobachtungen zu Spieler*innen (etwa Gegner*innen) merken und auf allen deinen
+      Geräten mit derselben Kort-ID wiederfinden kannst. Die Notizen sind <strong>nur für dich</strong> sichtbar, auch auf dem Server: Weder andere
+      Mannschaftsführende noch die notierten Personen oder andere Nutzer*innen sehen sie, wir teilen sie mit niemandem und verwenden sie nicht für
+      Werbung. Die Nutzungsstatistiken (nur mit Einwilligung, Abschnitt 8) zählen höchstens, dass eine Notiz gespeichert oder gelöscht wurde, nie Inhalt, Person oder Personenschlüssel. Die Notizen betreffen
+      <strong>dritte Personen</strong> (Spieler*innen); sie werden nicht an diese Personen oder den ÖTV übermittelt. Bitte notiere nur, was für
+      deine Spielvorbereitung nötig ist, und keine besonders sensiblen Angaben (etwa zur Gesundheit). Notizen gibt es nur mit Kort-ID; sie
+      entstehen zuerst auf deinem Gerät und werden danach auf den Server übertragen, auch zeitversetzt, wenn du gerade keine Verbindung hast. Empfänger ist
+      allein Supabase als Auftragsverarbeiter (siehe „Dienstleister“).
     </p>
     <p>
       <strong>Profilbild:</strong> Hast du dich mit Google angemeldet, speichern wir den Link, den Google zu deinem Profilbild
@@ -985,21 +1005,25 @@
       Einladung bitten können);
       für die Daten manuell nachnominierter Spieler*innen und der Gegner*innen in Aufstellungen Art. 6 Abs. 1 lit. f DSGVO (berechtigtes
       Interesse an der Planung der Mannschaft);
+      für deine Notizen Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der Funktion, die du mit deiner Kort-ID nutzt), soweit sie Daten der notierten
+      Spieler*innen enthalten, zusätzlich Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, dir private Notizen zur Vorbereitung deiner Spiele zu
+      ermöglichen; die Interessen der Betroffenen wiegen gering, weil die Notizen nur du siehst, nichts weitergegeben wird und der Personenschlüssel (Lizenznummer bzw. ÖTV-Spieler-ID) ohnehin
+      beim ÖTV öffentlich ist);
       für technische Protokolldaten Art. 6 Abs. 1 lit. f DSGVO (Sicherheit und Stabilität des Dienstes).<br>
       <strong>Speicherdauer:</strong> bis du deine Kort-ID löschst. Eine geteilte Liga wird gelöscht, sobald keine
-      Mannschaftsführung mehr dabei ist, und mit ihr die Verfügbarkeits-Saison samt Antworten (Abschnitt 20). Codes sind 10 Minuten gültig, Einladungen 7 Tage.
+      Mannschaftsführung mehr dabei ist, und mit ihr die Verfügbarkeits-Saison samt Antworten (Abschnitt 20). Notizen bleiben, bis du sie löschst oder deine Kort-ID löschst; Löschvermerke (Personenschlüssel, Datum und Zeitpunkte, ohne Text) bleiben, bis du deine Kort-ID löschst. Codes sind 10 Minuten gültig, Einladungen 7 Tage.
     </p>
     <p>
       <strong>Löschen:</strong> In der App unter Profil → Kort-ID → „Kort-ID löschen“ oder auf
       <a href="/kort-id/loeschen/">kortform.at/kort-id/loeschen/</a> mit E-Mail-Adresse und Code. Dabei werden deine Kort-ID
       mit E-Mail-Adresse, Anmeldedaten und Anzeigename sowie deine Mitgliedschaften auf unserem Server sofort gelöscht, und
-      Ligen ohne weitere Mannschaftsführung werden samt ihrer Verfügbarkeits-Saison und allen Antworten (Abschnitt 20) gelöscht; auch die Push-Registrierungen deiner Kort-ID (Abschnitt 11) werden entfernt. Bei einer Anmeldung mit Apple wird zusätzlich die Apple-Anmeldung
+      Ligen ohne weitere Mannschaftsführung werden samt ihrer Verfügbarkeits-Saison und allen Antworten (Abschnitt 20) gelöscht; auch die Push-Registrierungen deiner Kort-ID (Abschnitt 11) und alle deine Notizen zu Spieler*innen werden entfernt. Bei einer Anmeldung mit Apple wird zusätzlich die Apple-Anmeldung
       widerrufen. Technische Protokolle des Dienstleisters (z. B. Zeitpunkt, Ereignis und IP-Adresse von Anmeldungen) und
       Sicherungskopien können nach dessen Vorgaben noch für begrenzte Zeit bestehen. Matches, ITN und dein
       Profil auf deinen Geräten bleiben. Du kannst dich auch nur abmelden, ohne die Kort-ID zu löschen; dabei werden
       Ligen, in denen du allein bist, auf dem Server gelöscht (die Mannschaft wird wieder frei, ihre Verfügbarkeits-Saison und die Antworten werden mitgelöscht), geteilte Ligen bleiben für die
       anderen bestehen, und alle Ligen werden von diesem Gerät entfernt (wann die App die Daten der Personen dieser Ligen löscht, steht in
-      Abschnitt 3). Nach der erneuten Anmeldung erscheinen die geteilten Ligen wieder.
+      Abschnitt 3). Deine Notizen zu Spieler*innen werden vorher hochgeladen (gelingt das nicht, bricht das Abmelden ab) und dann vom Gerät entfernt; sie bleiben auf dem Server und erscheinen nach der erneuten Anmeldung wieder. Nach der erneuten Anmeldung erscheinen die geteilten Ligen wieder.
     </p>
     <p>
       Da wir deine Kort-ID über deine E-Mail-Adresse zuordnen können, kannst du Auskunft, Berichtigung und die weiteren Rechte
