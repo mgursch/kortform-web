@@ -37,7 +37,7 @@
 
   <main class="wrap legal">
     <h1>Datenschutzerklärung</h1>
-    <p class="updated">Stand: 2. Dezember 2026</p>
+    <p class="updated">Stand: 3. Dezember 2026</p>
 
     <details class="toc">
       <summary>Inhalt</summary>
@@ -575,8 +575,13 @@
       stündlich und schickt allen Mannschaftsführenden der Liga eine Benachrichtigung. Sie geht an die Installationen, die mit der Kort-ID
       der jeweiligen Mannschaftsführung angemeldet registriert sind (über die Nutzerkennung der Kort-ID, nicht über den Personenschlüssel;
       höchstens 5 Installationen je Person, die sich in den letzten 60 Tagen gemeldet haben), unabhängig davon, ob Kortform Team aktiv ist.
-      Sie enthält nur den Namen bzw. Kurznamen (Alias) der Mannschaft und eine Zahl („3 Spieler*innen haben ihre Verfügbarkeit geändert.“,
-      bei genau einem betroffenen Spieltag mit dessen Datum), keine Namen, Kommentare oder Personenschlüssel; ein Tipp öffnet die Liga in der
+      Sie enthält den Namen bzw. Kurznamen (Alias) der Mannschaft und Vor- und Nachnamen von höchstens drei Spieler*innen, die ihre
+      Antwort gegeben, geändert oder entfernt haben, den Rest als Zahl („Anna Muster, Max Huber, Eva Berg und 2 weitere haben ihre
+      Verfügbarkeit für Sa, 14.11. geändert.“; bei genau einem betroffenen Spieltag mit dessen Datum). Die Namen stammen aus dem Kader, den die
+      Mannschaftsführung selbst in der App gespeichert hat (Abschnitt 20). Kommentare und Personenschlüssel enthält sie nicht. Weil der Text
+      über Firebase Cloud Messaging (Google) und auf dem iPhone zusätzlich über den Push-Dienst von Apple zugestellt wird und je nach
+      Geräteeinstellung auf dem Sperrbildschirm sichtbar sein kann, nehmen wir bewusst höchstens drei Namen auf; die Anzeige auf dem
+      Sperrbildschirm kannst du in den Systemeinstellungen deines Geräts einschränken. Ein Tipp öffnet die Liga in der
       App. Sie kommt höchstens einmal pro Stunde, nur zwischen 8 und 21 Uhr, höchstens 6-mal am Tag je Liga und meldet jede Änderung nur
       einmal und nur, wenn die Mannschaftsführende sie noch nicht in der App gesehen hat. Was sie selbst eingetragen hat, wird ihr nicht
       gemeldet; „Passt noch“ und Änderungen an Kader oder Spielplan zählen nicht. Einen Schalter dafür gibt es in der App nicht
@@ -651,7 +656,8 @@
       <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, dich über Ereignisse in deiner Mannschaft,
       derzeit offene Verfügbarkeiten, und künftig über App-Updates zu erreichen, ohne dass dafür ein Konto nötig ist; für die Meldung
       geänderter Verfügbarkeiten das berechtigte Interesse der Mannschaftsführung, Änderungen ihrer Mannschaft rechtzeitig zu erfahren,
-      ohne die App ständig zu öffnen; für den Hinweis
+      ohne die App ständig zu öffnen, wobei wir zur Datensparsamkeit höchstens drei Namen je Nachricht nennen und weder Kommentare noch
+      Personenschlüssel; für den Hinweis
       „Hat die App“ das berechtigte Interesse der Mannschaft, dass die Mannschaftsführung erkennt, wen eine Erinnerung über die App erreichen kann). Die Registrierung hängt nicht von der Einwilligung zu Nutzungsstatistiken
       (Abschnitt 8) ab.<br>
       <strong>Speicherdauer:</strong> bis zur Löschung (siehe unten), spätestens 180 Tage nach der letzten Meldung der Installation; die App meldet sich bei Nutzung mindestens alle 7 Tage.<br>
@@ -1124,7 +1130,8 @@
       <strong>Erinnerungen:</strong> Die App erinnert dich 14 Tage vor einem Spieltag mit einer Karte am Profil und einer lokalen
       Benachrichtigung, die nur auf deinem Gerät entsteht. Zusätzlich kann die Mannschaftsführung allen, die für einen Spieltag noch nicht
       geantwortet haben, eine Push-Nachricht schicken („Offene erinnern“). Die Mannschaftsführung bekommt außerdem höchstens stündlich eine
-      Push-Nachricht mit der Zahl der geänderten Antworten, die sie noch nicht gesehen hat, ohne Namen oder Kommentare. Was dabei verarbeitet wird und wie du Benachrichtigungen
+      Push-Nachricht über geänderte Antworten, die sie noch nicht gesehen hat, mit Vor- und Nachnamen von höchstens drei Spieler*innen (der Rest als Zahl), aber ohne Kommentare.
+      Dein Name kann also in dieser Push-Nachricht an die Mannschaftsführung erscheinen, wenn du deine Antwort gibst, änderst oder entfernst. Was dabei verarbeitet wird und wie du Benachrichtigungen
       ausschaltest, steht in <a href="/datenschutz/#push">Abschnitt 11</a>.
     </p>
     <p>
