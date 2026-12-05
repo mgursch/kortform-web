@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kortform – Mannschaft &amp; ITN</title>
-  <meta name="description" content="Mannschaftsführung leicht gemacht: Kortform fragt die Verfügbarkeit deiner Tennis-Mannschaft ab, Spieler*innen antworten per App oder per Link. Mit Kortform Team: Antworten auswerten, Aufstellung nach ITN planen, Liga-Prognose und gemeinsam mit der Co-Mannschaftsführung führen. Dazu dein eigener ITN, der Match-Rechner und Widgets.">
+  <meta name="description" content="Mannschaftsführung leicht gemacht: Kortform fragt die Verfügbarkeit deiner Tennis-Mannschaft ab, stellt nach ITN auf und führt durch den Spieltag, mit Ergebnissen live und Info an die Spieler*innen. Mit Kortform Team: Antworten auswerten, Aufstellung planen, Spieltag, Liga-Prognose und gemeinsam mit der Co-Mannschaftsführung führen. Dazu dein eigener ITN, der Match-Rechner und Widgets.">
   <link rel="canonical" href="https://kortform.at/">
   <meta name="apple-itunes-app" content="app-id=6826770040">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src https://swordistudios.goatcounter.com/count; font-src 'self'; base-uri 'none'; form-action 'none'">
@@ -22,7 +22,7 @@
   <meta property="og:site_name" content="Kortform">
   <meta property="og:locale" content="de_AT">
   <meta property="og:title" content="Kortform – Mannschaft &amp; ITN">
-  <meta property="og:description" content="Mannschaftsführung leicht gemacht: Verfügbarkeit abfragen, Spieler*innen antworten per App oder per Link. Mit Kortform Team: Antworten auswerten, Aufstellung nach ITN planen und die Liga-Prognose im Blick. Dazu dein eigener ITN und der Match-Rechner.">
+  <meta property="og:description" content="Mannschaftsführung leicht gemacht: Verfügbarkeit abfragen, nach ITN aufstellen und durch den Spieltag führen, mit Ergebnissen live und Info an die Spieler*innen. Mit Kortform Team: Antworten auswerten, Aufstellung planen, Spieltag und Liga-Prognose. Dazu dein eigener ITN und der Match-Rechner.">
   <meta property="og:url" content="https://kortform.at/">
   <meta property="og:image" content="https://kortform.at/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -30,7 +30,7 @@
   <meta property="og:image:alt" content="Kortform: Verlaufslinie im App-Icon, der Schriftzug Kortform und der Slogan „Mannschaftsführung leicht gemacht.“">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Kortform – Mannschaft &amp; ITN">
-  <meta name="twitter:description" content="Mannschaftsführung leicht gemacht: Verfügbarkeit abfragen, Spieler*innen antworten per App oder per Link. Mit Kortform Team: Antworten auswerten, Aufstellung nach ITN planen und die Liga-Prognose im Blick. Dazu dein eigener ITN und der Match-Rechner.">
+  <meta name="twitter:description" content="Mannschaftsführung leicht gemacht: Verfügbarkeit abfragen, nach ITN aufstellen und durch den Spieltag führen, mit Ergebnissen live und Info an die Spieler*innen. Mit Kortform Team: Antworten auswerten, Aufstellung planen, Spieltag und Liga-Prognose. Dazu dein eigener ITN und der Match-Rechner.">
   <script data-goatcounter="https://swordistudios.goatcounter.com/count" async src="/count.js"></script>
   <script defer src="/video.js"></script>
 </head>
@@ -43,6 +43,7 @@
       <span>Kortform</span>
     </a>
     <nav class="index" aria-label="Auf dieser Seite">
+      <a href="#spieltag">Spieltag</a>
       <a href="#mannschaft">Mannschaft</a>
       <a href="#spieler">Spieler*innen</a>
       <a href="#preise">Preise</a>
@@ -55,9 +56,9 @@
     <div class="wrap hero">
       <div class="hero-copy">
         <h1>Mannschafts&shy;führung<br>leicht gemacht.</h1>
-        <p class="lead">„Wer kann am Samstag?“ Deine Spieler*innen antworten per App oder per Link, ganz wie es passt, und du stellst nach ITN auf. <span class="lead-more">Kortform zeigt dir die Siegchance je Position und eine Prognose für die Liga. Dazu dein eigener ITN und der Match-Rechner.</span></p>
+        <p class="lead">„Wer kann am Samstag?“ Deine Spieler*innen antworten per App oder per Link, ganz wie es passt, und du stellst nach ITN auf. Am Spieltag schickst du die Aufstellung ab und trägst die Ergebnisse live ein, deine Spieler*innen sehen den Stand am Handy. <span class="lead-more">Kortform zeigt dir die Siegchance je Position und eine Prognose für die Liga. Dazu dein eigener ITN und der Match-Rechner.</span></p>
         <p class="store"><a class="store-badge" href="https://apps.apple.com/at/app/id6826770040"><img src="/img/app-store-badge-de.svg" alt="Laden im App Store" width="120" height="40"></a> <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.swordistudios.kortform"><img src="/img/google-play-badge-de.webp" alt="Jetzt bei Google Play" width="646" height="192"></a></p>
-        <p class="status"><strong>Jetzt fürs iPhone und für Android.</strong> Auswertung der Verfügbarkeiten, Aufstellung und Prognose gehören zu Kortform Team. Link und Antworten sind für alle gratis.</p>
+        <p class="status"><strong>Jetzt fürs iPhone und für Android.</strong> Auswertung der Verfügbarkeiten, Aufstellung, Spieltag und Prognose gehören zu Kortform Team. Der Link und das Antworten sind für alle gratis, der Live-Stand am Handy für Spieler*innen.</p>
       </div>
 
       <figure class="hero-shot">
@@ -73,10 +74,85 @@
       </svg>
     </div>
 
+    <section class="wrap matchday" aria-labelledby="spieltag">
+      <div class="md-head">
+        <h2 id="spieltag">Der Spieltag.</h2>
+        <p class="follow-intro">Von der Antwort bis zum Endstand: Du hast den Überblick, deine Spieler*innen sehen am Handy, was ansteht.</p>
+        <p class="md-roles">Für die Mannschaftsführung mit <strong>Kortform Team</strong> · für Spieler*innen gratis · <a class="tap" href="#preise">Preise</a></p>
+      </div>
+
+      <article class="video-card video-short" data-video-id="A4QfC0OtaRk" data-video-title="Kortform erklärt: der Spieltag">
+        <div class="video-frame">
+          <button type="button" class="video-play" aria-label="Video abspielen: Der Spieltag mit Kortform">
+            <img class="video-poster" src="/video-poster-spieltag.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+            <span class="video-kicker">Video · Der Spieltag</span>
+            <span class="video-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+        <h3>Der Spieltag im Video</h3>
+        <p class="video-note">Beim Abspielen wird YouTube geladen; dabei gelten die Datenschutzbestimmungen von Google.</p>
+        <p class="video-link"><a class="tap" href="https://youtube.com/shorts/A4QfC0OtaRk" target="_blank" rel="noopener">Auf YouTube ansehen</a></p>
+      </article>
+
+      <div class="md-main">
+        <ol class="md-steps" aria-label="Ablauf des Spieltags">
+          <li>
+            <p class="md-when">Vorher</p>
+            <h3>Antworten und Aufstellung</h3>
+            <p class="md-mf">Link teilen, Antworten auswerten, nach ITN aufstellen.</p>
+            <p class="md-pl"><strong>Spieler*innen:</strong> Zu- oder absagen mit einem Tipp.</p>
+          </li>
+          <li>
+            <p class="md-when">Einzel</p>
+            <h3>Senden und live eintragen</h3>
+            <p class="md-mf">Aufstellung bestätigen, senden, Ergebnisse live eintragen.</p>
+            <p class="md-pl"><strong>Spieler*innen:</strong> Push und Zwischenstände, der Live-Stand geht auch per Link. Das eigene Ergebnis trägst du in der App ein.</p>
+          </li>
+          <li>
+            <p class="md-when">Doppel</p>
+            <h3>Variante wählen, Paare senden</h3>
+            <p class="md-mf">Kortform rechnet die Varianten nach der Doppelreihung deiner Liga, du wählst eine.</p>
+            <p class="md-pl"><strong>Spieler*innen:</strong> Push mit Partner*in und Gegner*innen.</p>
+          </li>
+          <li>
+            <p class="md-when">Endstand</p>
+            <h3>Abschließen und teilen</h3>
+            <p class="md-mf">Spieltag abschließen, Endstand als Karte teilen.</p>
+            <p class="md-pl"><strong>Spieler*innen:</strong> Endstand per Push, die Karte gibt es auch für dich.</p>
+          </li>
+        </ol>
+        <p class="md-foot">Push-Nachrichten erreichen Spieler*innen, sobald ihr ÖTV-Profil in der App eingerichtet ist.</p>
+      </div>
+
+      <div class="md-gallery">
+        <h3>So sieht’s aus</h3>
+        <div class="md-shots">
+          <figure class="md-shot">
+            <div class="crop crop-spieltag-mf">
+              <img src="/img/app-spieltag-mf.webp" alt="Spieltag-Übersicht der Mannschaftsführung: Runde 7, Samstag 12.12. um 14:00 auswärts, Stand 3:2 mit Einzel laufen, darunter sechs Einzel, drei davon mit S für gewonnen markiert, zwei mit N für verloren, eines offen" width="720" height="1616" loading="lazy" decoding="async">
+            </div>
+            <figcaption>Mannschaftsführung: Übersicht</figcaption>
+          </figure>
+          <figure class="md-shot">
+            <div class="crop crop-spieltag-live">
+              <img src="/img/app-spieltag-live.webp" alt="Live-Ansicht aus Sicht einer Spielerin: Stand 2:1 mit Einzel laufen, darunter ihr eigenes Einzel 1 mit dem Hinweis Du, dem Ergebnis 6:3 6:4 und der Schaltfläche Ändern, dann zwei weitere Einzel mit Ergebnis und ein laufendes Einzel" width="720" height="1616" loading="lazy" decoding="async">
+            </div>
+            <figcaption>Spieler*innen: Live-Stand</figcaption>
+          </figure>
+          <figure class="md-shot">
+            <div class="crop crop-spieltag-doppel">
+              <img src="/img/app-spieltag-doppel.webp" alt="Doppel-Varianten der Mannschaftsführung mit der Regel Platzziffern: Variante 1 ist empfohlen und zeigt drei Doppel mit Platzziffernsumme 5, 5 und 11" width="720" height="1616" loading="lazy" decoding="async">
+            </div>
+            <figcaption>Doppel-Varianten</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section class="wrap follow" aria-labelledby="mannschaft">
       <div class="follow-copy">
         <h2 id="mannschaft">So funktioniert’s</h2>
-        <p class="follow-intro">Von der Liga zur Aufstellung in drei Schritten, ohne dass du einzeln nachfragen musst.</p>
+        <p class="follow-intro">Davor richtest du die Mannschaft ein: von der Liga zur Aufstellung in drei Schritten, ohne dass du einzeln nachfragen musst.</p>
 
         <ol class="follow-list">
           <li>
@@ -85,7 +161,7 @@
           </li>
           <li>
             <h3>Abfrage per App oder Link</h3>
-            <p>Kortform legt die Saison automatisch an, du teilst den Link. Deine Spieler*innen antworten je Spieltag in der App oder im Browser, beides ohne Konto.</p>
+            <p>Kortform legt die Saison automatisch an, du teilst den Link. Deine Spieler*innen antworten je Spieltag, ohne Konto.</p>
           </li>
           <li>
             <h3>Aufstellung festlegen <span class="plus">Team</span></h3>
@@ -112,7 +188,7 @@
       <div class="follow-facts">
         <div>
           <h3>Gratis: die Liga</h3>
-          <p>Eine Liga mit Tabelle, Spielplan, Ergebnissen, Kader und Gegner*innen kostet nichts. Verfügbarkeiten auswerten, Aufstellungsplaner und Prognose sind Funktionen von Kortform Team.</p>
+          <p>Eine Liga mit Tabelle, Spielplan, Ergebnissen, Kader und Gegner*innen kostet nichts. Verfügbarkeiten auswerten, Aufstellungsplaner, Spieltag und Prognose sind Funktionen von Kortform Team.</p>
         </div>
         <div>
           <h3>Eine Mannschaft, eine Führung</h3>
@@ -160,7 +236,7 @@
       <div class="wrap field-inner">
         <div class="field-copy">
           <h2 id="verfuegbarkeit">Antworten per App oder Link.</h2>
-          <p>Kortform legt die Saison automatisch an, du teilst nur den Link. Deine Spieler*innen antworten in der App oder im Browser, beides gleich gut und ohne Konto. Ja, Vielleicht oder Nein, optional mit Kommentar. Wer die App mit verknüpftem ÖTV-Profil nutzt, findet die Spieltage dort von selbst, alle anderen tippen den Link an.</p>
+          <p>Ja, Vielleicht oder Nein, optional mit Kommentar: Deine Spieler*innen antworten in der App oder im Browser, beides gleich gut und ohne Konto. Wer die App mit verknüpftem ÖTV-Profil nutzt, findet die Spieltage dort von selbst, alle anderen tippen den Link an.</p>
           <p>Mit Kortform Team siehst du alle Antworten je Spieltag und Saison, erinnerst per Tipp, wer noch fehlt, und die Antworten fließen direkt in den Aufstellungsplaner. Den Link und die Zahl der Antworten hast du auch gratis.</p>
           <p>Antworten ist immer gratis. Die Abfrage nimmt auch nach dem Ende von Team weiter Antworten an.</p>
         </div>
@@ -241,11 +317,12 @@
                     <li>3 Spieler*innen folgen</li>
                     <li>Verfügbarkeiten bekannt geben</li>
                     <li>Meisterschaftstermine</li>
+                    <li>Spieltag live am Handy, Push mit ÖTV-Profil</li>
                   </ul>
                 </li>
                 <li class="tier">
                   <h4 class="tier-name">Pro</h4>
-                  <p class="tier-price">3,99 € <span>einmalig</span></p>
+                  <p class="tier-price">4,99 € <span>einmalig</span></p>
                   <ul class="tier-list" role="list">
                     <li>Keine Werbung</li>
                     <li>Bis zu 100 Spieler*innen folgen</li>
@@ -272,6 +349,7 @@
                   <ul class="tier-list" role="list">
                     <li>Verfügbarkeiten-Verwaltung</li>
                     <li>Aufstellungsplaner</li>
+                    <li>Spieltag: Ergebnisse live, Doppel-Varianten, Info an die Spieler*innen</li>
                     <li>Prognosen für Matches und die gesamte Saison</li>
                     <li>Beliebig viele Mannschaften verwalten</li>
                     <li>Mannschaftsführung mit anderen teilen</li>

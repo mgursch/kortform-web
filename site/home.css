@@ -103,7 +103,7 @@
 .follow-list li { padding: 18px 0 20px; border-top: 1px solid var(--border); }
 .follow-list h3, .follow-facts h3 { font-size: 28px; }
 .follow-list p { margin: 8px 0 0; max-width: 34em; font-size: 16.5px; }
-.plus { display: inline-block; margin-left: 6px; padding: 2px 6px 1px; border: 1px solid var(--clay-text); color: var(--clay-text); font-family: var(--font-mono); font-weight: 600; font-size: 12px; letter-spacing: 0.08em; line-height: 1.3; vertical-align: 5px; }
+.plus { display: inline-block; margin-left: 8px; padding: 2px 9px 3px; border-radius: 999px; background: var(--primary-container); color: var(--primary); font-family: var(--font-text); font-weight: 600; font-size: 12.5px; letter-spacing: 0.01em; text-transform: none; line-height: 1.2; vertical-align: 0.2em; white-space: nowrap; }
 .stairs { display: grid; gap: 28px; }
 .step { margin: 0; width: 80%; }
 .step-2 { justify-self: end; }
@@ -261,3 +261,47 @@
 @media (min-width: 760px) {
   .insta { grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 40px; padding: 40px 48px; }
 }
+
+/* Der Spieltag: video next to a 2x2 grid of steps (below 1000 px: video first, steps stacked), then one calm screenshot gallery */
+.matchday { margin-top: 56px; display: grid; gap: 40px; }
+.matchday h2 { font-size: clamp(48px, 7vw, 104px); line-height: 0.88; }
+.md-roles { margin: 18px 0 0; font-size: 15.5px; color: var(--text-2); }
+.md-roles strong { color: var(--text); font-weight: 600; }
+/* 9:16 facade: the frame, poster and the iframe built by video.js all follow the card's aspect ratio */
+.video-short { width: min(100%, 300px); justify-self: start; }
+.video-short .video-frame { aspect-ratio: 9 / 16; }
+
+.md-steps { list-style: none; margin: 0; padding: 0; counter-reset: md; display: grid; gap: 14px; }
+.md-steps > li { position: relative; counter-increment: md; padding: 20px 20px 20px 68px; background: var(--card); border: 1px solid var(--border); }
+.md-steps > li::before { content: counter(md); position: absolute; left: 18px; top: 20px; display: grid; place-items: center; width: 36px; height: 36px; border: 1.5px solid var(--text); border-radius: 50%; font-family: var(--font-display); font-weight: 700; font-size: 20px; line-height: 1; }
+.md-steps p { margin: 0; }
+.md-when { font-family: var(--font-mono); font-weight: 600; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--clay-text); }
+.md-steps h3 { margin: 4px 0 0; font-size: 26px; line-height: 1; }
+.md-mf { margin-top: 10px !important; font-size: 16.5px; }
+.md-pl { margin-top: 12px !important; padding-left: 12px; border-left: 2px solid var(--primary); font-size: 15px; color: var(--text-2); }
+.md-pl strong { font-weight: 600; color: var(--text); }
+.md-foot { margin: 16px 0 0; font-size: 14px; color: var(--text-2); }
+
+.md-gallery h3 { margin: 0 0 18px; font-size: 26px; line-height: 1; }
+.md-shots { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; margin-right: -16px; padding-right: 16px; scrollbar-width: thin; align-items: start; }
+.md-shot { margin: 0; flex: 0 0 58%; max-width: 260px; scroll-snap-align: start; }
+.md-shot figcaption { margin-top: 10px; font-size: 14px; line-height: 1.4; color: var(--text-2); }
+@media (min-width: 760px) {
+  .md-steps h3 { font-size: 30px; }
+  .md-shots { overflow: visible; margin-right: 0; padding-right: 0; gap: 24px; max-width: 840px; }
+  .md-shot { flex: 1 1 0; max-width: none; min-width: 0; }
+}
+@media (min-width: 1000px) {
+  .matchday { margin-top: 72px; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 48px; align-items: start; }
+  .md-head { grid-column: 1 / 13; }
+  .video-short { grid-column: 1 / 5; grid-row: 2; width: min(100%, 300px); align-self: center; }
+  .md-main { grid-column: 6 / 13; grid-row: 2; align-self: center; }
+  .md-steps { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .md-steps > li { padding: 68px 18px 20px; }
+  .md-steps > li::before { top: 18px; left: 18px; }
+  .md-gallery { grid-column: 1 / 13; grid-row: 3; }
+}
+/* Match-day screenshots (cuts measured on the 720 px originals, in clear gaps between rows) */
+.crop-spieltag-mf { aspect-ratio: 720 / 1445; }
+.crop-spieltag-live { aspect-ratio: 720 / 1257; }
+.crop-spieltag-doppel { aspect-ratio: 720 / 965; }
