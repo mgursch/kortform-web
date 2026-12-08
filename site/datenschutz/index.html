@@ -37,7 +37,7 @@
 
   <main class="wrap legal">
     <h1>Datenschutzerklärung</h1>
-    <p class="updated">Stand: 3. Dezember 2026</p>
+    <p class="updated">Stand: 7. Dezember 2026</p>
 
     <details class="toc">
       <summary>Inhalt</summary>
@@ -92,9 +92,9 @@
       <strong>kein Nutzerkonto bei uns</strong>. Nur wenn du freiwillig eine <strong>Kort-ID</strong> anlegst, um als
       Mannschaftsführer*in eine Liga in Kortform zu führen (allein oder mit weiteren Mannschaftsführenden) oder private Notizen zu Spieler*innen
       zu speichern, speichern wir dafür Daten auf einem Server (Abschnitt 19). Ohne Kort-ID
-      landen nur zwei Dinge aus der App auf einem Server von uns: die Push-Registrierung jeder Installation (Abschnitt 11) und,
-      wenn deine Mannschaft die Verfügbarkeit über Kortform abstimmt, die Suche nach deinen Mannschaften und deine Antworten
-      (Abschnitt 20). Öffnest du einen Einladungslink auf <code>liga.kortform.at</code>,
+      landen nur diese Daten aus der App auf einem Server von uns: die Push-Registrierung jeder Installation (Abschnitt 11) und,
+      wenn deine Mannschaft die Verfügbarkeit über Kortform abstimmt, die Suche nach deinen Mannschaften, deine Antworten sowie
+      am Spieltag deine Ergebnisse und Reaktionen (Abschnitt 20). Öffnest du einen Einladungslink auf <code>liga.kortform.at</code>,
       wird der Einladungscode im Link zusammen mit deiner IP-Adresse an Supabase übermittelt, um die Einladung anzuzeigen
       (Abschnitt 19).
     </p>
@@ -108,18 +108,20 @@
       <li>Konfiguration über Firebase Remote Config (Abschnitt 9)</li>
       <li>Abwicklung des Kaufs von Kortform Pro und Kortform Team über Google Play bzw. den App Store und RevenueCat (Abschnitt 10)</li>
       <li>Push-Registrierung jeder Installation, auch ohne Kort-ID: Token für Push-Nachrichten, zufällige Installations-ID und weitere Angaben über Supabase und Firebase Cloud Messaging;
-        darüber kommen die Erinnerung der Mannschaftsführung an offene Verfügbarkeiten und, an Mannschaftsführende mit Kort-ID, die Meldung
-        geänderter Verfügbarkeiten (Abschnitt 11)</li>
+        darüber kommen die Erinnerung der Mannschaftsführung an offene Verfügbarkeiten, an Mannschaftsführende mit Kort-ID die Meldung
+        geänderter Verfügbarkeiten, an die Spieler*innen die Aufstellung, die Ergebnisse am Spieltag und Reaktionen auf ihr Ergebnis (Abschnitt 11)</li>
       <li>nur mit Kort-ID: Anmeldung und geteilte Ligen über Supabase, Versand des Anmelde-Codes über Resend, optional Anmeldung über Google oder Apple (Abschnitt 19)</li>
       <li>Verfügbarkeit je Saison: Die Mannschaftsführung (mit Kort-ID) legt Spielplan und Mannschaftsliste über Supabase ab; Spieler*innen antworten
-        ohne Konto in der App oder im Browser, und die App sucht mit deiner Lizenznummer nach deinen Mannschaften (Abschnitt 20)</li>
+        ohne Konto in der App oder im Browser, tragen am Spieltag ihr Ergebnis ein und reagieren mit Emojis auf Ergebnisse, und die App
+        sucht mit deiner Lizenznummer nach deinen Mannschaften (Abschnitt 20)</li>
     </ul>
     <p>
       Kortform fragt keine Standortberechtigung ab und greift weder auf GPS noch auf den genauen Standort deines Geräts zu.
       Google AdMob (Abschnitt 6) und Firebase Analytics (Abschnitt 8, nur mit deiner Einwilligung) leiten aus der IP-Adresse
-      jedoch einen ungefähren Standort (Land bzw. Region) ab. Von unserem Server verschickt Kortform derzeit zwei Arten
-      von Push-Benachrichtigungen: die Erinnerung, die eine Mannschaftsführung an Spieler*innen mit offener Verfügbarkeit auslöst, und die
-      Meldung an die Mannschaftsführung, dass Spieler*innen ihre Verfügbarkeit geändert haben (siehe Abschnitt 11). Zu Werbung, die auch Daten über App-Grenzen hinweg verarbeiten kann, siehe Abschnitt 6.
+      jedoch einen ungefähren Standort (Land bzw. Region) ab. Von unserem Server verschickt Kortform Push-Benachrichtigungen rund um
+      deine Mannschaft: die Erinnerung an offene Verfügbarkeiten, die Meldung geänderter Verfügbarkeiten an die Mannschaftsführung, die
+      Aufstellung, die Ergebnisse am Spieltag und Reaktionen auf dein Ergebnis, dazu eine unsichtbare Nachricht, die eine geöffnete
+      Spieltag-Ansicht aktualisiert (siehe Abschnitt 11). Zu Werbung, die auch Daten über App-Grenzen hinweg verarbeiten kann, siehe Abschnitt 6.
     </p>
     <div class="notice">
       <p>
@@ -155,8 +157,10 @@
       <li>deine Einstellungen (z. B. Benachrichtigungen, Einwilligung zu Nutzungsstatistiken, bei einem Profil ohne ÖTV-Verknüpfung die
         Angabe „Ich bin 11 bis 16 Jahre alt“) und der Kaufstatus von Kortform Pro und Kortform Team;</li>
       <li>die Verfügbarkeits-Saisons deiner Mannschaften (Abschnitt 20) als Kopie zum Lesen ohne Verbindung: Mannschaft, Spieltage mit Adressen,
-        Namen der Mannschaftsliste, die Antworten der Mannschaft, deine eigenen Antworten mit Kommentar und Verlauf sowie ein Vermerk,
-        welche Spieltage du an deinen Kalender übergeben hast (diese Daten liegen, bis auf den Kalender-Vermerk, zugleich auf unserem Server, siehe Abschnitt 20);</li>
+        Namen der Mannschaftsliste, die Antworten der Mannschaft, deine eigenen Antworten mit Kommentar und Verlauf, die Person, die du
+        bei „Wer bist du?“ gewählt hast, sowie ein Vermerk, welche Spieltage du an deinen Kalender übergeben hast (diese Daten liegen, bis
+        auf die gewählte Person und den Kalender-Vermerk, zugleich auf unserem Server, siehe Abschnitt 20). Ergebnisse und Reaktionen am
+        Spieltag hält die App nur im Arbeitsspeicher;</li>
       <li>mit angemeldeter Kort-ID deine privaten Notizen zu Spieler*innen (Personenschlüssel der notierten Person, Name, Datum, Text; Abschnitt 19) als Kopie
         auch auf dem Gerät; sie liegen zugleich auf unserem Server. Ohne Kort-ID gibt es keine Notizen;</li>
       <li>eine Datei für die Widgets (siehe unten).</li>
@@ -463,6 +467,14 @@
         eines Spieltags an den Kalender (Ergebnis), eine Antwort, die die Mannschaftsführung für eine Person einträgt oder entfernt
         (nur der Status), eine Erinnerung der Mannschaftsführung (Ergebnis, Zahl der Erinnerten) und das Kopieren oder Teilen des Links bzw. das Teilen
         einer Einladung zur App.</li>
+      <li><strong>Spieltag:</strong> das Öffnen eines Spieltag-Bildschirms der Mannschaftsführung (Schritt, ob schon Ergebnisse da sind),
+        ein gespeichertes Ergebnis (nur der Status, ob mit Sätzen; bei deinem eigenen Ergebnis zusätzlich Einzel oder Doppel und ob es einen
+        früheren Eintrag ersetzt) oder ein nicht gespeichertes eigenes Ergebnis (Fehlercode), die Wahl der Doppel (welche Variante, ob
+        schon Ergebnisse da waren, ob du die Auswahl verändert hast), das Senden der Doppel-Aufstellung (ob jemand erreicht wurde), das
+        Teilen des Spieltags als Bild (Phase, Rolle) und eine Reaktion (Sieg oder Niederlage, das Emoji als Code, ob sie neu, ersetzt,
+        entfernt oder unverändert ist, wo du reagiert hast: Live-Ansicht, Spieltag der Mannschaftsführung oder Benachrichtigung, Einzel
+        oder Doppel) bzw. eine nicht gespeicherte Reaktion (Fehlercode). Nie Sätze, Namen, Personenschlüssel, Position, Begegnung oder
+        Installation.</li>
       <li><strong>Rechner, Suche, Links, Aktualisieren und Bewertung:</strong> wenn der Rechner ein neues Ergebnis zeigt (Einzel oder
         Doppel, ob du selbst mitspielst) oder du ein Ergebnis übernimmst (Sieg oder Niederlage, Erfolg), das Ergebnis einer
         Spieler*innensuche (wo gesucht wurde, Treffer, keine Treffer, Fehler), das Öffnen eines App-Links oder einer Benachrichtigung
@@ -551,21 +563,23 @@
     </p>
     <p>
       <strong>Push-Registrierung (jede Installation, auch ohne Kort-ID):</strong> Damit wir dir Push-Nachrichten schicken können
-      (die Erinnerung an offene Verfügbarkeiten, die Meldung geänderter Verfügbarkeiten an die Mannschaftsführung, künftig etwa Hinweise auf
-      App-Updates und weitere Mitteilungen deiner Mannschaft), meldet jede Installation von Kortform ihre
+      (die Erinnerung an offene Verfügbarkeiten, die Meldung geänderter Verfügbarkeiten an die Mannschaftsführung, die Aufstellung, die
+      Ergebnisse am Spieltag, Reaktionen auf dein Ergebnis, künftig etwa Hinweise auf App-Updates und weitere Mitteilungen deiner Mannschaft), meldet jede Installation von Kortform ihre
       Adresse für Push-Nachrichten im Hintergrund bei uns an. Das geschieht ohne Rückfrage, auch wenn du keine Kort-ID hast und
       auch ohne Einwilligung zu Nutzungsstatistiken; die Erlaubnis-Abfrage des Systems für Benachrichtigungen löst es nicht aus.
       Aus der Registrierung leiten wir außerdem für die Mannschaftsführung deiner eigenen Mannschaft den Hinweis ab, dass du die App nutzt
       (siehe „Hinweis ‚Hat die App‘“ weiter unten).
     </p>
     <p>
-      <strong>Welche Push-Nachrichten wir verschicken:</strong> Derzeit zwei. Die <strong>Erinnerung an offene Verfügbarkeiten</strong>
+      <strong>Welche Push-Nachrichten wir verschicken:</strong> Derzeit sechs Arten: die Erinnerung an offene Verfügbarkeiten, die
+      Meldung geänderter Verfügbarkeiten, die Aufstellungs-Meldung, die Ergebnis-Meldung am Spieltag, die Benachrichtigung über Reaktionen
+      und eine unsichtbare Aktualisierung. Die <strong>Erinnerung an offene Verfügbarkeiten</strong>
       entsteht nicht automatisch: Eine Mannschaftsführung tippt in der Verfügbarkeit eines Spieltags auf „Offene erinnern“ (Abschnitt 20).
       Unser Server sucht dann die Personen der Mannschaftsliste, die für diesen Spieltag noch nicht geantwortet haben, und schickt die
       Nachricht an die Installationen, die mit dem Personenschlüssel dieser Personen registriert sind (höchstens 10 Installationen je Person).
       Die Nachricht enthält nur die Mannschaft, den Gegner und den Tag des Spiels („Verfügbarkeit offen“), keine Namen von Personen und keinen Link.
-      Der Personenschlüssel einer Registrierung ist nicht geprüft; wer sich mit einer fremden Lizenznummer registriert, könnte diese Erinnerung
-      mitbekommen, deshalb steht nichts Persönliches darin. Je Spieltag ist eine Erinnerung in 12 Stunden möglich, je Liga höchstens 10 am Tag.
+      Weil sie über den ungeprüften Personenschlüssel geht (siehe „Ungeprüfter Personenschlüssel“ unten), nennt sie nicht einmal
+      Namen aus der Mannschaftsliste. Je Spieltag ist eine Erinnerung in 12 Stunden möglich, je Liga höchstens 10 am Tag.
       Die App zeigt die Erinnerung auch an, während sie geöffnet ist; ein Tipp öffnet dein Profil mit der Karte zur Verfügbarkeit.
       Bekommen kannst du sie nur, wenn du Kortform mit einem Profil nutzt und Benachrichtigungen erlaubt hast.
     </p>
@@ -587,6 +601,69 @@
       gemeldet; „Passt noch“ und Änderungen an Kader oder Spielplan zählen nicht. Einen Schalter dafür gibt es in der App nicht
       (ausschalten siehe unten).
     </p>
+    <p>
+      Die <strong>Aufstellungs-Meldung</strong> entsteht nicht automatisch: Die Mannschaftsführung tippt für einen Spieltag auf „Speichern
+      und Info ausschicken“ (für die Einzel bzw. für die Doppel); bloßes Speichern schickt keine Aufstellungs-Meldung. Unser Server schickt die Nachricht dann an die Installationen, die mit dem
+      Personenschlüssel der aufgestellten Spieler*innen registriert sind (höchstens 10 Installationen je Person), und zwar nur an diejenigen,
+      deren Position, Partner*in oder Gegner*innen neu sind oder sich geändert haben. Titel ist „Aufstellung steht“; im Einzel enthält sie
+      die Position, Vor- und Nachnamen der Gegner*in und deren ITN-Wert („Einzel 3: du spielst gegen Max Muster (ITN 5,2)“), im Doppel die
+      Position, den Namen deiner Partner*in aus der Mannschaftsliste und die Namen beider Gegner*innen ohne ITN („Doppel 1: du spielst mit
+      Toni Test gegen Felix Kern / Paul Huber“). Damit ein Tipp das Profil der Gegner*in öffnen kann, trägt die Nachricht zusätzlich deren
+      Lizenznummer bzw. ÖTV-Spieler-ID und Namen (unter Android in neueren App-Versionen als eigene Knöpfe mit den Namen der Gegner*innen);
+      sonst öffnet ein Tipp den Spieltag. Die Angaben zu den Gegner*innen stammen aus den öffentlichen Ligadaten des ÖTV, die der
+      Mannschaftsführung bekannt sind. Je Begegnung sind höchstens 10 Sendungen am Tag möglich, bis einen Tag nach Spielbeginn. Was die
+      Aufstellung auf unserem Server umfasst, wer sie sieht und wie lange sie gespeichert bleibt, steht in Abschnitt 20.
+    </p>
+    <p>
+      Die <strong>Ergebnis-Meldung am Spieltag</strong> entsteht automatisch aus den Ergebnissen, die die Mannschaftsführung oder
+      Spieler*innen eintragen: sobald ein Satz oder ein Match fertig ist, ein fertiges Ergebnis korrigiert oder geleert wird, sich der
+      Status eines Matches ändert oder die Mannschaftsführung den Spieltag abschließt (ein Spielstand innerhalb eines laufenden Satzes
+      löst nichts aus). Sie geht nur am Tag der Begegnung an die Installationen,
+      die mit dem Personenschlüssel einer Person der Mannschaftsliste registriert sind (höchstens 10 Installationen je Person), nicht an die
+      Kort-ID bzw. die Installation, die die Änderung selbst eingetragen hat, und nur, wenn auf der Installation „Spieltag-Ergebnisse“
+      eingeschaltet und die Begegnung nicht stummgeschaltet ist. Titel sind die Mannschaft (bzw. ihr Kurzname) und der Gegner; der Text nennt
+      den Zwischenstand und bis zu zwei geänderte Matches mit den Namen der eigenen Spieler*innen (Einzel mit Vor- und Nachnamen, Doppel mit
+      Nachnamen) und der Gegner*innen aus der Aufstellung und den fertigen Sätzen („Zwischenstand 2:1 · Einzel 1: Toni Test gewinnt gegen Max
+      Muster 6:3 6:4“), beim Abschluss den Endstand („Endstand 5:4 · Sieg · Spieltag abgeschlossen“). Eine neue Meldung ersetzt die
+      vorherige derselben Begegnung; höchstens 300 Sendungen je Begegnung und Tag. Über die Aktion „Updates ausschalten“ an der
+      Benachrichtigung oder die Glocke in der Live-Ansicht schaltest du die Meldungen einer Begegnung auf dieser Installation stumm.
+      Meldet sie genau ein neues Endergebnis eines Matches, das du nicht selbst spielst, kann sie Knöpfe für <strong>Schnellreaktionen</strong>
+      tragen: zwei Emojis (auf dem iPhone nach langem Drücken), mit denen du wie in der App (Abschnitt 20) reagierst, ohne die App zu
+      öffnen. Dafür trägt die Nachricht zusätzlich Einzel oder Doppel, die Position und Sieg oder Niederlage. Auf dem iPhone und unter
+      Android ab Version 12 geht das nur bei entsperrtem Gerät; auf älteren Android-Versionen lässt das System die Aktion auch bei
+      gesperrtem Gerät zu.
+    </p>
+    <p>
+      Die <strong>Benachrichtigung über Reaktionen</strong> entsteht automatisch: Reagiert jemand aus deiner Mannschaft am Spieltag zum
+      ersten Mal mit einem Emoji auf dein Einzel oder Doppel (Abschnitt 20), schickt unser Server dir eine Benachrichtigung, beim Doppel
+      beiden Spieler*innen. Sie enthält als Titel die Mannschaft (bzw. ihren Kurznamen) und den Gegner sowie Vor- und Nachnamen der
+      reagierenden Person aus der Mannschaftsliste und das Emoji („Anna Muster hat mit 🎉 auf dein Ergebnis reagiert.“). Ändern oder
+      Entfernen einer Reaktion löst keine weitere Nachricht aus; eine neuere Reaktion auf dasselbe Match ersetzt die ältere
+      Benachrichtigung. Sie geht an die Installationen, die mit dem Personenschlüssel der Spieler*innen des Matches registriert sind
+      (höchstens 10 Installationen je Person), nie an die reagierende Person oder deren Installation, nur wenn „Spieltag-Ergebnisse“
+      eingeschaltet und die Begegnung nicht stummgeschaltet ist, höchstens 2 Stunden nach der Reaktion und höchstens 300-mal je Begegnung
+      und Tag.
+    </p>
+    <p>
+      Die <strong>unsichtbare Aktualisierung</strong> zeigt nichts an und enthält weder Text noch Namen, nur die Art der Nachricht und die
+      Kennung der Begegnung. Sie sorgt dafür, dass eine geöffnete Spieltag-Ansicht sofort neu lädt: wenn die Mannschaftsführung eine
+      geänderte Aufstellung speichert (an alle Installationen der Mannschaftsliste außer denen der ändernden Kort-ID) und, anstelle der
+      Ergebnis-Meldung, an Installationen, die „Spieltag-Ergebnisse“ ausgeschaltet oder die Begegnung stummgeschaltet haben. Sie geht nur
+      an neuere App-Versionen.
+    </p>
+    <p>
+      <strong>Ungeprüfter Personenschlüssel:</strong> Erinnerung, Aufstellungs-Meldung, Ergebnis-Meldung, Benachrichtigung über
+      Reaktionen und unsichtbare Aktualisierung gehen an Installationen nach dem Personenschlüssel, mit dem sie registriert sind. Dieser ist
+      nicht geprüft; wer sich mit einer fremden Lizenznummer registriert, könnte diese Nachrichten mitbekommen. Aufstellungs-Meldung,
+      Ergebnis-Meldung und Benachrichtigung über Reaktionen enthalten deshalb bewusst nur, was jede*r mit dem Link der Mannschaft ohnehin
+      sieht und was zum großen Teil beim ÖTV öffentlich ist: Mannschaft, Gegner, Namen aus der Mannschaftsliste und der Aufstellung,
+      ITN-Werte der Gegner*innen, Ergebnisse und Emojis; nie Kommentare, Antworten zur Verfügbarkeit oder Kontaktdaten. Wer die
+      Lizenznummer einer Person kennt, kann die Saison ihrer Mannschaft ohnehin finden (Abschnitt 20). Die Meldung geänderter
+      Verfügbarkeiten, die zeigt, wer seine Antwort geändert hat, geht dagegen nur über die geprüfte Kort-ID an die Mannschaftsführung.
+      Aufstellungs-Meldung, Ergebnis-Meldung und Benachrichtigung über Reaktionen werden über Firebase Cloud Messaging (Google) und auf dem
+      iPhone zusätzlich über den Push-Dienst von Apple zugestellt und können je nach Geräteeinstellung auf dem Sperrbildschirm sichtbar
+      sein; die Anzeige dort kannst du in den Systemeinstellungen deines Geräts einschränken.
+    </p>
     <p><strong>Welche Daten wir speichern:</strong></p>
     <ul>
       <li>den Token für Push-Nachrichten (FCM-Token), den Firebase Cloud Messaging (Google) deiner Installation zuteilt;</li>
@@ -595,8 +672,15 @@
         einen Prüfwert (Hash), mit dem Aktualisierung und Löschung der Registrierung geschützt sind;</li>
       <li>deinen Personenschlüssel, wenn du ein Profil verknüpft hast oder eingerichtet hast: deine ÖTV-Lizenznummer, ersatzweise die
         ÖTV-Spieler-ID (mit dem Zusatz „nu:“); ohne Profil wird nichts gespeichert. Über ihn finden wir die Installationen für die
-        Erinnerung an offene Verfügbarkeiten, und aus ihm leiten wir den Hinweis „Hat die App“ für die Mannschaftsführung deiner
+        Erinnerung an offene Verfügbarkeiten, die Aufstellungs-Meldung, die Ergebnis-Meldung, die Benachrichtigung über Reaktionen und die
+        unsichtbare Aktualisierung, und aus ihm leiten wir den Hinweis „Hat die App“ für die Mannschaftsführung deiner
         Mannschaft ab (siehe unten);</li>
+      <li>ob du Ergebnis-Meldungen am Spieltag bekommen möchtest (Schalter „Spieltag-Ergebnisse“ in den App-Einstellungen, standardmäßig
+        an; die App schickt ihn mit jeder Registrierung mit);</li>
+      <li>für jede Begegnung, deren Ergebnis-Meldungen du auf dieser Installation stummgeschaltet hast (Glocke in der Live-Ansicht oder
+        „Updates ausschalten“), die Kennung der Begegnung und den Zeitpunkt, dazu einen Zähler der Aufrufe je Installation und Stunde
+        gegen Missbrauch. Die Stummschaltung löschen wir 7 Tage nach Beginn der Begegnung, den Zähler nach einem Tag, beides spätestens mit
+        der Registrierung;</li>
       <li>wenn du mit einer Kort-ID angemeldet bist (Abschnitt 19), zusätzlich deren Nutzerkennung; über sie erreicht dich als
         Mannschaftsführer*in die Meldung geänderter Verfügbarkeiten; nach dem Abmelden wird sie gelöst;</li>
       <li>Zeitpunkte: Anlage und letzte Meldung der Installation;</li>
@@ -627,6 +711,18 @@
       Personenbezug. Auch hier übergeben wir Firebase Cloud Messaging für den Versand nur den Token und den Text der Nachricht.
     </p>
     <p>
+      <strong>Aufstellung, Ergebnisse und Reaktionen am Spieltag:</strong> Für die Aufstellungs-Meldung merken wir uns je Position, ob
+      und wann eine Nachricht zugestellt wurde, und zählen die Sendungen je Begegnung und Tag; beides wird mit der Begegnung bzw. der
+      Verfügbarkeits-Saison gelöscht (Abschnitt 20). Für die Ergebnis-Meldung und die unsichtbare Aktualisierung speichern wir je
+      Begegnung, welcher Stand zuletzt gemeldet wurde, wann und wie oft an diesem Tag, bei einer geänderten Aufstellung außerdem, welche
+      Kort-ID sie geändert hat; diese Angaben löschen wir nach 3 Tagen, spätestens mit der Liga. Für die Benachrichtigung über Reaktionen
+      speichern wir je erster Reaktion einer Person auf ein Match einen Eintrag (Liga, Begegnung, Einzel oder Doppel, Position,
+      Personenschlüssel der reagierenden Person, Zeitpunkte, ob gesendet wurde), den wir nach 3 Tagen löschen, früher, wenn das
+      Ergebnis des Matches von Sieg zu Niederlage (oder umgekehrt) wechselt, wieder offen ist oder gelöscht wird, oder mit der Liga. Für den Versand übergeben wir Firebase Cloud Messaging (und auf dem iPhone dem Push-Dienst von
+      Apple) den Token, den Text der Nachricht und die oben genannten Angaben zum Ziel eines Tipps (Kennung der Begegnung, bei Reaktionen
+      Einzel oder Doppel und Position, bei der Aufstellungs-Meldung Lizenznummer bzw. ÖTV-Spieler-ID und Name der Gegner*in).
+    </p>
+    <p>
       <strong>Hinweis „Hat die App“ für die Mannschaftsführung:</strong> Stehst du auf der Mannschaftsliste einer Verfügbarkeits-Saison
       (Abschnitt 20), sieht die Mannschaftsführung deiner eigenen Mannschaft in ihrer App hinter deinem Namen ein kleines Symbol, wenn
       unter deinem Personenschlüssel eine Installation von Kortform registriert ist, die sich in den letzten 60 Tagen bei uns gemeldet hat.
@@ -644,7 +740,11 @@
       Kortform in den Systemeinstellungen deines Geräts die Benachrichtigungen entziehst; dann wird nichts angezeigt. Die Meldung
       geänderter Verfügbarkeiten kannst du unter Android auch allein abstellen, indem du in den Systemeinstellungen den
       Benachrichtigungskanal „Antworten meiner Mannschaft“ ausschaltest; ist Kortform dabei gerade geöffnet, zeigt die App sie unter
-      Android trotzdem an. Die Registrierung selbst lässt sich in der App nicht abschalten (siehe „Löschen und Widerspruch“).
+      Android trotzdem an. Ergebnis-Meldungen und Benachrichtigungen über Reaktionen schaltest du in den App-Einstellungen mit
+      „Spieltag-Ergebnisse“ ab oder für eine einzelne Begegnung mit der Glocke in der Live-Ansicht bzw. „Updates ausschalten“ an der
+      Benachrichtigung; unter Android auch über den Benachrichtigungskanal „Spieltag-Ergebnisse“. Die Aufstellungs-Meldung kommt unter
+      Android im Kanal „Kortform“. Die unsichtbare Aktualisierung zeigt nie etwas an und hat keinen eigenen Schalter.
+      Die Registrierung selbst lässt sich in der App nicht abschalten (siehe „Löschen und Widerspruch“).
     </p>
     <p>
       <strong>Dienstleister:</strong> Die Registrierung speichert Supabase (Supabase, Inc.) in der Region Frankfurt (EU), wie bei der
@@ -654,10 +754,13 @@
     </p>
     <p>
       <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, dich über Ereignisse in deiner Mannschaft,
-      derzeit offene Verfügbarkeiten, und künftig über App-Updates zu erreichen, ohne dass dafür ein Konto nötig ist; für die Meldung
+      etwa offene Verfügbarkeiten, und künftig über App-Updates zu erreichen, ohne dass dafür ein Konto nötig ist; für die Meldung
       geänderter Verfügbarkeiten das berechtigte Interesse der Mannschaftsführung, Änderungen ihrer Mannschaft rechtzeitig zu erfahren,
       ohne die App ständig zu öffnen, wobei wir zur Datensparsamkeit höchstens drei Namen je Nachricht nennen und weder Kommentare noch
-      Personenschlüssel; für den Hinweis
+      Personenschlüssel; für Aufstellungs-Meldung, Ergebnis-Meldung und unsichtbare Aktualisierung das berechtigte Interesse der
+      Mannschaft, Aufstellung und Spielstände am Spieltag rechtzeitig zu erfahren, wobei die Nachrichten nur enthalten, was die
+      Mannschaft über ihren Link ohnehin sieht; für die Benachrichtigung über Reaktionen das berechtigte Interesse der Spieler*innen, den
+      Zuspruch ihrer Mannschaft zu erfahren, wobei die Nachricht nur Name und Emoji nennt; für den Hinweis
       „Hat die App“ das berechtigte Interesse der Mannschaft, dass die Mannschaftsführung erkennt, wen eine Erinnerung über die App erreichen kann). Die Registrierung hängt nicht von der Einwilligung zu Nutzungsstatistiken
       (Abschnitt 8) ab.<br>
       <strong>Speicherdauer:</strong> bis zur Löschung (siehe unten), spätestens 180 Tage nach der letzten Meldung der Installation; die App meldet sich bei Nutzung mindestens alle 7 Tage.<br>
@@ -773,11 +876,11 @@
           <tr><td data-label="Dienst">RevenueCat (Kaufverwaltung)</td><td data-label="Anbieter">RevenueCat, Inc.</td><td data-label="Verarbeitungsort">USA (Garantien nach Angaben von RevenueCat, siehe dessen Datenschutzhinweise)</td></tr>
           <tr><td data-label="Dienst">Android Auto-Backup</td><td data-label="Anbieter">Google LLC</td><td data-label="Verarbeitungsort">gemäß Google-Kontoeinstellungen</td></tr>
           <tr><td data-label="Dienst">iCloud-Backup</td><td data-label="Anbieter">Apple Inc.</td><td data-label="Verarbeitungsort">gemäß deinen iCloud-Einstellungen</td></tr>
-          <tr><td data-label="Dienst">Push-Registrierung und Versand der Push-Nachrichten (Erinnerung, Meldung geänderter Verfügbarkeiten): Datenbank und Serverfunktion (jede Installation)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
+          <tr><td data-label="Dienst">Push-Registrierung und Versand der Push-Nachrichten (Erinnerung, Meldung geänderter Verfügbarkeiten, Aufstellung, Ergebnisse und Reaktionen am Spieltag): Datenbank und Serverfunktion (jede Installation)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
           <tr><td data-label="Dienst">Push-Registrierung und Zustellung der Push-Nachrichten: Firebase Cloud Messaging (jede Installation)</td><td data-label="Anbieter">Google Ireland Ltd. / Google LLC</td><td data-label="Verarbeitungsort">EU/USA (EU-Standardvertragsklauseln)</td></tr>
           <tr><td data-label="Dienst">Push-Dienst von Apple (iPhone)</td><td data-label="Anbieter">Apple Distribution International Ltd. / Apple Inc.</td><td data-label="Verarbeitungsort">gemäß den Bedingungen von Apple</td></tr>
           <tr><td data-label="Dienst">Kort-ID: Anmeldung, Datenbank, Löschfunktion (nur mit Kort-ID)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
-          <tr><td data-label="Dienst">Verfügbarkeit je Saison: Datenbank (Saison durch die Mannschaftsführung mit Kort-ID; Antworten und Suche auch ohne Kort-ID)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
+          <tr><td data-label="Dienst">Verfügbarkeit je Saison: Datenbank (Saison und Aufstellung durch die Mannschaftsführung mit Kort-ID; Antworten, Ergebnisse und Reaktionen am Spieltag sowie Suche auch ohne Kort-ID)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
           <tr><td data-label="Dienst">Antwortseite der Verfügbarkeit und Einladungsseite (<code>liga.kortform.at</code>)</td><td data-label="Anbieter">GitHub, Inc. / Microsoft</td><td data-label="Verarbeitungsort">USA und weltweit (Garantien nach Angaben von GitHub)</td></tr>
           <tr><td data-label="Dienst">Kort-ID: Versand des Anmelde-Codes per E-Mail (nur mit Kort-ID)</td><td data-label="Anbieter">Resend, Inc.</td><td data-label="Verarbeitungsort">EU-Region; soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Resend</td></tr>
           <tr><td data-label="Dienst">Kort-ID: Anmeldung mit Google oder Apple (optional)</td><td data-label="Anbieter">Google Ireland Ltd. / Google LLC bzw. Apple Distribution International Ltd. / Apple Inc.</td><td data-label="Verarbeitungsort">gemäß deren Datenschutzbestimmungen</td></tr>
@@ -859,7 +962,8 @@
       deine Kort-ID auf unserem Server (Abschnitt 19, samt deinen Notizen zu Spieler*innen) und danach die Daten auf dem Gerät. Das geht nur mit Internetverbindung;
       ohne Verbindung wird nichts gelöscht. Ohne Kort-ID wirkt die Funktion auf deinem Gerät und löscht zusätzlich die Push-Registrierung auf unserem Server (Abschnitt 11).
       Die auf dem Gerät gespeicherten Verfügbarkeits-Saisons und geplante Erinnerungen werden dabei entfernt; deine Antworten zur Verfügbarkeit
-      auf unserem Server bleiben bestehen, weil sie zur Saison deiner Mannschaft gehören (Abschnitt 20). Daten, die bereits bei Diensten
+      sowie deine Ergebnisse und Reaktionen am Spieltag auf unserem Server bleiben bestehen, weil sie zur Saison deiner Mannschaft gehören
+      (Abschnitt 20); bei Reaktionen entfällt mit der Registrierung nur die gespeicherte Installations-ID. Daten, die bereits bei Diensten
       außerhalb der App liegen, löscht sie nicht.
     </p>
     <p>
@@ -899,7 +1003,7 @@
       <li><strong>Push-Registrierung:</strong> Details zu Löschung und Widerspruch stehen in Abschnitt 11. Nenne uns für eine Löschung per E-Mail deine
         ÖTV-Lizenznummer (bzw. die ÖTV-Spieler-ID, wenn du keine Lizenznummer hast), falls du ein Profil verknüpft hattest; ohne Profil können wir eine Registrierung nicht
         zuordnen, sie verfällt nach spätestens 180 Tagen.</li>
-      <li><strong>Verfügbarkeit:</strong> Antworten gibst du ohne Konto ab. Nenne uns die Mannschaft (oder den Link), deinen Namen und,
+      <li><strong>Verfügbarkeit:</strong> Antworten, Ergebnisse und Reaktionen am Spieltag gibst du ohne Konto ab. Nenne uns die Mannschaft (oder den Link), deinen Namen und,
         soweit vorhanden, deine ÖTV-Lizenznummer; Einzelheiten zu Speicherdauer und Löschung stehen in Abschnitt 20.</li>
       <li><strong>GoatCounter (Website):</strong> Es werden nur zusammengefasste Zahlen ohne Bezug zu einzelnen Personen gespeichert;
         eine Zuordnung zu dir ist daher nicht möglich (Art. 11 DSGVO).</li>
@@ -956,8 +1060,9 @@
     <p>
       <strong>Nicht gespeichert werden</strong> deine Matches, dein ITN-Verlauf, dein Profil, die Tabelle und
       die Kader der anderen Mannschaften der Liga (die lädt jedes Gerät selbst) und nie deine ÖTV-Zugangsdaten. Vom Spielplan und
-      vom Kader deiner eigenen Mannschaft liegt nur das auf dem Server, was die Verfügbarkeit braucht (Abschnitt 20: Spieltage,
-      Namen und Personenschlüssel, kein ITN).
+      vom Kader deiner eigenen Mannschaft liegt nur das auf dem Server, was die Verfügbarkeit und der Spieltag brauchen (Abschnitt 20:
+      Spieltage, Namen und Personenschlüssel ohne ITN; für die gespeicherte Aufstellung einer Begegnung zusätzlich die ITN-Werte der
+      aufgestellten eigenen Spieler*innen sowie Namen, Lizenznummern bzw. ÖTV-Spieler-IDs und ITN-Werte der Gegner*innen).
     </p>
     <p>
       <strong>Wer sieht was:</strong> Die anderen Mannschaftsführenden einer geteilten Liga sehen deinen Anzeigenamen (bei Anmeldung mit Google
@@ -1054,15 +1159,24 @@
         von der Mannschaftsführung eingegebenen Adresse; abgesagte Spieltage bleiben als abgesagt gespeichert;</li>
       <li><strong>Mannschaftsliste</strong> (Kader): je Person Vor- und Nachname und der Personenschlüssel (ÖTV-Lizenznummer
         und bzw. oder ÖTV-Spieler-ID mit dem Zusatz „nu:“) sowie die Angabe, ob sie nachnominiert wurde. <strong>ITN-Wert und
-        Geschlecht liegen nicht auf dem Server.</strong> Die Liste enthält auch Personen, die Kortform nicht nutzen und selbst nichts
+        Geschlecht stehen nicht in der Mannschaftsliste</strong> (zur ITN in der Aufstellung siehe den nächsten Punkt). Die Liste enthält auch Personen, die Kortform nicht nutzen und selbst nichts
         eingegeben haben; ihre Namen stammen aus den öffentlich einsehbaren Ligadaten des ÖTV und der Landesverbände. Fällt eine
         Person aus dem Kader, wird sie als entfernt markiert, ihre Antworten bleiben bis zur Löschung der Saison gespeichert;</li>
+      <li><strong>Aufstellung</strong> (von der App der Mannschaftsführung, wenn sie die Aufstellung einer Begegnung speichert oder
+        verschickt): je Einzel und Doppel die Position, der Personenschlüssel der eigenen Spieler*in (im Doppel auch der Partner*in) mit
+        deren ITN-Wert sowie je Gegner*in Vor- und Nachname, Lizenznummer bzw. ÖTV-Spieler-ID und ITN-Wert; dazu, wann und von welcher
+        Kort-ID sie zuletzt geändert wurde und ob die Aufstellungs-Meldung zugestellt wurde (Abschnitt 11). Die Angaben zu den Gegner*innen
+        und die ITN-Werte stammen aus den öffentlichen Ligadaten des ÖTV, die auf dem Gerät der Mannschaftsführung liegen;</li>
+      <li><strong>Reaktionen am Spieltag</strong> (Einzelheiten unten): je Reaktion Liga,
+        Begegnung und Match, Personenschlüssel der reagierenden Person, Emoji, Ausgang (Sieg oder Niederlage), Installations-ID und
+        Zeitpunkte sowie Zähler gegen Missbrauch;</li>
       <li><strong>Antworten:</strong> je Spieltag und Person Ja, Vielleicht oder Nein, ein optionaler Kommentar (höchstens 60 Zeichen),
         die Quelle der Antwort (App, Webseite oder Mannschaftsführung) und die Zeitpunkte der Antwort und der letzten Bestätigung („Passt noch“);</li>
       <li><strong>Verlauf:</strong> Jede Antwort, jede Bestätigung und jedes Entfernen einer Antwort wird zusätzlich als Ereignis mit
         Zeitpunkt, Quelle, Antwort und Kommentar aufgehoben. Ändert jemand eine Antwort, gilt die neueste; die früheren bleiben im Verlauf, bis die Saison gelöscht wird;</li>
       <li><strong>Suche nach deinen Mannschaften</strong> (nur App, siehe unten): ein Zähler der Suchanfragen je Installation und Tag;</li>
-      <li>zur Erinnerung der Mannschaftsführung und zur Meldung geänderter Verfügbarkeiten die in Abschnitt 11 genannten Angaben;</li>
+      <li>zur Erinnerung der Mannschaftsführung, zur Meldung geänderter Verfügbarkeiten und zu den Push-Nachrichten am Spieltag die in
+        Abschnitt 11 genannten Angaben;</li>
       <li>technische Protokolldaten des Dienstleisters beim Abruf (z. B. IP-Adresse, Zeitpunkt).</li>
     </ul>
     <p>
@@ -1094,19 +1208,44 @@
       (berechtigtes Interesse der Mannschaft an aktuellen Ergebnissen und an der Abwehr von Missbrauch); du kannst widersprechen (Kontakt in Abschnitt 22).
     </p>
     <p>
+      <strong>Reaktionen am Spieltag (App):</strong> Hat ein Einzel oder Doppel deiner Mannschaft am Spieltag ein Endergebnis, kann jede
+      Person der Mannschaftsliste in der App mit einem Emoji aus einer festen Liste darauf reagieren (eine Reaktion je Match, nicht auf das
+      eigene Match); ein Konto brauchst du nicht. Dazu sendet die App an unseren Server das Match (Begegnung, Einzel oder Doppel, Position),
+      das Emoji (als festen Code) und deinen Personenschlüssel, wie du ihn bei „Wer bist du?“ gewählt hast, und, falls die App für
+      Push-Nachrichten registriert ist, die Installations-ID und das Geheimnis der Push-Registrierung (Abschnitt 11). Der Server speichert je
+      Reaktion Liga, Begegnung und Match, deinen Personenschlüssel, das Emoji, den Ausgang (Sieg oder Niederlage), zu dem sie gehört, die
+      Installations-ID und die Zeitpunkte, dazu Zähler gegen Missbrauch (je Person, Begegnung und Tag sowie je Installation und Stunde).
+      Sichtbar ist je Match, wer (Vor- und Nachname aus der Mannschaftsliste) mit welchem Emoji reagiert hat: für alle mit dem Link der
+      Mannschaft, in den Apps der Spieler*innen und für die Mannschaftsführung; die Installations-ID sieht niemand außer uns. Auch
+      Mannschaftsführende können reagieren; findet die App sie nicht über ihr Profil in der Mannschaftsliste, wählen sie einmal bei „Wer
+      bist du?“ ihre Person. Diese Wahl speichert die App auf dem Gerät, und die Saison erscheint dann am Profil wie bei Spieler*innen
+      („Zum Spieltag“, „Meine Spieltage“). Weil die Auswahl „Wer bist du?“ nicht geprüft wird, kann jemand mit dem Link auch im Namen
+      einer anderen Person der Mannschaftsliste reagieren. Ändern oder entfernen kannst du deine Reaktion am Spieltag selbst in der App.
+      Wir löschen Reaktionen 30 Tage nach ihrer Abgabe, früher, wenn das Ergebnis des Matches von Sieg zu Niederlage (oder umgekehrt)
+      wechselt, wieder offen ist oder gelöscht wird, sowie mit der Saison bzw. der Liga; die Zähler nach wenigen Tagen. Löschst du deine
+      Push-Registrierung, entfällt bei deinen Reaktionen die Installations-ID. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO
+      (berechtigtes Interesse der Mannschaft, sich am Spieltag gegenseitig zu unterstützen; die Reaktion ist freiwillig, enthält keinen
+      Freitext und ist nur für die Mannschaft sichtbar); du kannst widersprechen (Kontakt in Abschnitt 22). Zur Benachrichtigung der
+      Spieler*innen des Matches siehe <a href="/datenschutz/#push">Abschnitt 11</a>.
+    </p>
+    <p>
       <strong>Wer sieht was:</strong>
     </p>
     <ul>
       <li><strong>Wer den Link hat</strong> (und die Apps der Spieler*innen der Mannschaft), sieht ohne Anmeldung die Mannschaft mit Alias, Verein,
         Saison und Gruppe, die Spieltage mit Gegner und Adresse, die Namen der Mannschaftsliste und die Antworten aller (Ja, Vielleicht, Nein;
-        technisch samt Zeitpunkt und Quelle). Gib den Link deshalb nur an deine Mannschaft weiter.</li>
+        technisch samt Zeitpunkt und Quelle). Ist eine Aufstellung gespeichert, sehen sie außerdem die Aufstellung samt ITN-Werten der
+        eigenen Spieler*innen sowie Namen, Lizenznummern bzw. ÖTV-Spieler-IDs und ITN-Werten der Gegner*innen (in der App etwa im
+        Spieltag-Detail und in der Live-Ansicht), am Spieltag die Ergebnisse und, wer mit welchem Emoji auf ein Match reagiert hat (Vor- und
+        Nachname). Gib den Link deshalb nur an deine Mannschaft weiter.</li>
       <li><strong>Kommentare</strong> sieht nur die Mannschaftsführung, dazu jede Person ihren eigenen. Fremde Kommentare gibt unser Server
         über den Link und die Suche gar nicht heraus. Deinen eigenen Verlauf sehen du und die Mannschaftsführung. Beachte: Weil die Auswahl
         „Wer bist du?“ nicht geprüft wird, kann jemand mit dem Link, der dich in der Liste auswählt, auch deinen Kommentar und deinen
         Verlauf sehen. Schreib in den Kommentar deshalb nichts, was nur die Mannschaftsführung lesen soll.</li>
       <li><strong>Die Mannschaftsführenden der Liga</strong> (angemeldet mit Kort-ID) sehen in der App alle Antworten mit Kommentar, Quelle,
         Zeitpunkt und Verlauf. Sie können für Personen der Mannschaftsliste Antworten eintragen, ändern und entfernen (Quelle
-        „Mannschaftsführung“), auch nach Spielbeginn. Den ITN-Wert sehen sie nur aus den Daten auf ihrem eigenen Gerät.
+        „Mannschaftsführung“), auch nach Spielbeginn. Sie sehen außerdem die gespeicherte Aufstellung (mit den ITN-Werten wie oben), die
+        Ergebnisse und die Reaktionen; weitere ITN-Werte, etwa der übrigen Mannschaftsliste, sehen sie nur aus den Daten auf ihrem eigenen Gerät.
         Zusätzlich sehen sie hinter dem Namen einer Person der Mannschaftsliste den Hinweis „Hat die App“, wenn unter deren Personenschlüssel
         in den letzten 60 Tagen eine Installation von Kortform registriert war (Ja oder Nein, nicht geprüft; Einzelheiten in
         <a href="/datenschutz/#push">Abschnitt 11</a>). Wer nur den Link hat, und die Apps der anderen Spieler*innen, bekommen diesen Hinweis nicht.</li>
@@ -1131,14 +1270,16 @@
       Benachrichtigung, die nur auf deinem Gerät entsteht. Zusätzlich kann die Mannschaftsführung allen, die für einen Spieltag noch nicht
       geantwortet haben, eine Push-Nachricht schicken („Offene erinnern“). Die Mannschaftsführung bekommt außerdem höchstens stündlich eine
       Push-Nachricht über geänderte Antworten, die sie noch nicht gesehen hat, mit Vor- und Nachnamen von höchstens drei Spieler*innen (der Rest als Zahl), aber ohne Kommentare.
-      Dein Name kann also in dieser Push-Nachricht an die Mannschaftsführung erscheinen, wenn du deine Antwort gibst, änderst oder entfernst. Was dabei verarbeitet wird und wie du Benachrichtigungen
+      Dein Name kann also in dieser Push-Nachricht an die Mannschaftsführung erscheinen, wenn du deine Antwort gibst, änderst oder entfernst.
+      Am Spieltag kommen die Aufstellungs-Meldung, die Ergebnis-Meldung und die Benachrichtigung über Reaktionen an Spieler*innen dazu; dein
+      Name kann darin bei deinen Mitspieler*innen erscheinen, wenn du aufgestellt bist oder auf ein Ergebnis reagierst. Was dabei verarbeitet wird und wie du Benachrichtigungen
       ausschaltest, steht in <a href="/datenschutz/#push">Abschnitt 11</a>.
     </p>
     <p>
       <strong>Dienstleister:</strong> Speicherung und Abruf erfolgen über Supabase (Supabase, Inc.) in der Region Frankfurt (EU), wie bei der
       Kort-ID (Abschnitt 19). Die Webseite <code>liga.kortform.at</code> wird wie die übrige Website über GitHub Pages bereitgestellt
       (Abschnitt 13); die Daten der Saison fragt dein Browser direkt bei Supabase ab. Supabase handelt als Auftragsverarbeiter nach unseren
-      Weisungen. Zum Versand der Erinnerung über Firebase Cloud Messaging siehe Abschnitt 11.
+      Weisungen. Zum Versand der Push-Nachrichten über Firebase Cloud Messaging siehe Abschnitt 11.
     </p>
     <p>
       <strong>Kalender und Karten:</strong> Die App kann einen Spieltag an den Kalender deines Geräts übergeben. Dabei öffnet sich nur der
@@ -1148,14 +1289,17 @@
     </p>
     <p>
       <strong>Rechtsgrundlage:</strong> Für die Mannschaftsführung mit Kort-ID Art. 6 Abs. 1 lit. b DSGVO
-      (Bereitstellung der Funktion). Für die Mannschaftsliste, die Antworten samt Verlauf und die Suche nach deinen Mannschaften
-      Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse der Mannschaft an einer einfachen Abstimmung der Spieltage und daran, dass
-      Spieler*innen ihre Mannschaft in der App ohne Link finden; Antwort und Kommentar sind freiwillig); für technische Protokolldaten
+      (Bereitstellung der Funktion). Für die Mannschaftsliste, die Antworten samt Verlauf, die Aufstellung, die Ergebnisse und Reaktionen
+      am Spieltag und die Suche nach deinen Mannschaften Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse der Mannschaft an einer
+      einfachen Abstimmung der Spieltage, an der Aufstellung und an aktuellen Ergebnissen am Spieltag und daran, dass Spieler*innen ihre
+      Mannschaft in der App ohne Link finden; Antwort, Kommentar und Reaktion sind freiwillig; die Angaben zu den Gegner*innen sind beim ÖTV
+      öffentlich); für technische Protokolldaten
       Art. 6 Abs. 1 lit. f DSGVO.
       Du kannst der Verarbeitung nach Art. 21 DSGVO widersprechen (Kontakt in Abschnitt 22).<br>
       <strong>Speicherdauer:</strong> Eine Saison läuft 30 Tage nach ihrem letzten Spieltag ab. Ab dann nimmt sie keine Antworten mehr an und
-      ist über den Link nicht mehr abrufbar; ein täglicher Löschlauf entfernt sie samt Spielplan, Mannschaftsliste, Antworten und Verlauf vom
-      Server. Sofort gelöscht wird sie, wenn die Liga auf dem Server gelöscht wird: wenn die letzte Mannschaftsführung die Liga entfernt, sich
+      ist über den Link nicht mehr abrufbar; ein täglicher Löschlauf entfernt sie samt Spielplan, Mannschaftsliste, Antworten, Verlauf und
+      Aufstellungen vom Server. Reaktionen löschen wir spätestens 30 Tage nach ihrer Abgabe, die Einträge für deren Benachrichtigung nach
+      3 Tagen. Sofort gelöscht wird sie, wenn die Liga auf dem Server gelöscht wird: wenn die letzte Mannschaftsführung die Liga entfernt, sich
       abmeldet oder ihre Kort-ID löscht (Abschnitt 19). Verlässt nur eine von mehreren Mannschaftsführenden die Liga, läuft die Saison für
       die anderen weiter. Die Zähler der Suche werden nach wenigen Tagen gelöscht. Auf deinem Gerät entfernst du die gespeicherten Saisons mit
       „Alle Daten löschen“ oder der Deinstallation der App, im Browser, indem du die Website-Daten löschst; die Antworten auf dem Server
