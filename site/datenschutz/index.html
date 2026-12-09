@@ -37,7 +37,7 @@
 
   <main class="wrap legal">
     <h1>Datenschutzerklärung</h1>
-    <p class="updated">Stand: 7. Dezember 2026</p>
+    <p class="updated">Stand: 10. Dezember 2026</p>
 
     <details class="toc">
       <summary>Inhalt</summary>
@@ -91,7 +91,8 @@
       denen du folgst, und deine Einstellungen werden nur auf deinem Gerät gespeichert. Du brauchst
       <strong>kein Nutzerkonto bei uns</strong>. Nur wenn du freiwillig eine <strong>Kort-ID</strong> anlegst, um als
       Mannschaftsführer*in eine Liga in Kortform zu führen (allein oder mit weiteren Mannschaftsführenden) oder private Notizen zu Spieler*innen
-      zu speichern, speichern wir dafür Daten auf einem Server (Abschnitt 19). Ohne Kort-ID
+      zu speichern oder um deine Ligamatches mit unserer Zähl-App Kortscore live an deine Mannschaft zu übertragen, speichern wir dafür Daten
+      auf einem Server (Abschnitte 19 und 20). Ohne Kort-ID
       landen nur diese Daten aus der App auf einem Server von uns: die Push-Registrierung jeder Installation (Abschnitt 11) und,
       wenn deine Mannschaft die Verfügbarkeit über Kortform abstimmt, die Suche nach deinen Mannschaften, deine Antworten sowie
       am Spieltag deine Ergebnisse und Reaktionen (Abschnitt 20). Öffnest du einen Einladungslink auf <code>liga.kortform.at</code>,
@@ -110,10 +111,13 @@
       <li>Push-Registrierung jeder Installation, auch ohne Kort-ID: Token für Push-Nachrichten, zufällige Installations-ID und weitere Angaben über Supabase und Firebase Cloud Messaging;
         darüber kommen die Erinnerung der Mannschaftsführung an offene Verfügbarkeiten, an Mannschaftsführende mit Kort-ID die Meldung
         geänderter Verfügbarkeiten, an die Spieler*innen die Aufstellung, die Ergebnisse am Spieltag und Reaktionen auf ihr Ergebnis (Abschnitt 11)</li>
-      <li>nur mit Kort-ID: Anmeldung und geteilte Ligen über Supabase, Versand des Anmelde-Codes über Resend, optional Anmeldung über Google oder Apple (Abschnitt 19)</li>
+      <li>nur mit Kort-ID: Anmeldung und geteilte Ligen über Supabase, Versand des Anmelde-Codes über Resend, optional Anmeldung über Google oder Apple (Abschnitt 19);
+        beim Scannen eines Spielberichts unter Android das Foto und die Namen beider Kader über unseren Server an das KI-Modell Claude von Anthropic (Abschnitt 19)</li>
       <li>Verfügbarkeit je Saison: Die Mannschaftsführung (mit Kort-ID) legt Spielplan und Mannschaftsliste über Supabase ab; Spieler*innen antworten
         ohne Konto in der App oder im Browser, tragen am Spieltag ihr Ergebnis ein und reagieren mit Emojis auf Ergebnisse, und die App
-        sucht mit deiner Lizenznummer nach deinen Mannschaften (Abschnitt 20)</li>
+        sucht mit deiner Lizenznummer nach deinen Mannschaften; mit Kort-ID verknüpft die App deine Kort-ID mit deiner Person in der
+        Mannschaftsliste, damit Kortscore dein Ligamatch live melden kann, und am Spieltag zeigt sie Live-Spielstände aus Kortscore mit
+        einem Link zur Live-Seite (Abschnitt 20)</li>
     </ul>
     <p>
       Kortform fragt keine Standortberechtigung ab und greift weder auf GPS noch auf den genauen Standort deines Geräts zu.
@@ -149,7 +153,8 @@
         Ergebnisse), die Adressen der Spielstätten (Halle bzw. Plätze) sowie deine Angaben zur Liga (eigene Mannschaft, Format, Alias,
         Adressen, Aufstellungen, nachnominierte Spieler*innen), die daraus berechneten Prognosen und Forecasts und bei geteilten Ligen
         die Mannschaftsführenden mit Anzeigename und gegebenenfalls dem Link zum Profilbild; bei Mixed-Ligen zusätzlich das Geschlecht der
-        Personen, soweit es aus den Spielberichten oder über den ÖTV-Login (Abschnitt 5) bekannt ist. Bei Ligen, die du mit
+        Personen, soweit es aus den Spielberichten oder über den ÖTV-Login (Abschnitt 5) bekannt ist; am Spieltag außerdem die Gegner*innen
+        des Tages („Gegner*innen heute“), auch von Hand eingegebene Gegner*innen mit Name, ITN-Wert und gegebenenfalls Geschlecht. Bei Ligen, die du mit
         Kort-ID führst, liegt ein Teil davon zugleich auf unserem Server (Abschnitt 19);</li>
       <li>bei ÖTV-Login zusätzlich die vollständigen Spielverläufe der Spieler*innen, denen du folgst (Datum, Ergebnis, Änderung
         des Werts, Namen, Werte, Lizenznummern und ÖTV-Spieler-IDs der Gegner*innen und Partner*innen), sowie das Geschlecht laut
@@ -159,8 +164,12 @@
       <li>die Verfügbarkeits-Saisons deiner Mannschaften (Abschnitt 20) als Kopie zum Lesen ohne Verbindung: Mannschaft, Spieltage mit Adressen,
         Namen der Mannschaftsliste, die Antworten der Mannschaft, deine eigenen Antworten mit Kommentar und Verlauf, die Person, die du
         bei „Wer bist du?“ gewählt hast, sowie ein Vermerk, welche Spieltage du an deinen Kalender übergeben hast (diese Daten liegen, bis
-        auf die gewählte Person und den Kalender-Vermerk, zugleich auf unserem Server, siehe Abschnitt 20). Ergebnisse und Reaktionen am
-        Spieltag hält die App nur im Arbeitsspeicher;</li>
+        auf die gewählte Person und den Kalender-Vermerk, zugleich auf unserem Server, siehe Abschnitt 20). Ergebnisse, Reaktionen und
+        Live-Spielstände aus Kortscore am Spieltag hält die App nur im Arbeitsspeicher;</li>
+      <li>mit angemeldeter Kort-ID ein Vermerk, für welche Saisons die App deine Kort-ID schon mit deiner Person in der Mannschaftsliste
+        verknüpft hat (nur als Prüfwert mit Zeitpunkt, Abschnitt 20); er wird beim Abmelden gelöscht;</li>
+      <li>beim Scannen eines Spielberichts (Abschnitt 19) das Foto als temporäre Datei, die die App direkt nach dem Lesen löscht, bei
+        Erfolg, Fehler oder Abbruch; den erkannten Text speichert sie nicht;</li>
       <li>mit angemeldeter Kort-ID deine privaten Notizen zu Spieler*innen (Personenschlüssel der notierten Person, Name, Datum, Text; Abschnitt 19) als Kopie
         auch auf dem Gerät; sie liegen zugleich auf unserem Server. Ohne Kort-ID gibt es keine Notizen;</li>
       <li>eine Datei für die Widgets (siehe unten).</li>
@@ -181,7 +190,8 @@
       sie übertragen würden. Ausnahmen: dein eigener Personenschlüssel (deine Lizenznummer bzw. ÖTV-Spieler-ID) für die Push-Registrierung
       (Abschnitt 11) und für die Suche nach deinen Mannschaften (Abschnitt 20) sowie, bei Mannschaftsführenden mit Kort-ID, die Namen
       und Personenschlüssel der eigenen Mannschaftsliste für die Verfügbarkeit (Abschnitt 20) und, mit Kort-ID, die Personenschlüssel der Spieler*innen,
-      zu denen du Notizen schreibst (Abschnitt 19). Wenn du deinen Verlauf als CSV-Datei exportierst, übergibt die App die Datei an das
+      zu denen du Notizen schreibst (Abschnitt 19), und beim Scannen eines Spielberichts unter Android mit Kort-ID das Foto sowie die Namen
+      des gegnerischen und des eigenen Kaders (Abschnitt 19). Wenn du deinen Verlauf als CSV-Datei exportierst, übergibt die App die Datei an das
       System-Teilen-Menü; wohin du sie sendest, entscheidest du.
     </p>
     <p>
@@ -473,8 +483,13 @@
         schon Ergebnisse da waren, ob du die Auswahl verändert hast), das Senden der Doppel-Aufstellung (ob jemand erreicht wurde), das
         Teilen des Spieltags als Bild (Phase, Rolle) und eine Reaktion (Sieg oder Niederlage, das Emoji als Code, ob sie neu, ersetzt,
         entfernt oder unverändert ist, wo du reagiert hast: Live-Ansicht, Spieltag der Mannschaftsführung oder Benachrichtigung, Einzel
-        oder Doppel) bzw. eine nicht gespeicherte Reaktion (Fehlercode). Nie Sätze, Namen, Personenschlüssel, Position, Begegnung oder
-        Installation.</li>
+        oder Doppel) bzw. eine nicht gespeicherte Reaktion (Fehlercode), das Scannen eines Spielberichts (Kamera oder Galerie, Einzel oder
+        Doppel, Ergebnis als Code, Zahl der sicher, unsicher und nicht erkannten Plätze, wie viele Plätze du in der Prüfung unverändert gelassen,
+        korrigiert oder von Hand ergänzt hast, ob übernommen wurde, ob das Foto gedreht gelesen wurde, ob auf dem Gerät oder über unseren
+        Server gelesen wurde, bei einem Rückfall auf das Gerät der Grund als Code, die Dauer in Stufen und der Versuch), ein Tipp auf „Mein
+        aktuelles Match mit Kortscore starten“ (wo, ob Kortscore installiert ist), das Öffnen des Stores für Kortscore und das Öffnen der
+        Live-Seite eines Matches (wo). Nie Sätze, Namen, Personenschlüssel, Position, Begegnung, Installation, Fotos, erkannter Text oder
+        Links.</li>
       <li><strong>Rechner, Suche, Links, Aktualisieren und Bewertung:</strong> wenn der Rechner ein neues Ergebnis zeigt (Einzel oder
         Doppel, ob du selbst mitspielst) oder du ein Ergebnis übernimmst (Sieg oder Niederlage, Erfolg), das Ergebnis einer
         Spieler*innensuche (wo gesucht wurde, Treffer, keine Treffer, Fehler), das Öffnen eines App-Links oder einer Benachrichtigung
@@ -616,11 +631,12 @@
     </p>
     <p>
       Die <strong>Ergebnis-Meldung am Spieltag</strong> entsteht automatisch aus den Ergebnissen, die die Mannschaftsführung oder
-      Spieler*innen eintragen: sobald ein Satz oder ein Match fertig ist, ein fertiges Ergebnis korrigiert oder geleert wird, sich der
+      Spieler*innen eintragen oder die Kortscore live überträgt (Abschnitt 20): sobald ein Satz oder ein Match fertig ist, ein fertiges Ergebnis korrigiert oder geleert wird, sich der
       Status eines Matches ändert oder die Mannschaftsführung den Spieltag abschließt (ein Spielstand innerhalb eines laufenden Satzes
       löst nichts aus). Sie geht nur am Tag der Begegnung an die Installationen,
       die mit dem Personenschlüssel einer Person der Mannschaftsliste registriert sind (höchstens 10 Installationen je Person), nicht an die
-      Kort-ID bzw. die Installation, die die Änderung selbst eingetragen hat, und nur, wenn auf der Installation „Spieltag-Ergebnisse“
+      Kort-ID bzw. die Installation, die die Änderung selbst eingetragen hat (bei einem Live-Ergebnis aus Kortscore nicht an die Installationen
+      der übertragenden Person, erkannt an ihrer Kort-ID und ihrem Personenschlüssel), und nur, wenn auf der Installation „Spieltag-Ergebnisse“
       eingeschaltet und die Begegnung nicht stummgeschaltet ist. Titel sind die Mannschaft (bzw. ihr Kurzname) und der Gegner; der Text nennt
       den Zwischenstand und bis zu zwei geänderte Matches mit den Namen der eigenen Spieler*innen (Einzel mit Vor- und Nachnamen, Doppel mit
       Nachnamen) und der Gegner*innen aus der Aufstellung und den fertigen Sätzen („Zwischenstand 2:1 · Einzel 1: Toni Test gewinnt gegen Max
@@ -880,9 +896,11 @@
           <tr><td data-label="Dienst">Push-Registrierung und Zustellung der Push-Nachrichten: Firebase Cloud Messaging (jede Installation)</td><td data-label="Anbieter">Google Ireland Ltd. / Google LLC</td><td data-label="Verarbeitungsort">EU/USA (EU-Standardvertragsklauseln)</td></tr>
           <tr><td data-label="Dienst">Push-Dienst von Apple (iPhone)</td><td data-label="Anbieter">Apple Distribution International Ltd. / Apple Inc.</td><td data-label="Verarbeitungsort">gemäß den Bedingungen von Apple</td></tr>
           <tr><td data-label="Dienst">Kort-ID: Anmeldung, Datenbank, Löschfunktion (nur mit Kort-ID)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
-          <tr><td data-label="Dienst">Verfügbarkeit je Saison: Datenbank (Saison und Aufstellung durch die Mannschaftsführung mit Kort-ID; Antworten, Ergebnisse und Reaktionen am Spieltag sowie Suche auch ohne Kort-ID)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
+          <tr><td data-label="Dienst">Verfügbarkeit je Saison: Datenbank (Saison und Aufstellung durch die Mannschaftsführung mit Kort-ID; Live-Ergebnisse aus Kortscore mit Kort-ID; Antworten, Ergebnisse und Reaktionen am Spieltag sowie Suche auch ohne Kort-ID)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
           <tr><td data-label="Dienst">Antwortseite der Verfügbarkeit und Einladungsseite (<code>liga.kortform.at</code>)</td><td data-label="Anbieter">GitHub, Inc. / Microsoft</td><td data-label="Verarbeitungsort">USA und weltweit (Garantien nach Angaben von GitHub)</td></tr>
           <tr><td data-label="Dienst">Kort-ID: Versand des Anmelde-Codes per E-Mail (nur mit Kort-ID)</td><td data-label="Anbieter">Resend, Inc.</td><td data-label="Verarbeitungsort">EU-Region; soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Resend</td></tr>
+          <tr><td data-label="Dienst">Spielbericht scannen, Lesen des Fotos über unseren Server (nur Android mit Kort-ID): KI-Modell Claude</td><td data-label="Anbieter">Anthropic, PBC</td><td data-label="Verarbeitungsort">USA (EU-Standardvertragsklauseln bzw. Garantien nach Angaben von Anthropic)</td></tr>
+          <tr><td data-label="Dienst">Spielbericht scannen, Texterkennung auf dem Gerät (Android: ML Kit über die Google Play-Dienste)</td><td data-label="Anbieter">Google Ireland Ltd. / Google LLC</td><td data-label="Verarbeitungsort">auf dem Gerät; Nutzungskennzahlen an Google: EU/USA (EU-Standardvertragsklauseln)</td></tr>
           <tr><td data-label="Dienst">Kort-ID: Anmeldung mit Google oder Apple (optional)</td><td data-label="Anbieter">Google Ireland Ltd. / Google LLC bzw. Apple Distribution International Ltd. / Apple Inc.</td><td data-label="Verarbeitungsort">gemäß deren Datenschutzbestimmungen</td></tr>
           <tr><td data-label="Dienst">Website-Hosting (GitHub Pages)</td><td data-label="Anbieter">GitHub, Inc. / Microsoft</td><td data-label="Verarbeitungsort">USA und weltweit (Garantien nach Angaben von GitHub)</td></tr>
           <tr><td data-label="Dienst">Eingebettete YouTube-Videos (erst nach Klick, <code>youtube-nocookie.com</code>)</td><td data-label="Anbieter">Google Ireland Ltd. / Google LLC</td><td data-label="Verarbeitungsort">EU/USA (EU-US Data Privacy Framework, zusätzlich EU-Standardvertragsklauseln)</td></tr>
@@ -919,7 +937,8 @@
         Behandlung für Kinder gekennzeichnet, also ohne personalisierte Werbung und ohne Werbe-ID (Abschnitt 6).</li>
       <li><strong>Nutzungsstatistiken:</strong> Firebase Analytics bleibt aus und lässt sich nicht einschalten (Abschnitt 8).</li>
       <li><strong>Unverändert:</strong> Crashlytics (Abschnitt 7), Remote Config (Abschnitt 9), die Abfrage bei RevenueCat (Abschnitt 10),
-        die Push-Registrierung (Abschnitt 11), die Verfügbarkeit (Abschnitt 20) und die Abfragen beim ÖTV (Abschnitte 4 und 5), da sie nicht auf einer Einwilligung beruhen.</li>
+        die Push-Registrierung (Abschnitt 11), die Verfügbarkeit samt Live-Ergebnissen aus Kortscore (Abschnitt 20), das Lesen von
+        Spielberichten (Abschnitt 19) und die Abfragen beim ÖTV (Abschnitte 4 und 5), da sie nicht auf einer Einwilligung beruhen.</li>
     </ul>
     <p>
       Die freiwillige Funktion, den ÖTV-Login zu speichern (Abschnitt 5), sollten Personen unter 14 Jahren nur mit Zustimmung der
@@ -968,7 +987,8 @@
     </p>
     <p>
       <strong>Kort-ID:</strong> Deine Kort-ID und die damit geteilten Ligen löschst du in der App unter Profil → Kort-ID →
-      „Kort-ID löschen“ oder auf <a href="/kort-id/loeschen/">kortform.at/kort-id/loeschen/</a> (Einzelheiten in Abschnitt 19).
+      „Kort-ID löschen“ oder auf <a href="/kort-id/loeschen/">kortform.at/kort-id/loeschen/</a> (Einzelheiten in Abschnitt 19). Die Kort-ID
+      gilt auch für Kortscore; die Löschung betrifft beide Apps.
       Einzelne Notizen oder alle Notizen zu einer Person löschst du in der App bei der jeweiligen Spieler*in; auf dem Server bleibt dann ein Löschvermerk
       (Personenschlüssel, Datum und Zeitpunkte, ohne Text), bis du deine Kort-ID löschst. Mit der Kort-ID werden alle Notizen gelöscht. Die Löschung auf unserem Server erfolgt sofort; zu Protokolldaten des Dienstleisters siehe Abschnitt 19.
     </p>
@@ -1025,7 +1045,8 @@
     <h2 id="kort-id">19. Kort-ID und geteilte Ligen (optional)</h2>
     <p>
       Die Kort-ID ist freiwillig und nur nötig, wenn du als Mannschaftsführer*in eine Liga in Kortform führen, also importieren und allein oder gemeinsam mit weiteren Mannschaftsführenden planen
-      möchtest, oder wenn du private Notizen zu Spieler*innen speichern möchtest. Ohne Kort-ID nutzt du Kortform wie bisher lokal (zu Push-Registrierung und Verfügbarkeit siehe Abschnitte 11 und 20). Dieser Abschnitt gilt nur, wenn du eine
+      möchtest, wenn du private Notizen zu Spieler*innen speichern möchtest oder wenn du deine Ligamatches mit unserer Zähl-App Kortscore live an
+      deine Mannschaft übertragen möchtest (Abschnitt 20). Ohne Kort-ID nutzt du Kortform wie bisher lokal (zu Push-Registrierung und Verfügbarkeit siehe Abschnitte 11 und 20). Dieser Abschnitt gilt nur, wenn du eine
       Kort-ID anlegst oder dich damit anmeldest.
     </p>
     <p><strong>Zweck:</strong> Du führst deine Liga in Kortform, allein oder gemeinsam mit weiteren Mannschaftsführenden; auch wer allein
@@ -1041,11 +1062,17 @@
         Google bzw. Apple; der Link zum Profilbild wird zusätzlich für die anderen Mannschaftsführenden deiner geteilten Ligen
         bereitgehalten (siehe „Wer sieht was“); bei Apple außerdem ein Aktualisierungs-Token, das wir nur speichern, um die Anmeldung bei der Löschung
         der Kort-ID bei Apple widerrufen zu können;</li>
-      <li>deinen Anzeigenamen (vorbelegt aus deinem ÖTV-Profil, du kannst ihn ändern);</li>
-      <li>dein verknüpftes ÖTV-Profil: Lizenznummer, Name und Verein;</li>
+      <li>deinen Anzeigenamen (vorbelegt aus deinem ÖTV-Profil, du kannst ihn ändern; nutzt du Kortscore mit derselben Kort-ID, hält Kortscore
+        ihn gleich mit deinem eigenen Namen in Kortscore, siehe „Gemeinsame Kort-ID mit Kortscore“);</li>
+      <li>dein verknüpftes ÖTV-Profil: Personenschlüssel (Lizenznummer bzw. ÖTV-Spieler-ID), Lizenznummer, Name und Verein; über den
+        Personenschlüssel ordnet unser Server deine Kort-ID für die Live-Ergebnisse aus Kortscore deiner Person in der Mannschaftsliste zu (Abschnitt 20);</li>
       <li>die Daten der geteilten Ligen: Gruppe der Liga, deine Mannschaft, ein optionaler Kurzname der Mannschaft (Alias), das Format,
         die von der Mannschaftsführung eingegebenen Adressen (Heimanlage, Adresse je Spieltag), die Aufstellungen je Begegnung samt
-        Schaltern und Gegner*innen sowie manuell nachnominierte Spieler*innen (Name und die dafür nötigen Angaben);</li>
+        Schaltern und Gegner*innen sowie manuell nachnominierte Spieler*innen (Name und die dafür nötigen Angaben); am Spieltag außerdem
+        die Gegner*innen des Tages („Gegner*innen heute“): die angekreuzten Personen aus dem Kader des Gegners (Personenschlüssel je Position)
+        und von Hand eingegebene Gegner*innen (ITN-Wert, optional Vor- und Nachname, bei Mixed-Ligen das Geschlecht; höchstens 12 je Begegnung);</li>
+      <li>für die Live-Ergebnisse aus Kortscore je Saison den Nachweis, dass deine Kort-ID den Link der Mannschaft kennt (Abschnitt 20);</li>
+      <li>für das Lesen von Spielberichten über unseren Server einen Zähler (Tag und Anzahl der Lesevorgänge, höchstens 30 am Tag);</li>
       <li>zu jeder Liga die Verfügbarkeits-Saison: Spielplan und Mannschaftsliste deiner Mannschaft samt Antworten (Abschnitt 20);</li>
       <li>deine <strong>Notizen zu Spieler*innen</strong>: Zu jeder Person, die du in der App öffnest, kannst du private, datierte Freitext-Notizen
         schreiben (höchstens 2000 Zeichen je Notiz). Auf dem Server werden je Notiz der Personenschlüssel der notierten Person (ÖTV-Lizenznummer
@@ -1098,6 +1125,43 @@
       der Anfragen je Kort-ID ist begrenzt (60 pro Stunde). Du kannst deinen Anzeigenamen jederzeit in der App ändern.
     </p>
     <p>
+      <strong>Spielbericht scannen:</strong> Am Spieltag kann die Mannschaftsführung in der App den handschriftlichen Spielbericht des
+      Gegners fotografieren oder ein Foto aus der Galerie wählen („Spielbericht scannen - Gegner übernehmen“), damit die App die
+      gegnerischen Einzel bzw. Doppel erkennt. Die App ordnet dabei nur Personen aus dem Kader des Gegners und von Hand eingegebenen
+      Gegner*innen zu und zeigt das Ergebnis zur Prüfung; erst „Übernehmen“ setzt die Gegner*innen des Tages. Für die Kamera nutzt die App
+      die Kamera-App des Systems (Android) bzw. fragt nach der Kamera-Berechtigung (iPhone); die Galerie öffnet die Fotoauswahl des
+      Systems, ohne Zugriff auf deine übrigen Fotos. Das Foto wird aufrecht gedreht, verkleinert und als temporäre Datei abgelegt und
+      direkt nach dem Lesen gelöscht. Beachte, dass das Foto alles zeigt, was auf dem Blatt steht (etwa Namen, Ergebnisse und Unterschriften).
+    </p>
+    <ul>
+      <li><strong>iPhone und Android ohne Kort-ID-Anmeldung:</strong> Die Texterkennung läuft vollständig auf dem Gerät (iPhone: Vision von
+        Apple; Android: ML Kit über die Google Play-Dienste, dessen Modell die Play-Dienste einmalig herunterladen). Das Foto verlässt das
+        Gerät nicht. Nach Angaben von Google kann ML Kit Kennzahlen zur Leistung und Nutzung der Schnittstelle an Google senden, keine
+        Bild- oder Textinhalte.</li>
+      <li><strong>Android mit Kort-ID-Anmeldung:</strong> Weil die Texterkennung auf dem Gerät Handschrift unter Android schlecht liest,
+        sendet die App das Foto (als JPEG, längste Seite höchstens 2048 Pixel) zusammen mit den Namen des gegnerischen und des eigenen Kaders
+        und der Zahl der Einzel und Doppel über eine verschlüsselte Verbindung an eine Serverfunktion bei Supabase. Diese prüft deine
+        Anmeldung, zählt den Lesevorgang (höchstens 30 je Kort-ID und Tag) und übergibt Foto und Namen an das KI-Modell Claude von Anthropic
+        (Anthropic, PBC, USA). Das Modell antwortet nur, welche Person der Gegnerliste auf welcher Position steht. Personenschlüssel,
+        Lizenznummern und ITN-Werte werden nicht gesendet. Unsere Serverfunktion speichert weder das Foto noch die Namen oder die Antwort
+        und protokolliert nur feste Fehlercodes. Anthropic verarbeitet die Anfrage als Auftragsverarbeiter; nach Angaben von Anthropic werden
+        Daten aus der Schnittstelle nicht zum Training von KI-Modellen verwendet und nur für begrenzte Zeit gespeichert (etwa zur Erkennung
+        von Missbrauch). Scheitert das Lesen über den Server (z. B. ohne Verbindung), liest die App das Foto stattdessen auf dem Gerät.</li>
+    </ul>
+    <p>
+      Übernommen werden nur die Gegner*innen, die du bestätigst („Gegner*innen heute“, siehe oben); den erkannten Text speichert die App
+      nicht. Die Nutzungsstatistiken (nur mit Einwilligung, Abschnitt 8) zählen den Scan nur mit Codes und Zahlen.
+    </p>
+    <p>
+      <strong>Gemeinsame Kort-ID mit Kortscore:</strong> Unsere Zähl-App Kortscore (Tennis und Padel, gleicher Verantwortlicher, Abschnitt 1)
+      nutzt dieselbe Kort-ID: Meldest du dich dort mit derselben bestätigten E-Mail-Adresse an (Code, Google oder Apple, wie unten beschrieben),
+      ist es dieselbe Kort-ID. Kortscore liest deinen Anzeigenamen und hält ihn gleich mit deinem eigenen Namen in Kortscore; das verknüpfte
+      ÖTV-Profil kannst du nur in Kortform festlegen, Kortscore ändert es nicht. Die beiden Apps tauschen untereinander keine Daten aus, sondern nur
+      über unseren Server (Live-Ergebnisse, Abschnitt 20); Kortform öffnet Kortscore auf Wunsch, ohne dabei Daten zu übergeben. Was Kortscore selbst
+      verarbeitet, steht in der <a href="https://kortscore.com/legal/privacy.html" target="_blank" rel="noopener">Datenschutzerklärung von Kortscore</a>.
+      Abmelden gilt nur für die jeweilige App; das Löschen der Kort-ID gilt für beide.
+    </p>
+    <p>
       <strong>Anmeldung:</strong> Du meldest dich mit einem 6-stelligen Code an, den wir an deine E-Mail-Adresse schicken
       (10 Minuten gültig), oder optional mit Google (Android und iPhone) bzw. Apple (iPhone). Dabei erhalten wir vom jeweiligen
       Anbieter nur die bestätigte E-Mail-Adresse und eine Kennung; Google bzw. Apple erfahren, dass du dich bei Kortform anmeldest.
@@ -1106,7 +1170,8 @@
     <p>
       <strong>Dienstleister:</strong> Anmeldung, Datenbank und Löschfunktion betreibt Supabase (Supabase, Inc.) in der
       Region Frankfurt (EU). Den Code verschickt Resend (Resend, Inc.) über eine EU-Region; dort werden E-Mail-Adresse und Code
-      verarbeitet. Beide handeln als Auftragsverarbeiter nach unseren Weisungen. Die Einladungsseite
+      verarbeitet. Beide handeln als Auftragsverarbeiter nach unseren Weisungen. Für das Lesen von Spielberichten unter Android übergibt die
+      Serverfunktion Foto und Namen an Anthropic (Anthropic, PBC, USA) als Auftragsverarbeiter (siehe „Spielbericht scannen“). Die Einladungsseite
       <code>liga.kortform.at</code> wird wie diese Website über GitHub Pages bereitgestellt (Abschnitt 13), setzt keine Cookies
       und enthält keine Zählskripte; zur Anzeige der Einladung fragt dein Browser den Einladungslink bei Supabase ab.
     </p>
@@ -1120,15 +1185,26 @@
       Spieler*innen enthalten, zusätzlich Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, dir private Notizen zur Vorbereitung deiner Spiele zu
       ermöglichen; die Interessen der Betroffenen wiegen gering, weil die Notizen nur du siehst, nichts weitergegeben wird und der Personenschlüssel (Lizenznummer bzw. ÖTV-Spieler-ID) ohnehin
       beim ÖTV öffentlich ist);
+      für das Scannen von Spielberichten Art. 6 Abs. 1 lit. b DSGVO (die von dir gewünschte Funktion), soweit Foto und Kaderlisten Daten anderer
+      Personen enthalten (Namen der eigenen und der gegnerischen Spieler*innen, gegebenenfalls Unterschriften und Ergebnisse), Art. 6 Abs. 1
+      lit. f DSGVO (berechtigtes Interesse der Mannschaftsführung, die Aufstellung des Gegners am Spieltag schnell und fehlerarm zu erfassen;
+      die Interessen der Betroffenen wiegen gering, weil der Spielbericht den beteiligten Mannschaften ohnehin vorliegt, die Namen beim ÖTV
+      öffentlich sind und Foto und Namen nicht gespeichert werden);
+      für den Saison-Nachweis und die gemeinsame Nutzung der Kort-ID mit Kortscore Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der Funktion, die du mit
+      deiner Kort-ID nutzt);
       für technische Protokolldaten Art. 6 Abs. 1 lit. f DSGVO (Sicherheit und Stabilität des Dienstes).<br>
-      <strong>Speicherdauer:</strong> bis du deine Kort-ID löschst. Eine geteilte Liga wird gelöscht, sobald keine
+      <strong>Speicherdauer:</strong> bis du deine Kort-ID löschst. Foto, Namen und Antwort beim Lesen eines Spielberichts speichern wir nicht;
+      der Zähler enthält nur den Tag des letzten Lesevorgangs und die Anzahl an diesem Tag und wird mit der Kort-ID gelöscht; bei Anthropic gelten
+      dessen Fristen für Daten aus der Schnittstelle. Saison-Nachweise löschen wir mit der Saison oder der Kort-ID. Eine geteilte Liga wird gelöscht, sobald keine
       Mannschaftsführung mehr dabei ist, und mit ihr die Verfügbarkeits-Saison samt Antworten (Abschnitt 20). Notizen bleiben, bis du sie löschst oder deine Kort-ID löschst; Löschvermerke (Personenschlüssel, Datum und Zeitpunkte, ohne Text) bleiben, bis du deine Kort-ID löschst. Codes sind 10 Minuten gültig, Einladungen 7 Tage.
     </p>
     <p>
       <strong>Löschen:</strong> In der App unter Profil → Kort-ID → „Kort-ID löschen“ oder auf
       <a href="/kort-id/loeschen/">kortform.at/kort-id/loeschen/</a> mit E-Mail-Adresse und Code. Dabei werden deine Kort-ID
       mit E-Mail-Adresse, Anmeldedaten und Anzeigename sowie deine Mitgliedschaften auf unserem Server sofort gelöscht, und
-      Ligen ohne weitere Mannschaftsführung werden samt ihrer Verfügbarkeits-Saison und allen Antworten (Abschnitt 20) gelöscht; auch die Push-Registrierungen deiner Kort-ID (Abschnitt 11) und alle deine Notizen zu Spieler*innen werden entfernt. Bei einer Anmeldung mit Apple wird zusätzlich die Apple-Anmeldung
+      Ligen ohne weitere Mannschaftsführung werden samt ihrer Verfügbarkeits-Saison und allen Antworten (Abschnitt 20) gelöscht; auch die Push-Registrierungen deiner Kort-ID (Abschnitt 11) und alle deine Notizen zu Spieler*innen werden entfernt. Ebenso werden deine Saison-Nachweise gelöscht, und laufende
+      Live-Übertragungen aus Kortscore enden; ihre Live-Daten samt Link werden gelöscht, eingetragene Ergebnisse bleiben bei der Saison der Mannschaft (Abschnitt 20).
+      Die Löschung gilt auch für Kortscore. Bei einer Anmeldung mit Apple wird zusätzlich die Apple-Anmeldung
       widerrufen. Technische Protokolle des Dienstleisters (z. B. Zeitpunkt, Ereignis und IP-Adresse von Anmeldungen) und
       Sicherungskopien können nach dessen Vorgaben noch für begrenzte Zeit bestehen. Matches, ITN und dein
       Profil auf deinen Geräten bleiben. Du kannst dich auch nur abmelden, ohne die Kort-ID zu löschen; dabei werden
@@ -1170,6 +1246,9 @@
       <li><strong>Reaktionen am Spieltag</strong> (Einzelheiten unten): je Reaktion Liga,
         Begegnung und Match, Personenschlüssel der reagierenden Person, Emoji, Ausgang (Sieg oder Niederlage), Installations-ID und
         Zeitpunkte sowie Zähler gegen Missbrauch;</li>
+      <li><strong>Live-Ergebnisse aus Kortscore</strong> (Einzelheiten unten): je übertragenem Match der Spielstand, eine zufällige Kennung
+        der Übertragung, die Nutzerkennung der übertragenden Kort-ID, deren Personenschlüssel, der Link zur Live-Seite, eine laufende Nummer,
+        Zeitpunkte (Beginn, letzte Meldung, Ende) und Zähler gegen Missbrauch, dazu je Saison der Nachweis einer Kort-ID (siehe unten);</li>
       <li><strong>Antworten:</strong> je Spieltag und Person Ja, Vielleicht oder Nein, ein optionaler Kommentar (höchstens 60 Zeichen),
         die Quelle der Antwort (App, Webseite oder Mannschaftsführung) und die Zeitpunkte der Antwort und der letzten Bestätigung („Passt noch“);</li>
       <li><strong>Verlauf:</strong> Jede Antwort, jede Bestätigung und jedes Entfernen einer Antwort wird zusätzlich als Ereignis mit
@@ -1229,6 +1308,53 @@
       Spieler*innen des Matches siehe <a href="/datenschutz/#push">Abschnitt 11</a>.
     </p>
     <p>
+      <strong>Live-Ergebnisse aus Kortscore:</strong> Mit unserer Zähl-App Kortscore kannst du dein eigenes Einzel oder Doppel am Spieltag
+      zählen und den Spielstand automatisch an deine Mannschaft melden. Das ist freiwillig und setzt voraus, dass du in Kortscore mit einer
+      Kort-ID angemeldet bist (Abschnitt 19), diese Kort-ID in Kortform mit deinem ÖTV-Profil verknüpft ist und du in der gespeicherten
+      Aufstellung dieses Matches stehst.
+    </p>
+    <ul>
+      <li><strong>Zuordnung und Saison-Nachweis:</strong> Unser Server ordnet deine Kort-ID über den Personenschlüssel deines verknüpften
+        ÖTV-Profils deiner Person in der Mannschaftsliste zu. Weil jede Kort-ID im Profil auch eine fremde Lizenznummer eintragen könnte,
+        reicht das allein nicht: Zusätzlich braucht es einen Nachweis für genau diese Saison, entweder als Mannschaftsführung der Liga oder
+        über den Link der Mannschaft. Dazu sendet Kortform, wenn du mit Kort-ID angemeldet bist und ein ÖTV-Profil verknüpft hast, für jede
+        Saison, die die App über den Link oder die Suche nach deinen Mannschaften kennt, deren öffentliche Kennung mit deiner Anmeldung an
+        unseren Server (nach dem Laden der Saison, nach der Anmeldung, nach einer Änderung der Verknüpfung und regelmäßig erneut, höchstens 60-mal
+        je Stunde). Der Server speichert dann je Saison die Nutzerkennung deiner Kort-ID, den Personenschlüssel der gefundenen Person der
+        Mannschaftsliste, die Kennung des Links und den Zeitpunkt; er antwortet nur mit Ja oder Nein. Ersetzen wir den Link der Mannschaft
+        durch einen neuen (siehe „Wer deine Lizenznummer kennt“), werden alle Nachweise über den alten Link ungültig.</li>
+      <li><strong>Was Kortscore abruft und meldet:</strong> Kortscore fragt unseren Server, welche Matches deiner Kort-ID heute und in den
+        nächsten Tagen anstehen, und erhält je Match Datum und Uhrzeit, Heim oder Auswärts, Mannschaft (bzw. Alias), Gegner, Runde, deinen
+        Namen, den Namen deiner Partner*in im Doppel, Namen und ITN-Werte der Gegner*innen aus der Aufstellung, das bisherige Ergebnis und
+        den Live-Status, nie Personenschlüssel, Lizenznummern oder Nutzerkennungen. Während des Matches meldet Kortscore nach jedem Game
+        den Spielstand (Sätze und Games bzw. das Endergebnis oder einen w.o.-Sieg bzw. eine w.o.-Niederlage), eine zufällige Kennung der
+        Übertragung, eine laufende Nummer und den Link zur Live-Seite des Matches auf <code>share.kortscore.com</code>; beim Abbruch ohne
+        Ergebnis bleibt der zuletzt gemeldete Stand stehen. Gemeldet werden kann nur am Tag der Begegnung und solange der Spieltag nicht
+        abgeschlossen ist.</li>
+      <li><strong>Speicherung:</strong> Der Spielstand wird wie ein Ergebnis gespeichert, das du selbst einträgst (siehe „Ergebnisse am
+        Spieltag“), mit deinem Personenschlüssel als Urheber*in, der für andere nicht sichtbar ist, und im Protokoll der Eintragungen
+        (30 Tage). Dazu speichern wir die Live-Daten der Übertragung: zufällige Kennung, Nutzerkennung deiner Kort-ID, Personenschlüssel,
+        Link zur Live-Seite, laufende Nummer und Zeitpunkte, außerdem Zähler je Match und Tag (höchstens 200 Meldungen) und je Kort-ID und
+        Stunde gegen Missbrauch.</li>
+      <li><strong>Wer sieht was:</strong> Alle mit dem Link der Mannschaft, die Apps der Spieler*innen und die Mannschaftsführung sehen am
+        Spieltag den aktuellen Spielstand mit dem Hinweis „live aus Kortscore“, wann er zuletzt gemeldet wurde, und einen Link zur Live-Seite;
+        nach dem Ende der Übertragung bleibt der Link sichtbar, solange das gespeicherte Ergebnis noch das zuletzt übertragene ist. Welche
+        Kort-ID überträgt, sieht niemand; erkennbar ist nur, dass das Match mit Kortscore gezählt wird. Trägt die Mannschaftsführung oder eine Spieler*in danach selbst ein Ergebnis ein, gilt die neueste
+        Eintragung, und die Live-Anzeige endet. Die Spieler*innen der Mannschaft bekommen dazu die Ergebnis-Meldung (Abschnitt 11). Die
+        Live-Seite gehört zu Kortscore: Sie zeigt den Spielverlauf und die Namen aus dem Match (dein Name, Partner*in, Gegner*innen) und ist für
+        jede Person mit dem Link abrufbar; tippst du in Kortform auf „Live ansehen“ oder „Match ansehen“, öffnet sich die Seite in deinem
+        Browser. Dafür gilt die <a href="https://kortscore.com/legal/privacy.html" target="_blank" rel="noopener">Datenschutzerklärung von Kortscore</a>.</li>
+      <li><strong>Speicherdauer:</strong> Die Live-Daten einer Übertragung löschen wir 30 Tage nach der letzten Meldung, früher, wenn das
+        Ergebnis gelöscht wird, wenn die übertragende Person ihre Kort-ID löscht (das Ergebnis bleibt dann stehen) oder mit der Saison; die
+        Zähler nach wenigen Tagen. Saison-Nachweise löschen wir mit der Saison oder der Kort-ID. Das Ergebnis selbst bleibt wie alle
+        Ergebnisse, solange die Liga auf dem Server gespeichert ist.</li>
+      <li><strong>Rechtsgrundlage:</strong> Für die übertragende Person Art. 6 Abs. 1 lit. b DSGVO (die Funktion, die sie mit ihrer Kort-ID
+        in Kortform und Kortscore nutzt); für die Anzeige gegenüber der Mannschaft und für die Namen von Partner*innen und Gegner*innen
+        Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse der Mannschaft an aktuellen Spielständen am Spieltag; angezeigt wird nur, was die
+        Mannschaft über ihren Link ohnehin sieht, die Angaben zu den Gegner*innen sind beim ÖTV öffentlich); für die Zähler und Protokolle
+        Art. 6 Abs. 1 lit. f DSGVO (Abwehr von Missbrauch). Du kannst widersprechen (Kontakt in Abschnitt 22).</li>
+    </ul>
+    <p>
       <strong>Wer sieht was:</strong>
     </p>
     <ul>
@@ -1236,8 +1362,8 @@
         Saison und Gruppe, die Spieltage mit Gegner und Adresse, die Namen der Mannschaftsliste und die Antworten aller (Ja, Vielleicht, Nein;
         technisch samt Zeitpunkt und Quelle). Ist eine Aufstellung gespeichert, sehen sie außerdem die Aufstellung samt ITN-Werten der
         eigenen Spieler*innen sowie Namen, Lizenznummern bzw. ÖTV-Spieler-IDs und ITN-Werten der Gegner*innen (in der App etwa im
-        Spieltag-Detail und in der Live-Ansicht), am Spieltag die Ergebnisse und, wer mit welchem Emoji auf ein Match reagiert hat (Vor- und
-        Nachname). Gib den Link deshalb nur an deine Mannschaft weiter.</li>
+        Spieltag-Detail und in der Live-Ansicht), am Spieltag die Ergebnisse, Live-Spielstände aus Kortscore mit dem Link zur Live-Seite und,
+        wer mit welchem Emoji auf ein Match reagiert hat (Vor- und Nachname). Gib den Link deshalb nur an deine Mannschaft weiter.</li>
       <li><strong>Kommentare</strong> sieht nur die Mannschaftsführung, dazu jede Person ihren eigenen. Fremde Kommentare gibt unser Server
         über den Link und die Suche gar nicht heraus. Deinen eigenen Verlauf sehen du und die Mannschaftsführung. Beachte: Weil die Auswahl
         „Wer bist du?“ nicht geprüft wird, kann jemand mit dem Link, der dich in der Liste auswählt, auch deinen Kommentar und deinen
@@ -1290,7 +1416,7 @@
     <p>
       <strong>Rechtsgrundlage:</strong> Für die Mannschaftsführung mit Kort-ID Art. 6 Abs. 1 lit. b DSGVO
       (Bereitstellung der Funktion). Für die Mannschaftsliste, die Antworten samt Verlauf, die Aufstellung, die Ergebnisse und Reaktionen
-      am Spieltag und die Suche nach deinen Mannschaften Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse der Mannschaft an einer
+      am Spieltag (zu den Live-Ergebnissen aus Kortscore siehe dort) und die Suche nach deinen Mannschaften Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse der Mannschaft an einer
       einfachen Abstimmung der Spieltage, an der Aufstellung und an aktuellen Ergebnissen am Spieltag und daran, dass Spieler*innen ihre
       Mannschaft in der App ohne Link finden; Antwort, Kommentar und Reaktion sind freiwillig; die Angaben zu den Gegner*innen sind beim ÖTV
       öffentlich); für technische Protokolldaten
@@ -1299,7 +1425,7 @@
       <strong>Speicherdauer:</strong> Eine Saison läuft 30 Tage nach ihrem letzten Spieltag ab. Ab dann nimmt sie keine Antworten mehr an und
       ist über den Link nicht mehr abrufbar; ein täglicher Löschlauf entfernt sie samt Spielplan, Mannschaftsliste, Antworten, Verlauf und
       Aufstellungen vom Server. Reaktionen löschen wir spätestens 30 Tage nach ihrer Abgabe, die Einträge für deren Benachrichtigung nach
-      3 Tagen. Sofort gelöscht wird sie, wenn die Liga auf dem Server gelöscht wird: wenn die letzte Mannschaftsführung die Liga entfernt, sich
+      3 Tagen, die Live-Daten von Übertragungen aus Kortscore spätestens 30 Tage nach der letzten Meldung. Sofort gelöscht wird sie, wenn die Liga auf dem Server gelöscht wird: wenn die letzte Mannschaftsführung die Liga entfernt, sich
       abmeldet oder ihre Kort-ID löscht (Abschnitt 19). Verlässt nur eine von mehreren Mannschaftsführenden die Liga, läuft die Saison für
       die anderen weiter. Die Zähler der Suche werden nach wenigen Tagen gelöscht. Auf deinem Gerät entfernst du die gespeicherten Saisons mit
       „Alle Daten löschen“ oder der Deinstallation der App, im Browser, indem du die Website-Daten löschst; die Antworten auf dem Server
