@@ -37,7 +37,7 @@
 
   <main class="wrap legal">
     <h1>Datenschutzerklärung</h1>
-    <p class="updated">Stand: 10. Dezember 2026</p>
+    <p class="updated">Stand: 14. Dezember 2026</p>
 
     <details class="toc">
       <summary>Inhalt</summary>
@@ -1089,7 +1089,8 @@
       die Kader der anderen Mannschaften der Liga (die lädt jedes Gerät selbst) und nie deine ÖTV-Zugangsdaten. Vom Spielplan und
       vom Kader deiner eigenen Mannschaft liegt nur das auf dem Server, was die Verfügbarkeit und der Spieltag brauchen (Abschnitt 20:
       Spieltage, Namen und Personenschlüssel ohne ITN; für die gespeicherte Aufstellung einer Begegnung zusätzlich die ITN-Werte der
-      aufgestellten eigenen Spieler*innen sowie Namen, Lizenznummern bzw. ÖTV-Spieler-IDs und ITN-Werte der Gegner*innen).
+      aufgestellten eigenen Spieler*innen sowie Namen, Lizenznummern bzw. ÖTV-Spieler-IDs und ITN-Werte der Gegner*innen, dazu die genauen
+      ITN-Werte aller aufgestellten Personen und die Altersgruppe je Einzel-Position, siehe Abschnitt 20).
     </p>
     <p>
       <strong>Wer sieht was:</strong> Die anderen Mannschaftsführenden einer geteilten Liga sehen deinen Anzeigenamen (bei Anmeldung mit Google
@@ -1242,7 +1243,19 @@
         verschickt): je Einzel und Doppel die Position, der Personenschlüssel der eigenen Spieler*in (im Doppel auch der Partner*in) mit
         deren ITN-Wert sowie je Gegner*in Vor- und Nachname, Lizenznummer bzw. ÖTV-Spieler-ID und ITN-Wert; dazu, wann und von welcher
         Kort-ID sie zuletzt geändert wurde und ob die Aufstellungs-Meldung zugestellt wurde (Abschnitt 11). Die Angaben zu den Gegner*innen
-        und die ITN-Werte stammen aus den öffentlichen Ligadaten des ÖTV, die auf dem Gerät der Mannschaftsführung liegen;</li>
+        und die ITN-Werte stammen aus den öffentlichen Ligadaten des ÖTV, die auf dem Gerät der Mannschaftsführung liegen.
+        Nach dem Speichern oder Verschicken ermittelt die App der Mannschaftsführung (oder Co-Mannschaftsführung) einmalig die genaue
+        aktuelle ITN (drei Nachkommastellen, z. B. 7,903) aller aufgestellten Personen, eigene Spieler*innen und Gegner*innen, in Einzel und Doppel,
+        sowie je Einzel-Position eine Altersgruppe (<code>Jugend</code>, <code>Erwachsen</code> oder <code>Sonstige</code>, aus dem Geburtsjahr am
+        Spieltag abgeleitet; das Geburtsjahr selbst wird weder gespeichert noch gesendet). Die Werte stammen aus Daten, die schon auf dem Gerät
+        liegen (eigenes Profil, gefolgte Spieler*innen), oder aus der öffentlichen ÖTV-Spielersuche über die Lizenznummer. Die App lädt sie
+        zu unserem Server hoch, wo sie bei der Position gespeichert werden (genaue ITN der eigenen Spieler*in, der Partner*in, der Gegner*in
+        und der zweiten Gegner*in; Altersgruppe der eigenen Spieler*in und der Gegner*in im Einzel). Sie werden nur einmal befüllt, bleiben, solange
+        dieselbe Person auf der Position steht, und werden entfernt, wenn sich die Person ändert. Jedes Mitglied der Liga kann fehlende Werte
+        ergänzen, nur bis einschließlich zum Spieltag. Damit sehen alle, die den Spieltag in der App ansehen, sobald ein Ergebnis vorliegt, die
+        erwartete ITN-Änderung je Match (z. B. „+0,013“); die App rechnet sie auf dem Gerät aus den gespeicherten Werten, auf den Geräten
+        wird dafür nichts zusätzlich gespeichert. Die genauen Werte und die Altersgruppe sind für dieselben Personen sichtbar wie die übrige
+        Aufstellung (siehe „Wer sieht was“), und sie werden mit ihr gelöscht (siehe Speicherdauer);</li>
       <li><strong>Reaktionen am Spieltag</strong> (Einzelheiten unten): je Reaktion Liga,
         Begegnung und Match, Personenschlüssel der reagierenden Person, Emoji, Ausgang (Sieg oder Niederlage), Installations-ID und
         Zeitpunkte sowie Zähler gegen Missbrauch;</li>
