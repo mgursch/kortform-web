@@ -14,6 +14,7 @@ site/                     wird 1:1 veröffentlicht
   support/index.html      /support/ (Hilfe, FAQ, Kontakt)
   app/index.html          /app (Installationsseite: Store-Weiterleitung nach User-Agent, mit app/redirect.js und app/app.css; siehe Hinweise)
   nutzungsbedingungen.html  /nutzungsbedingungen.html (flache Datei, URL so vom Betreiber vorgegeben; vom Plus-Sheet der App verlinkt)
+  nutzungsbedingungen-2026-11-16.html  frühere Fassung der Nutzungsbedingungen (noindex, verlinkt in Abschnitt 9; bei jeder neuen Fassung die alte so ablegen)
   styles.css              gemeinsames Stylesheet (hell + dunkel)
   fonts/                  Barlow Condensed, IBM Plex Sans/Mono (WOFF, aus dem App-Repo, SIL OFL)
   favicon.svg (App-Icon, Header-Logo), favicon-small.svg (vereinfacht, fett, Tab-Icon), favicon.ico (16/32/48 aus favicon-small.svg), apple-touch-icon.png, og-image.png

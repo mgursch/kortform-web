@@ -37,7 +37,7 @@
 
   <main class="wrap legal">
     <h1>Datenschutzerklärung</h1>
-    <p class="updated">Stand: 14. Dezember 2026</p>
+    <p class="updated">Stand: 15. Dezember 2026</p>
 
     <details class="toc">
       <summary>Inhalt</summary>
@@ -51,7 +51,7 @@
         <li><a href="#firebase-crashlytics-absturzberichte">7. Firebase Crashlytics (Absturzberichte)</a></li>
         <li><a href="#firebase-analytics-nutzungsstatistiken-einwilligung">8. Firebase Analytics (Nutzungsstatistiken, nur mit Einwilligung)</a></li>
         <li><a href="#firebase-remote-config-konfiguration">9. Firebase Remote Config (Konfiguration)</a></li>
-        <li><a href="#kortform-pro-team-google">10. Kortform Pro und Team (Google Play / App Store, RevenueCat)</a></li>
+        <li><a href="#kortform-pro-team-google">10. Kortform Pro, Team und Team Plus (Google Play / App Store, RevenueCat)</a></li>
         <li><a href="#push">11. Benachrichtigungen und Push-Registrierung</a></li>
         <li><a href="#geraete-backups">12. Geräte-Backups</a></li>
         <li><a href="#diese-website-kortform-at">13. Diese Website (kortform.at)</a></li>
@@ -93,8 +93,8 @@
       Mannschaftsführer*in eine Liga in Kortform zu führen (allein oder mit weiteren Mannschaftsführenden) oder private Notizen zu Spieler*innen
       zu speichern oder um deine Ligamatches mit unserer Zähl-App Kortscore live an deine Mannschaft zu übertragen, speichern wir dafür Daten
       auf einem Server (Abschnitte 19 und 20). Ohne Kort-ID
-      landen nur diese Daten aus der App auf einem Server von uns: die Push-Registrierung jeder Installation (Abschnitt 11) und,
-      wenn deine Mannschaft die Verfügbarkeit über Kortform abstimmt, die Suche nach deinen Mannschaften, deine Antworten sowie
+      landen nur diese Daten aus der App auf einem Server von uns: die Push-Registrierung jeder Installation und, wenn du Pro über deine
+      Mannschaft bekommst, deren Verknüpfung mit deinem Eintrag im Kader (Abschnitt 11) sowie, wenn deine Mannschaft die Verfügbarkeit über Kortform abstimmt, die Suche nach deinen Mannschaften, deine Antworten sowie
       am Spieltag deine Ergebnisse und Reaktionen (Abschnitt 20). Öffnest du einen Einladungslink auf <code>liga.kortform.at</code>,
       wird der Einladungscode im Link zusammen mit deiner IP-Adresse an Supabase übermittelt, um die Einladung anzuzeigen
       (Abschnitt 19).
@@ -103,14 +103,17 @@
     <ul>
       <li>Abfragen beim ÖTV: Profilsuche, tägliche Aktualisierung deines Werts und der Werte von Spieler*innen, denen du folgst,
         Import und Aktualisierung von Ligen, optionaler ÖTV-Login, auch im täglichen Hintergrundlauf (Abschnitte 4 und 5)</li>
-      <li>Werbung über Google AdMob, solange weder Kortform Pro noch Kortform Team aktiv ist (Abschnitt 6)</li>
+      <li>Werbung über Google AdMob, solange weder Kortform Pro (gekauft oder über deine Mannschaft) noch Kortform Team oder Team Plus aktiv ist (Abschnitt 6)</li>
       <li>Absturzberichte über Firebase Crashlytics, in der veröffentlichten App immer aktiv (Abschnitt 7)</li>
       <li>Nutzungsstatistiken über Firebase Analytics, nur mit deiner Einwilligung (Abschnitt 8)</li>
       <li>Konfiguration über Firebase Remote Config (Abschnitt 9)</li>
-      <li>Abwicklung des Kaufs von Kortform Pro und Kortform Team über Google Play bzw. den App Store und RevenueCat (Abschnitt 10)</li>
+      <li>Abwicklung des Kaufs von Kortform Pro, Kortform Team und Kortform Team Plus über Google Play bzw. den App Store und RevenueCat; bei
+        Team Plus gleicht unser Server den Status des Abos mit RevenueCat ab (Abschnitt 10)</li>
       <li>Push-Registrierung jeder Installation, auch ohne Kort-ID: Token für Push-Nachrichten, zufällige Installations-ID und weitere Angaben über Supabase und Firebase Cloud Messaging;
         darüber kommen die Erinnerung der Mannschaftsführung an offene Verfügbarkeiten, an Mannschaftsführende mit Kort-ID die Meldung
-        geänderter Verfügbarkeiten, an die Spieler*innen die Aufstellung, die Ergebnisse am Spieltag und Reaktionen auf ihr Ergebnis (Abschnitt 11)</li>
+        geänderter Verfügbarkeiten, an die Spieler*innen die Aufstellung, die Ergebnisse am Spieltag, Reaktionen auf ihr Ergebnis und Hinweise zu Pro über die Mannschaft (Abschnitt 11)</li>
+      <li>Pro über die Mannschaft (Team Plus der Mannschaftsführung, ab Version 1.11.0): Die App verknüpft die Push-Registrierung deines Geräts
+        auf unserem Server mit deinem Eintrag im Kader, auch ohne Kort-ID (Abschnitt 11)</li>
       <li>nur mit Kort-ID: Anmeldung und geteilte Ligen über Supabase, Versand des Anmelde-Codes über Resend, optional Anmeldung über Google oder Apple (Abschnitt 19);
         beim Scannen eines Spielberichts unter Android das Foto und die Namen beider Kader über unseren Server an das KI-Modell Claude von Anthropic (Abschnitt 19)</li>
       <li>Verfügbarkeit je Saison: Die Mannschaftsführung (mit Kort-ID) legt Spielplan und Mannschaftsliste über Supabase ab; Spieler*innen antworten
@@ -124,7 +127,7 @@
       Google AdMob (Abschnitt 6) und Firebase Analytics (Abschnitt 8, nur mit deiner Einwilligung) leiten aus der IP-Adresse
       jedoch einen ungefähren Standort (Land bzw. Region) ab. Von unserem Server verschickt Kortform Push-Benachrichtigungen rund um
       deine Mannschaft: die Erinnerung an offene Verfügbarkeiten, die Meldung geänderter Verfügbarkeiten an die Mannschaftsführung, die
-      Aufstellung, die Ergebnisse am Spieltag und Reaktionen auf dein Ergebnis, dazu eine unsichtbare Nachricht, die eine geöffnete
+      Aufstellung, die Ergebnisse am Spieltag, Reaktionen auf dein Ergebnis und Hinweise zu Pro über deine Mannschaft, dazu eine unsichtbare Nachricht, die eine geöffnete
       Spieltag-Ansicht aktualisiert (siehe Abschnitt 11). Zu Werbung, die auch Daten über App-Grenzen hinweg verarbeiten kann, siehe Abschnitt 6.
     </p>
     <div class="notice">
@@ -160,11 +163,15 @@
         des Werts, Namen, Werte, Lizenznummern und ÖTV-Spieler-IDs der Gegner*innen und Partner*innen), sowie das Geschlecht laut
         ÖTV von Spieler*innen, denen du folgst, und von Personen deiner Ligen;</li>
       <li>deine Einstellungen (z. B. Benachrichtigungen, Einwilligung zu Nutzungsstatistiken, bei einem Profil ohne ÖTV-Verknüpfung die
-        Angabe „Ich bin 11 bis 16 Jahre alt“) und der Kaufstatus von Kortform Pro und Kortform Team;</li>
+        Angabe „Ich bin 11 bis 16 Jahre alt“) und der Kaufstatus von Kortform Pro, Kortform Team und Kortform Team Plus;</li>
+      <li>bei Pro über die Mannschaft (Abschnitt 11) dessen Stand: ob es aktiv ist, der Name der Mannschaft, der erste Teil des Anzeigenamens
+        der Mannschaftsführung mit Team Plus, bis wann es gilt und ob es sich verlängert, außerdem noch nicht gezeigte Hinweise dazu und
+        Vermerke, für welche Saison die App zuletzt erfolglos angefragt hat und welche Hinweise du schon gesehen hast (nur als Prüfwerte);</li>
       <li>die Verfügbarkeits-Saisons deiner Mannschaften (Abschnitt 20) als Kopie zum Lesen ohne Verbindung: Mannschaft, Spieltage mit Adressen,
         Namen der Mannschaftsliste, die Antworten der Mannschaft, deine eigenen Antworten mit Kommentar und Verlauf, die Person, die du
         bei „Wer bist du?“ gewählt hast, sowie ein Vermerk, welche Spieltage du an deinen Kalender übergeben hast (diese Daten liegen, bis
-        auf die gewählte Person und den Kalender-Vermerk, zugleich auf unserem Server, siehe Abschnitt 20). Ergebnisse, Reaktionen und
+        auf die gewählte Person und den Kalender-Vermerk, zugleich auf unserem Server, siehe Abschnitt 20), bei Mannschaftsführenden außerdem,
+        ob Team Plus die Mannschaft abdeckt und wer im Kader Pro darüber hat (Abschnitt 11). Ergebnisse, Reaktionen und
         Live-Spielstände aus Kortscore am Spieltag hält die App nur im Arbeitsspeicher;</li>
       <li>mit angemeldeter Kort-ID ein Vermerk, für welche Saisons die App deine Kort-ID schon mit deiner Person in der Mannschaftsliste
         verknüpft hat (nur als Prüfwert mit Zeitpunkt, Abschnitt 20); er wird beim Abmelden gelöscht;</li>
@@ -188,7 +195,7 @@
       Namen und weitere Angaben zu Spieler*innen stammen aus der öffentlichen ÖTV-Liste, den ÖTV-Spieldaten bzw. den
       Ligadaten des ÖTV und der Landesverbände. Diese Daten gehen nicht an uns; ohne Kort-ID gibt es keinen Kortform-Server, an den
       sie übertragen würden. Ausnahmen: dein eigener Personenschlüssel (deine Lizenznummer bzw. ÖTV-Spieler-ID) für die Push-Registrierung
-      (Abschnitt 11) und für die Suche nach deinen Mannschaften (Abschnitt 20) sowie, bei Mannschaftsführenden mit Kort-ID, die Namen
+      und Pro über die Mannschaft (Abschnitt 11) und für die Suche nach deinen Mannschaften (Abschnitt 20) sowie, bei Mannschaftsführenden mit Kort-ID, die Namen
       und Personenschlüssel der eigenen Mannschaftsliste für die Verfügbarkeit (Abschnitt 20) und, mit Kort-ID, die Personenschlüssel der Spieler*innen,
       zu denen du Notizen schreibst (Abschnitt 19), und beim Scannen eines Spielberichts unter Android mit Kort-ID das Foto sowie die Namen
       des gegnerischen und des eigenen Kaders (Abschnitt 19). Wenn du deinen Verlauf als CSV-Datei exportierst, übergibt die App die Datei an das
@@ -353,8 +360,9 @@
     <h2 id="werbung-google-admob-einwilligung">6. Werbung (Google AdMob) und Einwilligung</h2>
     <p>
       Kortform zeigt Werbung über Google AdMob (Google Ireland Limited bzw. Google LLC), solange
-      weder Kortform Pro noch Kortform Team aktiv ist. Anzeigen sind mit „Anzeige“ gekennzeichnet. Mit Kortform Pro oder Kortform Team
-      (Abschnitt 10) werden keine Anzeigen mehr angefragt.
+      weder Kortform Pro noch Kortform Team oder Kortform Team Plus aktiv ist. Anzeigen sind mit „Anzeige“ gekennzeichnet. Mit Kortform Pro,
+      Kortform Team oder Kortform Team Plus (Abschnitt 10) werden keine Anzeigen mehr angefragt. Das gilt auch, solange du Pro über deine
+      Mannschaft hast (Abschnitt 11); endet es, zeigt die App wieder Werbung.
     </p>
     <ul>
       <li><strong>Einwilligung:</strong> Wo das gesetzlich vorgeschrieben ist (EWR, Vereinigtes Königreich), fragt die App beim
@@ -439,7 +447,8 @@
     <p>
       Die eigenen Ereignisse und Nutzereigenschaften enthalten nur Codes und Zahlen, nie Namen, Lizenznummern, Spieler-IDs,
       Personenschlüssel, Mannschafts- oder Liganamen, Kennungen von Ligen oder Begegnungen, ITN-Werte, Suchtexte, Kommentare, E-Mail-Adressen,
-      Links oder Zugangsdaten. Die meisten Ereignisse tragen zusätzlich die gerade aktive Stufe (Gratis, Pro, Team oder Team-Testphase):
+      Links oder Zugangsdaten. Die meisten Ereignisse tragen zusätzlich die gerade aktive Stufe (Gratis, Pro, Pro über die
+      Mannschaft, Team, Team Plus oder deren Testphase):
     </p>
     <ul>
       <li><strong>Bildschirmaufrufe:</strong> der feste Name des aufgerufenen Bildschirms (z. B. Verlauf, Liga-Übersicht,
@@ -458,9 +467,13 @@
         Mixed-Liga), in welchem Bereich der App sie stattfand und wie lange sie dauerte. Nie E-Mail-Adresse, Passwort, Cookies oder Namen.</li>
       <li><strong>Benachrichtigungen:</strong> ob du die Abfrage des Systems nach der Erlaubnis für Benachrichtigungen erlaubt oder
         abgelehnt hast und wo in der App sie gestellt wurde.</li>
-      <li><strong>Paywall:</strong> wenn dir eine Paywall für Pro oder Team gezeigt wird, welche es war und was sie ausgelöst hat
+      <li><strong>Paywall:</strong> wenn dir eine Paywall für Pro, Team oder Team Plus gezeigt wird, welche es war und was sie ausgelöst hat
         (z. B. das Limit beim Folgen oder eine Funktion der Liga), sowie das Ergebnis eines Kaufversuchs oder einer Wiederherstellung (Erfolg, abgebrochen,
         fehlgeschlagen, nichts gefunden). Nie Preise, Kaufbelege oder Store-Texte.</li>
+      <li><strong>Pro über die Mannschaft:</strong> das Ergebnis einer Anfrage, ob dein Gerät Pro über deine Mannschaft bekommt (aktiv, nicht aktiv
+        oder der Grund der Ablehnung als Code), und ihr Auslöser (eigene Antwort, Link der Mannschaft oder regelmäßige Prüfung), außerdem,
+        ob du die Empfehlung von Team Plus an deine Mannschaftsführung geteilt oder geschlossen hast und wo. Nie Text, Mannschaft, Person, Saison
+        oder Installation.</li>
       <li><strong>Liga:</strong> Import einer Liga (Landesverband als Code, Format, Zahl der Mannschaften und der gespielten Runden,
         woher das Format stammt, Weg über Liste oder Link) oder dessen Fehlschlag (Grund), Speichern und Teilen einer Aufstellung (Runde, Zahl der Plätze,
         gewählte Schalter), Öffnen des Saison-Forecasts oder einer Gegner*innen-Mannschaft, eine selbst ausgelöste Aktualisierung
@@ -528,12 +541,14 @@
       <strong>Empfänger:</strong> Google LLC / Google Ireland Limited als Auftragsverarbeiter.
     </p>
 
-    <h2 id="kortform-pro-team-google">10. Kortform Pro und Team (Google Play / App Store, RevenueCat)</h2>
+    <h2 id="kortform-pro-team-google">10. Kortform Pro, Team und Team Plus (Google Play / App Store, RevenueCat)</h2>
     <p>
       Kortform ist gratis nutzbar, mit Werbung und Grenzen beim Folgen und bei Ligen. <strong>Kortform Pro</strong> ist ein einmaliger Kauf; er entfernt die Werbung
       und erweitert die Grenze beim Folgen. <strong>Kortform Team</strong> ist ein Jahresabo
       (mit einer Testphase von 14 Tagen für berechtigte Konten); es enthält Pro und schaltet zusätzlich Funktionen für die Liga frei
-      und braucht eine Kort-ID (Abschnitt 19). Der Kauf wird auf Android vollständig über Google Play und auf
+      und braucht eine Kort-ID (Abschnitt 19). <strong>Kortform Team Plus</strong> (ab Version 1.11.0) ist ein Jahresabo eine Stufe über Team, ebenfalls
+      mit Testphase und Kort-ID; es enthält Team und gibt zusätzlich den Spieler*innen aus dem Kader von höchstens zwei Mannschaften der Mannschaftsführung
+      Pro, solange das Abo läuft (was dabei bei den Spieler*innen verarbeitet wird, steht in Abschnitt 11). Der Kauf wird auf Android vollständig über Google Play und auf
       dem iPhone vollständig über den App Store von Apple abgewickelt. Zahlungsdaten (Kreditkarte etc.) verarbeiten
       ausschließlich Google bzw. Apple im Rahmen deines Kontos; wir erhalten und speichern <strong>keine Zahlungsdaten</strong>.
     </p>
@@ -544,21 +559,55 @@
       (Produkte und Preise) ab. RevenueCat verarbeitet dabei eine Nutzer-Kennung, bei einem
       Kauf oder einer Wiederherstellung zusätzlich den Kaufbeleg des Stores, bei einem Abo auch dessen Status (Verlängerungs- bzw. Ablaufdatum, Kündigung, Zahlungsprobleme, Testphase), außerdem Angaben zu Gerät, App-Version und
       Betriebssystem sowie die IP-Adresse. Ohne Kort-ID ist die Kennung eine von RevenueCat vergebene pseudonyme Kennung. Meldest du dich mit
-      einer Kort-ID an, verwendet die App stattdessen die Nutzerkennung deiner Kort-ID (eine zufällige Kennung, ohne E-Mail-Adresse), damit Pro und Team auf allen Geräten
-      gelten, auf denen du angemeldet bist; nach dem Abmelden gilt wieder eine anonyme Kennung. Wir verknüpfen die Kennung nicht mit deinem Namen, deinem Profil oder deinen ÖTV-Daten.
-      Lokal speichert die App nur, ob Pro bzw. Team freigeschaltet ist.
+      einer Kort-ID an, verwendet die App stattdessen die Nutzerkennung deiner Kort-ID (eine zufällige Kennung, ohne E-Mail-Adresse), damit Pro, Team und Team Plus auf allen Geräten
+      gelten, auf denen du angemeldet bist; nach dem Abmelden gilt wieder eine anonyme Kennung. Deinen Namen, dein Profil und deine ÖTV-Daten übermitteln wir nicht an RevenueCat.
+      Auf dem Gerät speichert die App, ob Pro, Team bzw. Team Plus freigeschaltet ist, und gegebenenfalls den Stand von Pro über die Mannschaft
+      (Abschnitt 3). Auf unserem Server speichern wir zu Käufen nur den Status von Team Plus, wie im Folgenden beschrieben.
     </p>
     <p>
-      <strong>Team-Abo und Kort-ID löschen:</strong> Das Abo gehört zu deinem Store-Konto. Das Löschen der Kort-ID (Abschnitt 19) beendet oder erstattet es nicht,
+      <strong>Status von Team Plus auf unserem Server (nur mit Kort-ID):</strong> Das Pro für den Kader schaltet nicht der Store frei, sondern unser
+      Server. Dafür muss er wissen, ob das Team-Plus-Abo einer Kort-ID läuft. Deshalb benachrichtigt RevenueCat unseren Server über Ereignisse zu
+      Käufen und Abos (etwa Kauf, Verlängerung, Kündigung, Zahlungsproblem oder Ablauf). Solche Nachrichten kommen zu allen Käufen in Kortform
+      und können Angaben zum Kauf enthalten (z. B. Produkt, Preis und Transaktionskennung); unser Server liest daraus nur die Art des Ereignisses und die
+      Nutzer-Kennungen und speichert die Nachricht nicht. Enthält sie keine Nutzerkennung einer Kort-ID, verwirft er sie. Sonst fragt er mit der
+      Nutzerkennung der Kort-ID den aktuellen Kundenstatus bei RevenueCat ab und übernimmt daraus nur den Stand eines Team-Plus-Abos. Dieselbe Abfrage
+      macht er, wenn die App sie nach einem Kauf oder einer Wiederherstellung von Team Plus anstößt oder Team Plus am Gerät aktiv ist, am Server
+      aber noch nicht (höchstens 10-mal je Stunde), und einmal täglich für Abos, die bald ablaufen, gerade abgelaufen sind oder deren Stand älter als 30 Tage ist.
+    </p>
+    <p>Wir speichern dazu je Kort-ID:</p>
+    <ul>
+      <li>die Nutzerkennung der Kort-ID;</li>
+      <li>bis wann das Abo läuft (samt einer Kulanzfrist des Stores bei Zahlungsproblemen), ob es sich verlängert, ob es ein Zahlungsproblem gibt,
+        die Art des Zeitraums (z. B. Testphase oder bezahltes Jahr) und den Store;</li>
+      <li>den Zeitpunkt der letzten Aktualisierung und der letzten Abfrage bei RevenueCat sowie einen Zähler der von der App angestoßenen Abfragen
+        gegen Missbrauch.</li>
+    </ul>
+    <p>
+      Nicht gespeichert werden Kaufbelege, Transaktionskennungen, Preise, Zahlungsdaten oder weitere Kennungen von RevenueCat. Aus dem Status und
+      deinen Ligen ermittelt der Server, welche Mannschaften dein Abo abdeckt (die zwei, bei denen du am längsten in der Mannschaftsführung
+      bist). <strong>Wer sieht das:</strong> Du siehst in der App die abgedeckten Mannschaften und je Mannschaft die Zahl der Spieler*innen mit Pro. Die anderen
+      Mannschaftsführenden einer abgedeckten Mannschaft erfahren über die App, dass Team Plus sie abdeckt, technisch auch, bis wann und ob es sich
+      verlängert und dass das Abo nicht ihr eigenes ist; wer es abgeschlossen hat, steht dort nicht. Spieler*innen, die dadurch Pro haben (auch Mannschaftsführende
+      aus dem Kader), sehen den ersten Teil deines Anzeigenamens (Abschnitt 11).
+    </p>
+    <p>
+      <strong>Team- bzw. Team-Plus-Abo und Kort-ID löschen:</strong> Das Abo gehört zu deinem Store-Konto. Das Löschen der Kort-ID (Abschnitt 19) beendet oder erstattet es nicht,
       und wir können es nicht kündigen; kündige es vorher im Store. Die App weist beim Löschen darauf hin.
+      Den Status von Team Plus auf unserem Server löschen wir mit der Kort-ID; dein Kader verliert damit das Pro über die Mannschaft. Der
+      Datensatz bei RevenueCat bleibt davon unberührt (Löschung siehe Abschnitt 18).
     </p>
     <p>
       <strong>Rechtsgrundlage:</strong> Für den Kauf und die Wiederherstellung Art. 6 Abs. 1 lit. b DSGVO (Erfüllung des
       Kaufvertrags über die Zusatzfunktionen). Für die Abfrage bei jedem App-Start, auch ohne Kauf, Art. 6 Abs. 1 lit. f DSGVO
       (berechtigtes Interesse, den Kaufstatus zu prüfen, das Angebot mit aktuellem Preis anzuzeigen und gekaufte Funktionen
-      zuverlässig freizuschalten).<br>
+      zuverlässig freizuschalten). Für den Status von Team Plus auf unserem Server Art. 6 Abs. 1 lit. b DSGVO (Erfüllung des Vertrags über
+      Team Plus, zu dem das Pro für den Kader gehört); für die Nachrichten von RevenueCat zu anderen Käufen, die unser Server verwirft, Art. 6
+      Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer zuverlässigen Freischaltung).<br>
+      <strong>Speicherdauer:</strong> Den Status von Team Plus speichern wir, bis du deine Kort-ID löschst, auch nach dem Ende des Abos (dann mit dem
+      Ablaufdatum). Meldet RevenueCat zu deiner Kort-ID kein Team-Plus-Abo mehr, löschen wir den Status früher; es bleiben nur der Zeitpunkt der letzten Abfrage
+      und der Zähler, bis du deine Kort-ID löschst.<br>
       <strong>Empfänger:</strong> Google Ireland Limited / Google LLC bzw. Apple Distribution International Ltd. / Apple Inc. als
-      Zahlungsabwickler; RevenueCat, Inc. als Auftragsverarbeiter.
+      Zahlungsabwickler; RevenueCat, Inc. und, für den Status von Team Plus, Supabase, Inc. (Region Frankfurt, EU) als Auftragsverarbeiter.
     </p>
 
     <h2 id="push">11. Benachrichtigungen und Push-Registrierung</h2>
@@ -579,16 +628,16 @@
     <p>
       <strong>Push-Registrierung (jede Installation, auch ohne Kort-ID):</strong> Damit wir dir Push-Nachrichten schicken können
       (die Erinnerung an offene Verfügbarkeiten, die Meldung geänderter Verfügbarkeiten an die Mannschaftsführung, die Aufstellung, die
-      Ergebnisse am Spieltag, Reaktionen auf dein Ergebnis, künftig etwa Hinweise auf App-Updates und weitere Mitteilungen deiner Mannschaft), meldet jede Installation von Kortform ihre
+      Ergebnisse am Spieltag, Reaktionen auf dein Ergebnis, Hinweise zu Pro über deine Mannschaft, künftig etwa Hinweise auf App-Updates und weitere Mitteilungen deiner Mannschaft), meldet jede Installation von Kortform ihre
       Adresse für Push-Nachrichten im Hintergrund bei uns an. Das geschieht ohne Rückfrage, auch wenn du keine Kort-ID hast und
       auch ohne Einwilligung zu Nutzungsstatistiken; die Erlaubnis-Abfrage des Systems für Benachrichtigungen löst es nicht aus.
       Aus der Registrierung leiten wir außerdem für die Mannschaftsführung deiner eigenen Mannschaft den Hinweis ab, dass du die App nutzt
-      (siehe „Hinweis ‚Hat die App‘“ weiter unten).
+      (siehe „Hinweis ‚Hat die App‘“ weiter unten), und sie dient als Ausweis deines Geräts für Pro über die Mannschaft (siehe dort).
     </p>
     <p>
-      <strong>Welche Push-Nachrichten wir verschicken:</strong> Derzeit sechs Arten: die Erinnerung an offene Verfügbarkeiten, die
-      Meldung geänderter Verfügbarkeiten, die Aufstellungs-Meldung, die Ergebnis-Meldung am Spieltag, die Benachrichtigung über Reaktionen
-      und eine unsichtbare Aktualisierung. Die <strong>Erinnerung an offene Verfügbarkeiten</strong>
+      <strong>Welche Push-Nachrichten wir verschicken:</strong> Derzeit sieben Arten: die Erinnerung an offene Verfügbarkeiten, die
+      Meldung geänderter Verfügbarkeiten, die Aufstellungs-Meldung, die Ergebnis-Meldung am Spieltag, die Benachrichtigung über Reaktionen,
+      Hinweise zu Pro über die Mannschaft und eine unsichtbare Aktualisierung. Die <strong>Erinnerung an offene Verfügbarkeiten</strong>
       entsteht nicht automatisch: Eine Mannschaftsführung tippt in der Verfügbarkeit eines Spieltags auf „Offene erinnern“ (Abschnitt 20).
       Unser Server sucht dann die Personen der Mannschaftsliste, die für diesen Spieltag noch nicht geantwortet haben, und schickt die
       Nachricht an die Installationen, die mit dem Personenschlüssel dieser Personen registriert sind (höchstens 10 Installationen je Person).
@@ -661,6 +710,17 @@
       und Tag.
     </p>
     <p>
+      Die <strong>Hinweise zu Pro über die Mannschaft</strong> (ab Version 1.11.0) entstehen automatisch aus dem Team-Plus-Abo einer
+      Mannschaftsführung (Abschnitt 10). Es gibt drei: Pro ist freigeschaltet (wenn das Abo beginnt oder nach einem Ende wieder beginnt), Pro
+      endet bald (einmal, wenn sich das Abo nicht verlängert und in höchstens 7 Tagen abläuft; schon beim Kündigen schicken wir nichts) und Pro
+      ist beendet. Die beiden letzten gehen nur an Installationen, die für diese Mannschaft mit einer Person ihres
+      Kaders verknüpft sind (siehe „Pro über die Mannschaft“ unten); der erste geht zusätzlich an Installationen, deren Personenschlüssel zu einer
+      Person des offiziellen ÖTV-Kaders der Mannschaft gehört. Angeschrieben werden nur Installationen, die sich in den letzten 60 Tagen gemeldet haben (höchstens
+      1000 je Nachricht), und keine, die mit der Kort-ID der Person registriert sind, die Team Plus selbst hat. Die Texte sind bewusst
+      neutral und nennen weder Mannschaft noch Personen noch Preise („Deine Mannschaft hat Kortform Pro freigeschaltet. Öffne die App, um es zu
+      aktivieren.“), beim bevorstehenden Ende nur das Datum. Mitgeschickt wird außerdem nur die Art der Nachricht; ein Tipp öffnet die App.
+    </p>
+    <p>
       Die <strong>unsichtbare Aktualisierung</strong> zeigt nichts an und enthält weder Text noch Namen, nur die Art der Nachricht und die
       Kennung der Begegnung. Sie sorgt dafür, dass eine geöffnete Spieltag-Ansicht sofort neu lädt: wenn die Mannschaftsführung eine
       geänderte Aufstellung speichert (an alle Installationen der Mannschaftsliste außer denen der ändernden Kort-ID) und, anstelle der
@@ -669,7 +729,8 @@
     </p>
     <p>
       <strong>Ungeprüfter Personenschlüssel:</strong> Erinnerung, Aufstellungs-Meldung, Ergebnis-Meldung, Benachrichtigung über
-      Reaktionen und unsichtbare Aktualisierung gehen an Installationen nach dem Personenschlüssel, mit dem sie registriert sind. Dieser ist
+      Reaktionen und unsichtbare Aktualisierung gehen an Installationen nach dem Personenschlüssel, mit dem sie registriert sind, ebenso der
+      Hinweis, dass Pro über die Mannschaft freigeschaltet ist (deshalb ohne Namen). Dieser Schlüssel ist
       nicht geprüft; wer sich mit einer fremden Lizenznummer registriert, könnte diese Nachrichten mitbekommen. Aufstellungs-Meldung,
       Ergebnis-Meldung und Benachrichtigung über Reaktionen enthalten deshalb bewusst nur, was jede*r mit dem Link der Mannschaft ohnehin
       sieht und was zum großen Teil beim ÖTV öffentlich ist: Mannschaft, Gegner, Namen aus der Mannschaftsliste und der Aufstellung,
@@ -688,8 +749,8 @@
         einen Prüfwert (Hash), mit dem Aktualisierung und Löschung der Registrierung geschützt sind;</li>
       <li>deinen Personenschlüssel, wenn du ein Profil verknüpft hast oder eingerichtet hast: deine ÖTV-Lizenznummer, ersatzweise die
         ÖTV-Spieler-ID (mit dem Zusatz „nu:“); ohne Profil wird nichts gespeichert. Über ihn finden wir die Installationen für die
-        Erinnerung an offene Verfügbarkeiten, die Aufstellungs-Meldung, die Ergebnis-Meldung, die Benachrichtigung über Reaktionen und die
-        unsichtbare Aktualisierung, und aus ihm leiten wir den Hinweis „Hat die App“ für die Mannschaftsführung deiner
+        Erinnerung an offene Verfügbarkeiten, die Aufstellungs-Meldung, die Ergebnis-Meldung, die Benachrichtigung über Reaktionen, den
+        Hinweis auf freigeschaltetes Pro über die Mannschaft und die unsichtbare Aktualisierung, und aus ihm leiten wir den Hinweis „Hat die App“ für die Mannschaftsführung deiner
         Mannschaft ab (siehe unten);</li>
       <li>ob du Ergebnis-Meldungen am Spieltag bekommen möchtest (Schalter „Spieltag-Ergebnisse“ in den App-Einstellungen, standardmäßig
         an; die App schickt ihn mit jeder Registrierung mit);</li>
@@ -699,6 +760,8 @@
         der Registrierung;</li>
       <li>wenn du mit einer Kort-ID angemeldet bist (Abschnitt 19), zusätzlich deren Nutzerkennung; über sie erreicht dich als
         Mannschaftsführer*in die Meldung geänderter Verfügbarkeiten; nach dem Abmelden wird sie gelöst;</li>
+      <li>wenn dein Gerät Pro über die Mannschaft bekommen hat, die Verknüpfung mit deinem Eintrag im Kader, und einen Zähler der Anfragen dazu
+        (siehe „Pro über die Mannschaft“);</li>
       <li>Zeitpunkte: Anlage und letzte Meldung der Installation;</li>
       <li>technische Protokolldaten des Dienstleisters beim Abruf (z. B. IP-Adresse, Zeitpunkt).</li>
     </ul>
@@ -739,6 +802,47 @@
       Einzel oder Doppel und Position, bei der Aufstellungs-Meldung Lizenznummer bzw. ÖTV-Spieler-ID und Name der Gegner*in).
     </p>
     <p>
+      <strong>Hinweise zu Pro über die Mannschaft:</strong> Für den Versand speichern wir je Liga, welcher der drei Hinweise für welches Enddatum
+      ansteht oder verschickt wurde, mit Zeitpunkten und der Zahl der Versuche, ohne Angaben zu Personen oder Installationen. So geht derselbe
+      Hinweis nicht zweimal hinaus. Diese Einträge löschen wir nach 30 Tagen, früher mit der Liga. Firebase Cloud Messaging (und auf dem
+      iPhone der Push-Dienst von Apple) erhält nur den Token, den Text und die Art der Nachricht.
+    </p>
+    <p id="pro-ueber-die-mannschaft">
+      <strong>Pro über die Mannschaft (Team Plus), Verknüpfung deines Geräts</strong> (ab Version 1.11.0, auch ohne Kort-ID): Hat deine
+      Mannschaftsführung Kortform Team Plus (Abschnitt 10), bekommen die Spieler*innen des offiziellen ÖTV-Kaders Kortform Pro, sobald sie in dieser
+      Saison einmal selbst ihre Verfügbarkeit eingetragen oder bestätigt haben. Damit wir Pro auf deinem Gerät freischalten und auf
+      <strong>höchstens zwei Geräte je Person</strong> begrenzen können, verknüpft unser Server die Push-Registrierung deines Geräts mit deinem
+      Eintrag im Kader.
+    </p>
+    <ul>
+      <li><strong>Wann die App anfragt:</strong> ohne Rückfrage, nachdem du in der App deine Verfügbarkeit eingetragen oder bestätigt hast, nachdem du
+        über den Link der Mannschaft als Person gefunden wurdest oder dich ausgewählt hast, beim Start der App oder wenn du zu ihr zurückkehrst (höchstens
+        alle 6 Stunden) und nach einem Hinweis zu Pro über die Mannschaft. Sie sendet die Installations-ID und das Geheimnis der Push-Registrierung,
+        die öffentliche Kennung der Saison und deinen Personenschlüssel, oder nur Installations-ID und Geheimnis, um den Stand abzufragen. Das
+        geschieht auch, wenn deine Mannschaft kein Team Plus hat. Hast du Pro, Team oder Team Plus selbst gekauft, verknüpft die App dein Gerät nicht.</li>
+      <li><strong>Was der Server prüft:</strong> ob Team Plus die Mannschaft abdeckt, ob du im offiziellen Kader stehst (Nachnominierte zählen nicht), ob es
+        in dieser Saison eine Antwort oder Bestätigung gibt, die nicht die Mannschaftsführung eingetragen hat, und ob schon zwei andere
+        Geräte mit dir verknüpft sind, auch über andere Mannschaften. Lehnt er ab, speichert er nur den Zähler.</li>
+      <li><strong>Was wir speichern:</strong> je Gerät und Liga die Installations-ID, die Liga, deinen Personenschlüssel aus dem Kader (Lizenznummer
+        und bzw. oder ÖTV-Spieler-ID) und den Zeitpunkt der Verknüpfung, dazu je Gerät die Zahl der Anfragen in der laufenden Stunde gegen Missbrauch.</li>
+      <li><strong>Was deine Mannschaftsführung sieht:</strong> Alle mit Kort-ID angemeldeten Mannschaftsführenden der Liga sehen in ihrer App im Kader hinter
+        deinem Namen nur, dass Pro über Team Plus aktiv ist. Ihre App erfährt außerdem, ob du in dieser Saison schon selbst geantwortet hast (Ja oder
+        Nein), und zeigt daraus, wie viele das noch nicht getan haben. Deine Geräte sehen sie nie, auch nicht, wie viele es sind. Mit
+        „Pro-Geräte zurücksetzen“ können sie deine Verknüpfungen löschen, etwa wenn jemand anderer die Plätze belegt hat; stehst du im offiziellen Kader,
+        gilt das auch für deine anderen Mannschaften.</li>
+      <li><strong>Was du siehst:</strong> Ist dein Gerät verknüpft, erhält es den Namen der Mannschaft, den ersten Teil des Anzeigenamens der
+        Mannschaftsführung, die Team Plus hat (meist der Vorname), bis wann das Abo läuft und ob es sich verlängert; nach dem Ende nur noch den Namen der
+        Mannschaft und das Enddatum. Andere Spieler*innen und Personen, die nur den Link haben, erfahren nicht, wer Pro über die Mannschaft hat.</li>
+      <li><strong>Ungeprüft:</strong> Der Personenschlüssel und die Auswahl „Wer bist du?“ werden auch hier nicht geprüft. Jemand anderer mit dem Link oder deiner
+        Lizenznummer könnte deshalb ein Gerät mit deinem Eintrag verknüpfen; deine Mannschaftsführung sieht dann „Pro“ bei dir und kann die Geräte zurücksetzen.</li>
+      <li><strong>Wie lange:</strong> Die Verknüpfung bleibt, solange die Push-Registrierung deines Geräts und die Liga auf unserem Server bestehen. Die
+        Löschung der Saison nach dem letzten Spieltag (Abschnitt 20) berührt sie nicht, damit Pro auch zwischen zwei Saisons gilt. Endet das Abo oder stehst du nicht
+        mehr im Kader, hast du kein Pro mehr darüber; die Verknüpfung bleibt trotzdem, damit Pro von selbst wieder gilt, wenn das Abo weiterläuft oder du
+        wieder im Kader stehst. Gelöscht wird sie mit der Push-Registrierung (siehe
+        „Löschen und Widerspruch“), mit der Liga, wenn deine Mannschaftsführung die Geräte zurücksetzt oder wenn auf demselben Gerät in derselben Liga eine
+        andere Person verknüpft wird. Den Zähler löschen wir mit der Push-Registrierung.</li>
+    </ul>
+    <p>
       <strong>Hinweis „Hat die App“ für die Mannschaftsführung:</strong> Stehst du auf der Mannschaftsliste einer Verfügbarkeits-Saison
       (Abschnitt 20), sieht die Mannschaftsführung deiner eigenen Mannschaft in ihrer App hinter deinem Namen ein kleines Symbol, wenn
       unter deinem Personenschlüssel eine Installation von Kortform registriert ist, die sich in den letzten 60 Tagen bei uns gemeldet hat.
@@ -756,7 +860,7 @@
       Kortform in den Systemeinstellungen deines Geräts die Benachrichtigungen entziehst; dann wird nichts angezeigt. Die Meldung
       geänderter Verfügbarkeiten kannst du unter Android auch allein abstellen, indem du in den Systemeinstellungen den
       Benachrichtigungskanal „Antworten meiner Mannschaft“ ausschaltest; ist Kortform dabei gerade geöffnet, zeigt die App sie unter
-      Android trotzdem an. Ergebnis-Meldungen und Benachrichtigungen über Reaktionen schaltest du in den App-Einstellungen mit
+      Android trotzdem an. Dasselbe gilt für die Hinweise zu Pro über die Mannschaft mit dem Kanal „Pro über die Mannschaft“. Ergebnis-Meldungen und Benachrichtigungen über Reaktionen schaltest du in den App-Einstellungen mit
       „Spieltag-Ergebnisse“ ab oder für eine einzelne Begegnung mit der Glocke in der Live-Ansicht bzw. „Updates ausschalten“ an der
       Benachrichtigung; unter Android auch über den Benachrichtigungskanal „Spieltag-Ergebnisse“. Die Aufstellungs-Meldung kommt unter
       Android im Kanal „Kortform“. Die unsichtbare Aktualisierung zeigt nie etwas an und hat keinen eigenen Schalter.
@@ -776,21 +880,26 @@
       Personenschlüssel; für Aufstellungs-Meldung, Ergebnis-Meldung und unsichtbare Aktualisierung das berechtigte Interesse der
       Mannschaft, Aufstellung und Spielstände am Spieltag rechtzeitig zu erfahren, wobei die Nachrichten nur enthalten, was die
       Mannschaft über ihren Link ohnehin sieht; für die Benachrichtigung über Reaktionen das berechtigte Interesse der Spieler*innen, den
-      Zuspruch ihrer Mannschaft zu erfahren, wobei die Nachricht nur Name und Emoji nennt; für den Hinweis
+      Zuspruch ihrer Mannschaft zu erfahren, wobei die Nachricht nur Name und Emoji nennt; für Pro über die Mannschaft, die Verknüpfung deines
+      Geräts und die Hinweise dazu das berechtigte Interesse deiner Mannschaftsführung, ihrem Kader Pro zu geben, dein Interesse, es ohne Konto zu nutzen und von Beginn und
+      Ende zu erfahren, und unseres, es auf den Kader und zwei Geräte je Person zu begrenzen, wobei die Mannschaftsführung keine Geräte sieht und die
+      Nachrichten keine Namen nennen; für den Hinweis
       „Hat die App“ das berechtigte Interesse der Mannschaft, dass die Mannschaftsführung erkennt, wen eine Erinnerung über die App erreichen kann). Die Registrierung hängt nicht von der Einwilligung zu Nutzungsstatistiken
       (Abschnitt 8) ab.<br>
-      <strong>Speicherdauer:</strong> bis zur Löschung (siehe unten), spätestens 180 Tage nach der letzten Meldung der Installation; die App meldet sich bei Nutzung mindestens alle 7 Tage.<br>
+      <strong>Speicherdauer:</strong> bis zur Löschung (siehe unten), spätestens 180 Tage nach der letzten Meldung der Installation; die App meldet sich bei Nutzung mindestens alle 7 Tage.
+      Das gilt auch für die Verknüpfung für Pro über die Mannschaft, sofern sie nicht früher gelöscht wird (siehe dort).<br>
       <strong>Empfänger:</strong> Supabase, Inc. und Google LLC / Google Ireland Limited als Auftragsverarbeiter; auf dem iPhone außerdem Apple.
-      Die Mannschaftsführung deiner eigenen Mannschaft erhält nur den Hinweis „Hat die App“ (Ja oder Nein), nie den Token oder andere Daten der Registrierung.
+      Die Mannschaftsführung deiner eigenen Mannschaft erhält nur den Hinweis „Hat die App“ (Ja oder Nein) und, mit Team Plus, ob Pro darüber bei dir aktiv ist, nie den Token oder andere Daten der Registrierung.
     </p>
     <p>
       <strong>Löschen und Widerspruch:</strong> „Alle Daten löschen“ im Profil entfernt die Registrierung auf dem Server
-      (ohne Internetverbindung nur auf dem Gerät, die Serverzeile verfällt dann nach 180 Tagen). Danach legt die App,
+      samt der Verknüpfung für Pro über die Mannschaft (ohne Internetverbindung nur auf dem Gerät, die Serverzeile verfällt dann nach 180 Tagen). Danach legt die App,
       solange sie installiert ist, mit einer neuen, anonymen Installations-ID eine neue Registrierung an. Löschst du deine Kort-ID (Abschnitt 19), entfernen wir die
       Registrierungen deiner Kort-ID auf dem Server; Abmelden löst nur die Verknüpfung mit der Kort-ID. Deinstallierst du die App, meldet sie sich nicht
       mehr, und die Registrierung verfällt nach 180 Tagen. Meldet Firebase Cloud Messaging beim Versand einer Push-Nachricht, dass ein Token
       nicht mehr gültig ist, löschen wir die Registrierung mit diesem Token sofort. Ohne Installations-ID können wir eine Registrierung nicht ohne Weiteres dir zuordnen (Art. 11 DSGVO);
-      wenn du uns schreibst und, soweit vorhanden, deine Lizenznummer nennst (Abschnitt 18), löschen wir die Registrierungen mit diesem Personenschlüssel.
+      wenn du uns schreibst und, soweit vorhanden, deine Lizenznummer nennst (Abschnitt 18), löschen wir die Registrierungen mit diesem Personenschlüssel,
+      auf Wunsch auch nur die Verknüpfung für Pro über die Mannschaft.
       Mit der Registrierung entfällt auch der Hinweis „Hat die App“ bei deiner Mannschaftsführung, sobald unter deinem Personenschlüssel
       keine Installation mehr registriert ist, die sich in den letzten 60 Tagen gemeldet hat; einen eigenen Schalter für den Hinweis gibt es in der App nicht.
       Du kannst der Verarbeitung nach Art. 21 DSGVO widersprechen (Kontakt in Abschnitt 22).
@@ -889,13 +998,13 @@
           <tr><td data-label="Dienst">Firebase Remote Config</td><td data-label="Anbieter">Google Ireland Ltd. / Google LLC</td><td data-label="Verarbeitungsort">EU/USA (EU-Standardvertragsklauseln)</td></tr>
           <tr><td data-label="Dienst">Google Play Billing</td><td data-label="Anbieter">Google Ireland Ltd. / Google LLC</td><td data-label="Verarbeitungsort">EU/USA (EU-Standardvertragsklauseln)</td></tr>
           <tr><td data-label="Dienst">App Store (In-App-Kauf)</td><td data-label="Anbieter">Apple Distribution International Ltd. / Apple Inc.</td><td data-label="Verarbeitungsort">gemäß den Bedingungen von Apple</td></tr>
-          <tr><td data-label="Dienst">RevenueCat (Kaufverwaltung)</td><td data-label="Anbieter">RevenueCat, Inc.</td><td data-label="Verarbeitungsort">USA (Garantien nach Angaben von RevenueCat, siehe dessen Datenschutzhinweise)</td></tr>
+          <tr><td data-label="Dienst">RevenueCat (Kaufverwaltung; mit Kort-ID auch Abgleich des Team-Plus-Abos mit unserem Server)</td><td data-label="Anbieter">RevenueCat, Inc.</td><td data-label="Verarbeitungsort">USA (Garantien nach Angaben von RevenueCat, siehe dessen Datenschutzhinweise)</td></tr>
           <tr><td data-label="Dienst">Android Auto-Backup</td><td data-label="Anbieter">Google LLC</td><td data-label="Verarbeitungsort">gemäß Google-Kontoeinstellungen</td></tr>
           <tr><td data-label="Dienst">iCloud-Backup</td><td data-label="Anbieter">Apple Inc.</td><td data-label="Verarbeitungsort">gemäß deinen iCloud-Einstellungen</td></tr>
-          <tr><td data-label="Dienst">Push-Registrierung und Versand der Push-Nachrichten (Erinnerung, Meldung geänderter Verfügbarkeiten, Aufstellung, Ergebnisse und Reaktionen am Spieltag): Datenbank und Serverfunktion (jede Installation)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
+          <tr><td data-label="Dienst">Push-Registrierung und Versand der Push-Nachrichten (Erinnerung, Meldung geänderter Verfügbarkeiten, Aufstellung, Ergebnisse und Reaktionen am Spieltag, Hinweise zu Pro über die Mannschaft), Verknüpfung für Pro über die Mannschaft: Datenbank und Serverfunktion (jede Installation)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
           <tr><td data-label="Dienst">Push-Registrierung und Zustellung der Push-Nachrichten: Firebase Cloud Messaging (jede Installation)</td><td data-label="Anbieter">Google Ireland Ltd. / Google LLC</td><td data-label="Verarbeitungsort">EU/USA (EU-Standardvertragsklauseln)</td></tr>
           <tr><td data-label="Dienst">Push-Dienst von Apple (iPhone)</td><td data-label="Anbieter">Apple Distribution International Ltd. / Apple Inc.</td><td data-label="Verarbeitungsort">gemäß den Bedingungen von Apple</td></tr>
-          <tr><td data-label="Dienst">Kort-ID: Anmeldung, Datenbank, Löschfunktion (nur mit Kort-ID)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
+          <tr><td data-label="Dienst">Kort-ID: Anmeldung, Datenbank, Löschfunktion, Status von Team Plus (nur mit Kort-ID)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
           <tr><td data-label="Dienst">Verfügbarkeit je Saison: Datenbank (Saison und Aufstellung durch die Mannschaftsführung mit Kort-ID; Live-Ergebnisse aus Kortscore mit Kort-ID; Antworten, Ergebnisse und Reaktionen am Spieltag sowie Suche auch ohne Kort-ID)</td><td data-label="Anbieter">Supabase, Inc.</td><td data-label="Verarbeitungsort">EU (Frankfurt, Deutschland); soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Supabase</td></tr>
           <tr><td data-label="Dienst">Antwortseite der Verfügbarkeit und Einladungsseite (<code>liga.kortform.at</code>)</td><td data-label="Anbieter">GitHub, Inc. / Microsoft</td><td data-label="Verarbeitungsort">USA und weltweit (Garantien nach Angaben von GitHub)</td></tr>
           <tr><td data-label="Dienst">Kort-ID: Versand des Anmelde-Codes per E-Mail (nur mit Kort-ID)</td><td data-label="Anbieter">Resend, Inc.</td><td data-label="Verarbeitungsort">EU-Region; soweit Daten an den Anbieter in den USA gelangen, auf Grundlage von Standardvertragsklauseln bzw. der Garantien nach Angaben von Resend</td></tr>
@@ -937,7 +1046,7 @@
         Behandlung für Kinder gekennzeichnet, also ohne personalisierte Werbung und ohne Werbe-ID (Abschnitt 6).</li>
       <li><strong>Nutzungsstatistiken:</strong> Firebase Analytics bleibt aus und lässt sich nicht einschalten (Abschnitt 8).</li>
       <li><strong>Unverändert:</strong> Crashlytics (Abschnitt 7), Remote Config (Abschnitt 9), die Abfrage bei RevenueCat (Abschnitt 10),
-        die Push-Registrierung (Abschnitt 11), die Verfügbarkeit samt Live-Ergebnissen aus Kortscore (Abschnitt 20), das Lesen von
+        die Push-Registrierung und Pro über die Mannschaft (Abschnitt 11), die Verfügbarkeit samt Live-Ergebnissen aus Kortscore (Abschnitt 20), das Lesen von
         Spielberichten (Abschnitt 19) und die Abfragen beim ÖTV (Abschnitte 4 und 5), da sie nicht auf einer Einwilligung beruhen.</li>
     </ul>
     <p>
@@ -979,7 +1088,7 @@
       ÖTV-Login samt Sitzung. Die Widget-Datei wird dabei zurückgesetzt. Auch die Deinstallation der App löscht die lokalen Daten (zu
       Geräte-Backups siehe Abschnitt 12). Bist du mit einer Kort-ID angemeldet, löscht „Alle Daten löschen“ zuerst
       deine Kort-ID auf unserem Server (Abschnitt 19, samt deinen Notizen zu Spieler*innen) und danach die Daten auf dem Gerät. Das geht nur mit Internetverbindung;
-      ohne Verbindung wird nichts gelöscht. Ohne Kort-ID wirkt die Funktion auf deinem Gerät und löscht zusätzlich die Push-Registrierung auf unserem Server (Abschnitt 11).
+      ohne Verbindung wird nichts gelöscht. Ohne Kort-ID wirkt die Funktion auf deinem Gerät und löscht zusätzlich die Push-Registrierung auf unserem Server samt der Verknüpfung für Pro über die Mannschaft (Abschnitt 11).
       Die auf dem Gerät gespeicherten Verfügbarkeits-Saisons und geplante Erinnerungen werden dabei entfernt; deine Antworten zur Verfügbarkeit
       sowie deine Ergebnisse und Reaktionen am Spieltag auf unserem Server bleiben bestehen, weil sie zur Saison deiner Mannschaft gehören
       (Abschnitt 20); bei Reaktionen entfällt mit der Registrierung nur die gespeicherte Installations-ID. Daten, die bereits bei Diensten
@@ -990,7 +1099,7 @@
       „Kort-ID löschen“ oder auf <a href="/kort-id/loeschen/">kortform.at/kort-id/loeschen/</a> (Einzelheiten in Abschnitt 19). Die Kort-ID
       gilt auch für Kortscore; die Löschung betrifft beide Apps.
       Einzelne Notizen oder alle Notizen zu einer Person löschst du in der App bei der jeweiligen Spieler*in; auf dem Server bleibt dann ein Löschvermerk
-      (Personenschlüssel, Datum und Zeitpunkte, ohne Text), bis du deine Kort-ID löschst. Mit der Kort-ID werden alle Notizen gelöscht. Die Löschung auf unserem Server erfolgt sofort; zu Protokolldaten des Dienstleisters siehe Abschnitt 19.
+      (Personenschlüssel, Datum und Zeitpunkte, ohne Text), bis du deine Kort-ID löschst. Mit der Kort-ID werden alle Notizen und der Status eines Team-Plus-Abos auf unserem Server (Abschnitt 10) gelöscht. Die Löschung auf unserem Server erfolgt sofort; zu Protokolldaten des Dienstleisters siehe Abschnitt 19.
     </p>
     <p>
       <strong>Bei Dienstleistern:</strong> Abgesehen von der optionalen Kort-ID (Abschnitt 19) führen wir keine Nutzerkonten, auch keine
@@ -1008,8 +1117,9 @@
         möglich. Unabhängig davon werden die Daten automatisch gelöscht: Absturzberichte nach 90 Tagen, Nutzungsstatistiken
         nach der in Abschnitt 8 genannten Frist. Nach einem Widerruf der Einwilligung erfasst Analytics nichts mehr; nach
         einer Neuinstallation vergibt Firebase neue Kennungen, neue Daten werden also nicht mit alten verbunden.</li>
-      <li><strong>RevenueCat und Käufe:</strong> die RevenueCat-App-User-ID (eine von RevenueCat zufällig vergebene, pseudonyme Kennung) oder die
-        Bestellnummer bzw. Transaktions-ID deines Kaufs von Kortform Pro oder Kortform Team aus Google Play oder dem App Store samt Kaufdatum.
+      <li><strong>RevenueCat und Käufe:</strong> die RevenueCat-App-User-ID (eine von RevenueCat zufällig vergebene, pseudonyme Kennung; mit Kort-ID deren Nutzerkennung,
+        dann genügt die E-Mail-Adresse deiner Kort-ID, solange du sie nicht gelöscht hast) oder die
+        Bestellnummer bzw. Transaktions-ID deines Kaufs von Kortform Pro, Kortform Team oder Kortform Team Plus aus Google Play oder dem App Store samt Kaufdatum.
         Damit können wir den Kundendatensatz bei RevenueCat suchen und dessen Löschung veranlassen, soweit dies technisch und
         rechtlich möglich ist. Nach einer Löschung legt RevenueCat beim nächsten Start der App oder bei einer Wiederherstellung
         wieder einen Datensatz an, solange die App installiert ist. Der Kauf selbst und die dazugehörigen Zahlungs- und Kontodaten liegen bei Google bzw. Apple; dort gelten
@@ -1080,6 +1190,8 @@
         Löschvermerk ohne Text (Personenschlüssel, Datum, Zeitpunkte des Anlegens und Löschens); der Name der Person bleibt nur auf deinem Gerät. Die Notizen sind mit deiner Kort-ID verknüpft;</li>
       <li>für die Meldung geänderter Verfügbarkeiten je Liga, bis wohin du die Antworten gesehen hast und wann du zuletzt benachrichtigt
         wurdest (Abschnitt 11);</li>
+      <li>wenn du Kortform Team Plus hast oder hattest, den Status dieses Abos (Ablaufdatum, Verlängerung, Zahlungsproblem, Art des Zeitraums, Store und
+        Zeitpunkte; Einzelheiten in Abschnitt 10);</li>
       <li>Zeitpunkte: Beitritt zur Liga und letzte Aktivität; Einladungen (der Einladungslink wird nur als Prüfwert
         gespeichert und ist 7 Tage gültig und nur einmal verwendbar);</li>
       <li>technische Protokolldaten des Dienstleisters beim Abruf (z. B. IP-Adresse, Zeitpunkt).</li>
@@ -1097,7 +1209,8 @@
       auch dein Profilbild), seit wann
       du dabei bist, wann du zuletzt aktiv warst und die geteilten Inhalte der Liga. Sie sehen außerdem, wer die Liga importiert hat und wer Aufstellungen, Einstellungen und
       nachnominierte Spieler*innen zuletzt gespeichert hat. Wer einen Einladungslink hat, sieht ohne Anmeldung den Anzeigenamen
-      der einladenden Person, die Mannschaft (samt Alias) und die Liga. Deine E-Mail-Adresse sieht niemand sonst.
+      der einladenden Person, die Mannschaft (samt Alias) und die Liga. Hast du Team Plus, sehen die Spieler*innen, die dadurch Pro haben, den ersten
+      Teil deines Anzeigenamens, und die anderen Mannschaftsführenden, dass Team Plus die Mannschaft abdeckt (Abschnitte 10 und 11). Deine E-Mail-Adresse sieht niemand sonst.
     </p>
     <p>
       <strong>Notizen zu Spieler*innen:</strong> Zweck ist, dass du dir Beobachtungen zu Spieler*innen (etwa Gegner*innen) merken und auf allen deinen
@@ -1193,6 +1306,7 @@
       öffentlich sind und Foto und Namen nicht gespeichert werden);
       für den Saison-Nachweis und die gemeinsame Nutzung der Kort-ID mit Kortscore Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der Funktion, die du mit
       deiner Kort-ID nutzt);
+      für den Status von Team Plus siehe Abschnitt 10;
       für technische Protokolldaten Art. 6 Abs. 1 lit. f DSGVO (Sicherheit und Stabilität des Dienstes).<br>
       <strong>Speicherdauer:</strong> bis du deine Kort-ID löschst. Foto, Namen und Antwort beim Lesen eines Spielberichts speichern wir nicht;
       der Zähler enthält nur den Tag des letzten Lesevorgangs und die Anzahl an diesem Tag und wird mit der Kort-ID gelöscht; bei Anthropic gelten
@@ -1203,7 +1317,8 @@
       <strong>Löschen:</strong> In der App unter Profil → Kort-ID → „Kort-ID löschen“ oder auf
       <a href="/kort-id/loeschen/">kortform.at/kort-id/loeschen/</a> mit E-Mail-Adresse und Code. Dabei werden deine Kort-ID
       mit E-Mail-Adresse, Anmeldedaten und Anzeigename sowie deine Mitgliedschaften auf unserem Server sofort gelöscht, und
-      Ligen ohne weitere Mannschaftsführung werden samt ihrer Verfügbarkeits-Saison und allen Antworten (Abschnitt 20) gelöscht; auch die Push-Registrierungen deiner Kort-ID (Abschnitt 11) und alle deine Notizen zu Spieler*innen werden entfernt. Ebenso werden deine Saison-Nachweise gelöscht, und laufende
+      Ligen ohne weitere Mannschaftsführung werden samt ihrer Verfügbarkeits-Saison und allen Antworten (Abschnitt 20) gelöscht; auch die Push-Registrierungen deiner Kort-ID (Abschnitt 11) und alle deine Notizen zu Spieler*innen werden entfernt. Der Status eines Team-Plus-Abos wird gelöscht, und die Spieler*innen deines Kaders verlieren das
+      Pro darüber; das Abo selbst läuft im Store weiter, bis du es dort kündigst (Abschnitt 10). Ebenso werden deine Saison-Nachweise gelöscht, und laufende
       Live-Übertragungen aus Kortscore enden; ihre Live-Daten samt Link werden gelöscht, eingetragene Ergebnisse bleiben bei der Saison der Mannschaft (Abschnitt 20).
       Die Löschung gilt auch für Kortscore. Bei einer Anmeldung mit Apple wird zusätzlich die Apple-Anmeldung
       widerrufen. Technische Protokolle des Dienstleisters (z. B. Zeitpunkt, Ereignis und IP-Adresse von Anmeldungen) und
@@ -1269,6 +1384,8 @@
       <li><strong>Suche nach deinen Mannschaften</strong> (nur App, siehe unten): ein Zähler der Suchanfragen je Installation und Tag;</li>
       <li>zur Erinnerung der Mannschaftsführung, zur Meldung geänderter Verfügbarkeiten und zu den Push-Nachrichten am Spieltag die in
         Abschnitt 11 genannten Angaben;</li>
+      <li>für Pro über die Mannschaft (Team Plus) die Verknüpfung deines Geräts mit deinem Eintrag im Kader, ebenfalls wie in
+        <a href="/datenschutz/#pro-ueber-die-mannschaft">Abschnitt 11</a> beschrieben;</li>
       <li>technische Protokolldaten des Dienstleisters beim Abruf (z. B. IP-Adresse, Zeitpunkt).</li>
     </ul>
     <p>
@@ -1387,7 +1504,9 @@
         Ergebnisse und die Reaktionen; weitere ITN-Werte, etwa der übrigen Mannschaftsliste, sehen sie nur aus den Daten auf ihrem eigenen Gerät.
         Zusätzlich sehen sie hinter dem Namen einer Person der Mannschaftsliste den Hinweis „Hat die App“, wenn unter deren Personenschlüssel
         in den letzten 60 Tagen eine Installation von Kortform registriert war (Ja oder Nein, nicht geprüft; Einzelheiten in
-        <a href="/datenschutz/#push">Abschnitt 11</a>). Wer nur den Link hat, und die Apps der anderen Spieler*innen, bekommen diesen Hinweis nicht.</li>
+        <a href="/datenschutz/#push">Abschnitt 11</a>). Deckt Team Plus die Mannschaft ab, sehen sie auch, wer Pro darüber hat, und wie viele in dieser
+        Saison noch nicht selbst geantwortet haben (<a href="/datenschutz/#pro-ueber-die-mannschaft">Abschnitt 11</a>). Wer nur den Link hat, und die Apps der
+        anderen Spieler*innen, bekommen diese Hinweise nicht.</li>
       <li><strong>Wer deine Lizenznummer kennt:</strong> Die Personenschlüssel bei der Suche werden nicht geprüft; wir können nicht feststellen,
         ob eine Lizenznummer wirklich zur Person am Gerät gehört. Wer deine Lizenznummer oder ÖTV-Spieler-ID kennt (beim ÖTV öffentlich
         einsehbar) und Kortform installiert hat, kann deshalb die Saison deiner Mannschaft finden und sieht dann dasselbe wie mit dem Link.
@@ -1440,7 +1559,8 @@
       Aufstellungen vom Server. Reaktionen löschen wir spätestens 30 Tage nach ihrer Abgabe, die Einträge für deren Benachrichtigung nach
       3 Tagen, die Live-Daten von Übertragungen aus Kortscore spätestens 30 Tage nach der letzten Meldung. Sofort gelöscht wird sie, wenn die Liga auf dem Server gelöscht wird: wenn die letzte Mannschaftsführung die Liga entfernt, sich
       abmeldet oder ihre Kort-ID löscht (Abschnitt 19). Verlässt nur eine von mehreren Mannschaftsführenden die Liga, läuft die Saison für
-      die anderen weiter. Die Zähler der Suche werden nach wenigen Tagen gelöscht. Auf deinem Gerät entfernst du die gespeicherten Saisons mit
+      die anderen weiter. Die Zähler der Suche werden nach wenigen Tagen gelöscht.
+      Die Verknüpfung deines Geräts für Pro über die Mannschaft hängt nicht an der Saison, sondern an der Liga und deiner Push-Registrierung (Abschnitt 11). Auf deinem Gerät entfernst du die gespeicherten Saisons mit
       „Alle Daten löschen“ oder der Deinstallation der App, im Browser, indem du die Website-Daten löschst; die Antworten auf dem Server
       bleiben davon unberührt.
     </p>
