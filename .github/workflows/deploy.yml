@@ -34,5 +34,9 @@ jobs:
           path: site
           include-hidden-files: true
 
+      # The artifact list can lag behind the upload; without the pause deploy-pages fails with
+      # "No artifacts named github-pages were found".
+      - run: sleep 20
+
       - id: deployment
         uses: actions/deploy-pages@v5
